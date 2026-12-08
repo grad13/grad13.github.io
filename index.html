@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takuo Hamaguchi — Independent Researcher</title>
+  <meta name="description" content="Takuo Hamaguchi — Independent Researcher in Deep Learning Theory and Formal Verification (Lean 4). Author of Why Does Deep Learning Generalize? Coherent Fitting.">
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1c1b18;
+      --muted: #5c5850;
+      --border: #e6e2d8;
+      --accent: #1f4e79;
+      --accent-hover: #143656;
+      --pill-bg: #f1eee7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 4rem;
+    }
+    header {
+      margin-bottom: 2.75rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+      margin: 0 0 1rem;
+    }
+    .meta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.92rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 1rem;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 0.9rem;
+    }
+    .paper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .paper.featured {
+      border-color: var(--accent);
+    }
+    .paper-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+      line-height: 1.35;
+    }
+    .paper-authors {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: 0 0 0.65rem;
+    }
+    .paper-desc {
+      font-size: 0.95rem;
+      margin: 0 0 0.9rem;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      background: var(--pill-bg);
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .pill:hover {
+      text-decoration: none;
+      filter: brightness(0.95);
+    }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Takuo Hamaguchi</h1>
+      <p class="subtitle">Independent Researcher · Deep Learning Theory &amp; Formal Verification</p>
+      <div class="meta-links">
+        <a href="mailto:takuo-hamaguchi@proof-mining.ai">takuo-hamaguchi@proof-mining.ai</a>
+        <a href="https://github.com/grad13">GitHub</a>
+        <a href="https://arxiv.org/search/?searchtype=author&amp;query=Hamaguchi%2C+T">arXiv</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Preprints &amp; Publications</h2>
+
+      <article class="paper featured">
+        <div class="paper-title">Why Does Deep Learning Generalize? Coherent Fitting</div>
+        <div class="paper-authors"><strong>Takuo Hamaguchi</strong> · 2026 (submitted to arXiv cs.LG)</div>
+        <p class="paper-desc">
+          A direct proof answering <em>"Understanding deep learning requires rethinking generalization"</em> in the practical setting, with the algebraic, variational, and discrete-dynamical core machine-checked in Lean&nbsp;4 (<code>0 sorry</code>).
+        </p>
+        <div class="pills">
+          <a class="pill" href="https://grad13.github.io/coherent-fitting/">Walkthrough Site</a>
+          <a class="pill" href="https://github.com/grad13/coherent-fitting/blob/main/paper/main.pdf">Paper PDF</a>
+          <a class="pill" href="https://github.com/grad13/coherent-fitting">GitHub &amp; Lean 4</a>
+          <a class="pill" href="https://github.com/grad13/coherent-fitting/tree/main/experiments">Reproducible Colab</a>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-title">Minimum Sharpness: Scale-Invariant Parameter-Robustness of Neural Networks</div>
+        <div class="paper-authors">Hikaru Ibayashi, <strong>Takuo Hamaguchi</strong>, Masaaki Imaizumi · 2021</div>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2106.12612">arXiv:2106.12612</a>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-title">Knowledge Transfer for Out-of-Knowledge-Base Entities: A Graph Neural Network Approach</div>
+        <div class="paper-authors"><strong>Takuo Hamaguchi</strong>, Hidekazu Oiwa, Masashi Shimbo, Yuji Matsumoto · IJCAI 2017</div>
+        <div class="pills">
+          <a class="pill" href="https://doi.org/10.24963/ijcai.2017/250">IJCAI 2017</a>
+          <a class="pill" href="https://arxiv.org/abs/1706.05674">arXiv:1706.05674</a>
+          <a class="pill" href="https://github.com/takuo-h/GNN-for-OOKB">Code</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      &copy; 2026 Takuo Hamaguchi
+    </footer>
+  </main>
+</body>
+</html>
