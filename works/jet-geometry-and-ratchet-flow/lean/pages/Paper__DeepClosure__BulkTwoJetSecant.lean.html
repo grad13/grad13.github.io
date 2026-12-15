@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/DeepClosure/BulkTwoJetSecant.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/DeepClosure/BulkTwoJetSecant.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a class="active" href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/DeepClosure/BulkTwoJetSecant.lean</span>
+          <div class="code-meta">
+            <span>498 lines</span>
+            <span>24 decls</span>
+            <a href="../raw/Paper/DeepClosure/BulkTwoJetSecant.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.TanhNonlinearityFloor</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.TanhTwoJetOriginBonus</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.UniversalTwoJetSecant</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"> </td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"># Paper.DeepClosure.BulkTwoJetSecant — `0-P10` Global `.tanh` Secant Caps &amp; Pure-`L⁴` Leak Bounds</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">Lean 4 (`v4.35.0`) formalization (`0 sorry`, `0 admit`, `0` MVT, `0` FTC-2, `0-P10`, standard 3</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">axioms): `abs_sub_tanh_le_cube_div_three`, `tanhSecant`, `tanhSecant_pos`, `tanhSecant_ge_sech_sq`,</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">`tanhSecant_le_one`, `tanh_sq_sym_diff_le`, `tanh_two_jet_origin_le`,</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">`symSecant_sub_avgDeriv_tanh_abs_le_one`, `tanhSecant_sibling_diff_le` (`BUG-V1-A3-1` `N`-step</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">telescoping), `l4_euler_defect_bound`, and `bulk_outlier_l4_secant_leak_bound` (`BUG-V1-A3-3`).</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"> </td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lk">namespace</span> Paper.DeepClosure</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lk">open</span> Paper.AntiLazy.TanhNonlinearityFloor (hasSum_sinh hasSum_cosh le_sinh_of_nonneg</td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code">  tanh_nonneg_of_nonneg tanh_le_self_of_nonneg)</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">open</span> Paper.AntiLazy.TanhTwoJetOriginBonus (phi one_le_phi_and_phi_le_cosh)</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"> </td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> one_le_cosh_series (x : ℝ) : 1 ≤ Real.cosh x := <span class="lk">by</span></td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code">  simpa [Nat.factorial] using le_hasSum (hasSum_cosh x) 0 <span class="lk">fun</span> k _ =&gt; <span class="lk">by</span> rw [pow_mul]; positivity</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"> </td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> cosh_le_cosh_of_abs_le {x y : ℝ} (h : |x| ≤ |y|) : Real.cosh x ≤ Real.cosh y :=</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">  hasSum_le (<span class="lk">fun</span> k =&gt; div_le_div_of_nonneg_right</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code">    (<span class="lk">by</span> rw [pow_mul, pow_mul]; exact pow_le_pow_left₀ (sq_nonneg _) (sq_le_sq.mpr h) k)</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code">    (<span class="lk">by</span> positivity)) (hasSum_cosh x) (hasSum_cosh y)</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"> </td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> abs_sinh_le_abs_mul_cosh (x : ℝ) : |Real.sinh x| ≤ |x| * Real.cosh x := <span class="lk">by</span></td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">  <span class="lk">have</span> hnn : ∀ u : ℝ, 0 ≤ u → Real.sinh u ≤ u * Real.cosh u := <span class="lk">fun</span> u hu =&gt;</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">    (div_le_iff₀ (Real.cosh_pos u)).mp (<span class="lk">by</span> rw [← Real.tanh_eq_sinh_div_cosh]; exact tanh_le_self_of_nonneg hu)</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">  rcases le_or_gt 0 x <span class="lk">with</span> hx | hx</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">  · rw [abs_of_nonneg (hx.trans (le_sinh_of_nonneg hx)), abs_of_nonneg hx]; exact hnn x hx</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">  · <span class="lk">have</span> hnx : 0 ≤ -x := <span class="lk">by</span> linarith</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    rw [abs_of_neg hx, ← abs_neg (Real.sinh x), ← Real.sinh_neg,</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">      abs_of_nonneg (hnx.trans (le_sinh_of_nonneg hnx)), ← Real.cosh_neg]</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">    exact hnn (-x) hnx</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"> </td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> abs_tanh_le_abs (x : ℝ) : |Real.tanh x| ≤ |x| := <span class="lk">by</span></td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">  rw [Real.tanh_eq_sinh_div_cosh, abs_div, abs_of_pos (Real.cosh_pos x), div_le_iff₀ (Real.cosh_pos x)]</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  exact abs_sinh_le_abs_mul_cosh x</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"> </td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> tanh_sq_lt_one (x : ℝ) : Real.tanh x ^ 2 &lt; 1 := <span class="lk">by</span></td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  rw [Real.tanh_eq_sinh_div_cosh, div_pow, div_lt_one (sq_pos_of_pos (Real.cosh_pos x))]</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">  linarith [Real.cosh_sq_sub_sinh_sq x]</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code"> </td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code"><span class="lc">/-- Lemma 1.1 (`0-P10` pure power-series bound): `|z - tanh z| ≤ |z|³ / 3` for all `z : ℝ`. -/</span></td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"><span class="lk">theorem</span> abs_sub_tanh_le_cube_div_three (z : ℝ) : |z - Real.tanh z| ≤ |z| ^ 3 / 3 := <span class="lk">by</span></td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">  <span class="lk">have</span> hnonneg : ∀ u : ℝ, 0 ≤ u → u - Real.tanh u ≤ u ^ 3 / 3 := <span class="lk">fun</span> u hu =&gt; <span class="lk">by</span></td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">    <span class="lk">have</span> hcp : 0 &lt; Real.cosh u := Real.cosh_pos u</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">    <span class="lk">have</span> hxcosh : HasSum (<span class="lk">fun</span> k : ℕ =&gt; u ^ (2 * k + 1) / ((2 * k).factorial : ℝ)) (u * Real.cosh u) :=</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">      ((hasSum_cosh u).mul_left u).congr_fun <span class="lk">fun</span> k =&gt; <span class="lk">by</span> rw [pow_succ]; ring</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">    <span class="lk">have</span> hsub0 : HasSum (<span class="lk">fun</span> k : ℕ =&gt; ((2 * k : ℕ) : ℝ) * u ^ (2 * k + 1) / ((2 * k + 1).factorial : ℝ))</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">        (u * Real.cosh u - Real.sinh u) := (hxcosh.sub (hasSum_sinh u)).congr_fun <span class="lk">fun</span> k =&gt; <span class="lk">by</span></td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">      <span class="lk">have</span> hfac : ((2 * k + 1).factorial : ℝ) = ((2 * k + 1 : ℕ) : ℝ) * ((2 * k).factorial : ℝ) :=</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">        <span class="lk">by</span> exact_mod_cast Nat.factorial_succ (2 * k)</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">      <span class="lk">have</span> h1 : ((2 * k).factorial : ℝ) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">      <span class="lk">have</span> h2 : ((2 * k + 1 : ℕ) : ℝ) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">      rw [hfac]; field_simp [h1, h2]; push_cast; ring</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">    <span class="lk">have</span> hdiff : HasSum (<span class="lk">fun</span> j : ℕ =&gt; ((2 * j + 2 : ℕ) : ℝ) * u ^ (2 * j + 3) / ((2 * j + 3).factorial : ℝ))</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">        (u * Real.cosh u - Real.sinh u) := <span class="lk">by</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">      <span class="lk">have</span> hshift := (hasSum_nat_add_iff&#x27; 1).mpr hsub0</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">      simp only [Finset.range_one, Finset.sum_singleton, Nat.mul_zero, Nat.cast_zero, zero_mul,</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">        zero_div, sub_zero] at hshift</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">      exact hshift.congr_fun <span class="lk">fun</span> j =&gt; <span class="lk">by</span> rw [<span class="lk">show</span> 2 * (j + 1) = 2 * j + 2 <span class="lk">by</span> omega]</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">    <span class="lk">have</span> hrhs : HasSum (<span class="lk">fun</span> j : ℕ =&gt; u ^ (2 * j + 3) / (3 * ((2 * j).factorial : ℝ)))</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">        (u ^ 3 / 3 * Real.cosh u) := ((hasSum_cosh u).mul_left (u ^ 3 / 3)).congr_fun <span class="lk">fun</span> j =&gt; <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">      rw [<span class="lk">show</span> u ^ (2 * j + 3) = u ^ 3 * u ^ (2 * j) <span class="lk">by</span> rw [← pow_add]; congr 1; omega]; ring</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">    <span class="lk">have</span> hle : u * Real.cosh u - Real.sinh u ≤ u ^ 3 / 3 * Real.cosh u := hasSum_le (<span class="lk">fun</span> j =&gt; <span class="lk">by</span></td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">      <span class="lk">have</span> h3 : 3 * (2 * j + 2) ≤ (2 * j + 3) * (2 * j + 2) * (2 * j + 1) := <span class="lk">by</span></td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">        <span class="lk">calc</span> 3 * (2 * j + 2) ≤ (2 * j + 3) * (2 * j + 1) * (2 * j + 2) :=</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">              Nat.mul_le_mul_right _ (Nat.mul_le_mul (<span class="lk">by</span> omega : 3 ≤ 2 * j + 3) (<span class="lk">by</span> omega : 1 ≤ 2 * j + 1))</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">          _ = (2 * j + 3) * (2 * j + 2) * (2 * j + 1) := <span class="lk">by</span> ring</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">      <span class="lk">have</span> hfn : 3 * (2 * j + 2) * (2 * j).factorial ≤ (2 * j + 3).factorial := <span class="lk">by</span></td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">        rw [Nat.factorial_succ (2 * j + 2), Nat.factorial_succ (2 * j + 1),</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">          Nat.factorial_succ (2 * j), ← mul_assoc, ← mul_assoc]</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">        exact Nat.mul_le_mul_right _ h3</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">      <span class="lk">have</span> hf : 3 * ((2 * j + 2 : ℕ) : ℝ) * ((2 * j).factorial : ℝ) ≤ ((2 * j + 3).factorial : ℝ) :=</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">        <span class="lk">by</span> exact_mod_cast hfn</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">      rw [div_le_div_iff₀ (<span class="lk">by</span> positivity) (<span class="lk">by</span> positivity)]</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">      nlinarith [pow_nonneg hu (2 * j + 3)]) hdiff hrhs</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">    rwa [Real.tanh_eq_sinh_div_cosh, <span class="lk">show</span> u - Real.sinh u / Real.cosh u =</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">      (u * Real.cosh u - Real.sinh u) / Real.cosh u <span class="lk">by</span> field_simp [hcp.ne&#x27;], div_le_iff₀ hcp]</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">  rcases le_or_gt 0 z <span class="lk">with</span> hz | hz</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">  · rw [abs_of_nonneg (sub_nonneg.mpr (tanh_le_self_of_nonneg hz)), abs_of_nonneg hz]; exact hnonneg z hz</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">  · <span class="lk">have</span> hnz : 0 ≤ -z := <span class="lk">by</span> linarith</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    rw [← abs_neg (z - Real.tanh z), <span class="lk">show</span> -(z - Real.tanh z) = -z - Real.tanh (-z) <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">      rw [Real.tanh_neg]; ring, abs_of_nonneg (sub_nonneg.mpr (tanh_le_self_of_nonneg hnz)), abs_of_neg hz]</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    exact hnonneg (-z) hnz</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code"> </td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code"><span class="lc">/-- Exact algebraic 1-jet chord secant of `Real.tanh` with diagonal value `1 - tanh² u` (zero FTC). -/</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code"><span class="lk">def</span> tanhSecant (u v : ℝ) : ℝ :=</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">  <span class="lk">if</span> u = v <span class="lk">then</span> 1 - Real.tanh u ^ 2 <span class="lk">else</span> (Real.tanh v - Real.tanh u) / (v - u)</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code"> </td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> tanhSecant_eq_phi_div (u v : ℝ) :</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">    tanhSecant u v = phi (v - u) / (Real.cosh u * Real.cosh v) := <span class="lk">by</span></td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  <span class="lk">have</span> h : tanhSecant u v = Paper.AntiLazy.TanhTwoJetOriginBonus.tanhSecant u v := rfl</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">  rw [h, Paper.AntiLazy.TanhTwoJetOriginBonus.tanhSecant_eq_ite_div, phi]</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">  by_cases huv : u = v</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">  · subst huv; simp</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">  · simp [huv, sub_ne_zero.mpr (Ne.symm huv)]</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code"> </td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sech_sq_eq_one_sub_tanh_sq (x : ℝ) : 1 / Real.cosh x ^ 2 = 1 - Real.tanh x ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">  <span class="lk">have</span> hc : Real.cosh x ≠ 0 := (Real.cosh_pos x).ne&#x27;</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">  rw [Real.tanh_eq_sinh_div_cosh, div_pow]; <span class="lk">have</span> hcs := Real.cosh_sq_sub_sinh_sq x; field_simp [hc]; linarith</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code"> </td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code"><span class="lc">/-- Global strict positivity `0 &lt; tanhSecant a b` across all `(a, b) ∈ ℝ²`. -/</span></td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code"><span class="lk">theorem</span> tanhSecant_pos (a b : ℝ) : 0 &lt; tanhSecant a b := <span class="lk">by</span></td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">  rw [tanhSecant_eq_phi_div]</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">  exact div_pos (<span class="lk">by</span> linarith [(one_le_phi_and_phi_le_cosh (b - a)).1])</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">    (mul_pos (Real.cosh_pos a) (Real.cosh_pos b))</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code"> </td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code"><span class="lc">/-- Lemma 1.2 (`0-P10` chord-secant floor without MVT): on `[-Z, Z]`,</span></td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code"><span class="lc">`1 / cosh² Z ≤ tanhSecant a b` and `1 - Z² ≤ tanhSecant a b`. -/</span></td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code"><span class="lk">theorem</span> tanhSecant_ge_sech_sq {Z a b : ℝ} (hZ : 0 ≤ Z) (ha : |a| ≤ Z) (hb : |b| ≤ Z) :</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">    1 / Real.cosh Z ^ 2 ≤ tanhSecant a b ∧ 1 - Z ^ 2 ≤ tanhSecant a b := <span class="lk">by</span></td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">  <span class="lk">have</span> hca : Real.cosh a ≤ Real.cosh Z := cosh_le_cosh_of_abs_le (ha.trans (<span class="lk">by</span> rw [abs_of_nonneg hZ]))</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">  <span class="lk">have</span> hcb : Real.cosh b ≤ Real.cosh Z := cosh_le_cosh_of_abs_le (hb.trans (<span class="lk">by</span> rw [abs_of_nonneg hZ]))</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">  <span class="lk">have</span> hprod : Real.cosh a * Real.cosh b ≤ Real.cosh Z ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">    rw [sq]; exact mul_le_mul hca hcb (Real.cosh_pos b).le (Real.cosh_pos Z).le</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">  <span class="lk">have</span> hsec : 1 / Real.cosh Z ^ 2 ≤ tanhSecant a b := <span class="lk">by</span></td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">    rw [tanhSecant_eq_phi_div]</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">    exact (one_div_le_one_div_of_le (mul_pos (Real.cosh_pos a) (Real.cosh_pos b)) hprod).trans</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">      (div_le_div_of_nonneg_right (one_le_phi_and_phi_le_cosh (b - a)).1 (<span class="lk">by</span> positivity))</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">  <span class="lk">have</span> htZ : Real.tanh Z ^ 2 ≤ Z ^ 2 :=</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    pow_le_pow_left₀ (tanh_nonneg_of_nonneg hZ) (tanh_le_self_of_nonneg hZ) 2</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">  exact ⟨hsec, (<span class="lk">by</span> linarith [sech_sq_eq_one_sub_tanh_sq Z] : 1 - Z ^ 2 ≤ 1 / Real.cosh Z ^ 2).trans hsec⟩</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code"> </td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code"><span class="lc">/-- Global unit upper bound `tanhSecant a b ≤ 1` across all `(a, b) ∈ ℝ²` (`S3-DC-1(c)`). -/</span></td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code"><span class="lk">theorem</span> tanhSecant_le_one (a b : ℝ) : tanhSecant a b ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">  by_cases h : a = b</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">  · subst h; simp only [tanhSecant, ↓reduceIte]; linarith [sq_nonneg (Real.tanh a)]</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">  · set q : ℝ := (b - a) / 2</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">    <span class="lk">have</span> hq_ne : q ≠ 0 := <span class="lk">fun</span> hq =&gt; h (<span class="lk">by</span> dsimp [q] at hq; linarith)</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">    <span class="lk">have</span> h2q : b - a = 2 * q := <span class="lk">by</span> dsimp [q]; ring</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">    <span class="lk">have</span> hphi : phi (b - a) = phi q * Real.cosh q := <span class="lk">by</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code">      rw [h2q]; simp only [phi, mul_ne_zero (<span class="lk">by</span> norm_num : (2 : ℝ) ≠ 0) hq_ne, hq_ne, ↓reduceIte,</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">        Real.sinh_two_mul]; field_simp [hq_ne]</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">    <span class="lk">have</span> h1 : 2 * (Real.cosh a * Real.cosh b) = Real.cosh (a + b) + Real.cosh (2 * q) := <span class="lk">by</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">      rw [← h2q, Real.cosh_add, Real.cosh_sub]; ring</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">    <span class="lk">have</span> h2 : Real.cosh (2 * q) = 2 * Real.cosh q ^ 2 - 1 := <span class="lk">by</span></td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">      rw [<span class="lk">show</span> 2 * q = q + q <span class="lk">by</span> ring, Real.cosh_add]; linarith [Real.cosh_sq_sub_sinh_sq q]</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    rw [tanhSecant_eq_phi_div, hphi, div_le_one (mul_pos (Real.cosh_pos a) (Real.cosh_pos b))]</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    nlinarith [(one_le_phi_and_phi_le_cosh q).2, Real.cosh_pos q, one_le_cosh_series (a + b)]</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code"> </td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> tanh_add_eq (a b : ℝ) :</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">    Real.tanh (a + b) = (Real.tanh a + Real.tanh b) / (1 + Real.tanh a * Real.tanh b) := <span class="lk">by</span></td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">  <span class="lk">have</span> ha : Real.cosh a ≠ 0 := (Real.cosh_pos a).ne&#x27;; <span class="lk">have</span> hb : Real.cosh b ≠ 0 := (Real.cosh_pos b).ne&#x27;</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">  <span class="lk">have</span> hden : 0 &lt; 1 + Real.tanh a * Real.tanh b := <span class="lk">by</span></td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">    nlinarith [tanh_sq_lt_one a, tanh_sq_lt_one b, sq_nonneg (Real.tanh a + Real.tanh b)]</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">  <span class="lk">have</span> hcosh : Real.cosh a * Real.cosh b + Real.sinh a * Real.sinh b ≠ 0 := <span class="lk">by</span></td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">    rw [← Real.cosh_add]; exact (Real.cosh_pos (a + b)).ne&#x27;</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">  rw [Real.tanh_eq_sinh_div_cosh, Real.sinh_add, Real.cosh_add, Real.tanh_eq_sinh_div_cosh,</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">    Real.tanh_eq_sinh_div_cosh]; field_simp [ha, hb, hden.ne&#x27;, hcosh]</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code"> </td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> tanh_sub_eq (a b : ℝ) :</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    Real.tanh (a - b) = (Real.tanh a - Real.tanh b) / (1 - Real.tanh a * Real.tanh b) := <span class="lk">by</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  rw [sub_eq_add_neg, tanh_add_eq, Real.tanh_neg]; ring</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code"> </td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code"><span class="lc">/-- Lemma 1.4 (`0-P10` derivative-difference bound without MVT):</span></td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code"><span class="lc">`|(1 - tanh²(a + b)) - (1 - tanh²(a - b))| ≤ 4 |a| |b|`. -/</span></td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code"><span class="lk">theorem</span> tanh_sq_sym_diff_le (a b : ℝ) :</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">    |(1 - Real.tanh (a + b) ^ 2) - (1 - Real.tanh (a - b) ^ 2)| ≤ 4 * |a| * |b| := <span class="lk">by</span></td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  set u : ℝ := a + b; set v : ℝ := a - b</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">  <span class="lk">have</span> hcu : 0 &lt; Real.cosh u := Real.cosh_pos u</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">  <span class="lk">have</span> hcv : 0 &lt; Real.cosh v := Real.cosh_pos v</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">  <span class="lk">have</span> hsum_t : (Real.tanh u + Real.tanh v) * (Real.cosh u * Real.cosh v) = Real.sinh (2 * a) := <span class="lk">by</span></td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">    rw [<span class="lk">show</span> 2 * a = u + v <span class="lk">by</span> dsimp [u, v]; ring, Real.sinh_add,</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">      Real.tanh_eq_sinh_div_cosh, Real.tanh_eq_sinh_div_cosh]; field_simp [hcu.ne&#x27;, hcv.ne&#x27;]</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">  <span class="lk">have</span> hsub_t : (Real.tanh u - Real.tanh v) * (Real.cosh u * Real.cosh v) = Real.sinh (2 * b) := <span class="lk">by</span></td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    rw [<span class="lk">show</span> 2 * b = u - v <span class="lk">by</span> dsimp [u, v]; ring, Real.sinh_sub,</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">      Real.tanh_eq_sinh_div_cosh, Real.tanh_eq_sinh_div_cosh]; field_simp [hcu.ne&#x27;, hcv.ne&#x27;]</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">  <span class="lk">have</span> hdiff_id : ((1 - Real.tanh u ^ 2) - (1 - Real.tanh v ^ 2)) * (Real.cosh u * Real.cosh v) ^ 2 =</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">      -(Real.sinh (2 * a) * Real.sinh (2 * b)) := <span class="lk">by</span></td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    <span class="lk">calc</span> ((1 - Real.tanh u ^ 2) - (1 - Real.tanh v ^ 2)) * (Real.cosh u * Real.cosh v) ^ 2</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">        = -(((Real.tanh u + Real.tanh v) * (Real.cosh u * Real.cosh v)) *</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">            ((Real.tanh u - Real.tanh v) * (Real.cosh u * Real.cosh v))) := <span class="lk">by</span> ring</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">      _ = -(Real.sinh (2 * a) * Real.sinh (2 * b)) := <span class="lk">by</span> rw [hsum_t, hsub_t]</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">  <span class="lk">have</span> hcosh_amgm : Real.cosh (2 * a) * Real.cosh (2 * b) ≤ (Real.cosh u * Real.cosh v) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">    <span class="lk">have</span> hprod_sq : 4 * (Real.cosh u * Real.cosh v) ^ 2 = (Real.cosh (2 * a) + Real.cosh (2 * b)) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">      <span class="lk">have</span> hprod : 2 * (Real.cosh u * Real.cosh v) = Real.cosh (2 * a) + Real.cosh (2 * b) := <span class="lk">by</span></td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">        rw [<span class="lk">show</span> 2 * a = u + v <span class="lk">by</span> dsimp [u, v]; ring, <span class="lk">show</span> 2 * b = u - v <span class="lk">by</span> dsimp [u, v]; ring,</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">          Real.cosh_add u v, Real.cosh_sub u v]; ring</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">      <span class="lk">calc</span> 4 * (Real.cosh u * Real.cosh v) ^ 2 = (2 * (Real.cosh u * Real.cosh v)) ^ 2 := <span class="lk">by</span> ring</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">        _ = (Real.cosh (2 * a) + Real.cosh (2 * b)) ^ 2 := <span class="lk">by</span> rw [hprod]</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">    linarith [hprod_sq, sq_nonneg (Real.cosh (2 * a) - Real.cosh (2 * b))]</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">  <span class="lk">have</span> hden_pos : 0 &lt; (Real.cosh u * Real.cosh v) ^ 2 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">  refine le_of_mul_le_mul_right ?_ hden_pos</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">  rw [← abs_of_pos hden_pos, ← abs_mul, hdiff_id, abs_neg, abs_mul, abs_of_pos hden_pos]</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">  <span class="lk">calc</span> |Real.sinh (2 * a)| * |Real.sinh (2 * b)|</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">      ≤ (|2 * a| * Real.cosh (2 * a)) * (|2 * b| * Real.cosh (2 * b)) :=</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">        mul_le_mul (abs_sinh_le_abs_mul_cosh _) (abs_sinh_le_abs_mul_cosh _)</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">          (abs_nonneg _) (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">    _ = (4 * |a| * |b|) * (Real.cosh (2 * a) * Real.cosh (2 * b)) := <span class="lk">by</span></td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">        rw [abs_mul, abs_mul, abs_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]; ring</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    _ ≤ (4 * |a| * |b|) * (Real.cosh u * Real.cosh v) ^ 2 :=</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">        mul_le_mul_of_nonneg_left hcosh_amgm (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code"> </td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code"><span class="lc">/-- Lemma 1.5 (`0-P10` centered even 2-jet origin bound without MVT):</span></td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code"><span class="lc">`|(tanh(a + b) + tanh(a - b)) / 2 - tanh a| ≤ |tanh a| * b²`. -/</span></td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code"><span class="lk">theorem</span> tanh_two_jet_origin_le (a b : ℝ) :</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">    |(Real.tanh (a + b) + Real.tanh (a - b)) / 2 - Real.tanh a| ≤ |Real.tanh a| * b ^ 2 :=</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">  (Paper.AntiLazy.UniversalTwoJetSecant.abs_evenTwoJet_tanh_le a b).trans</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    (mul_le_mul_of_nonneg_left (sq_le_sq.mpr (abs_tanh_le_abs b)) (abs_nonneg _))</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code"> </td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> symSecant_sub_avgDeriv_tanh_le_two_sq (a b : ℝ) :</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    |tanhSecant (a - b) (a + b) -</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">        ((1 - Real.tanh (a + b) ^ 2) + (1 - Real.tanh (a - b) ^ 2)) / 2| ≤ 2 * b ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">  set ta : ℝ := Real.tanh a; set tb : ℝ := Real.tanh b</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">  <span class="lk">have</span> hta : ta ^ 2 &lt; 1 := tanh_sq_lt_one a; <span class="lk">have</span> htb : tb ^ 2 &lt; 1 := tanh_sq_lt_one b</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">  <span class="lk">have</span> h1 : 0 &lt; 1 + ta * tb := <span class="lk">by</span> nlinarith [sq_nonneg (ta + tb)]</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">  <span class="lk">have</span> h2 : 0 &lt; 1 - ta * tb := <span class="lk">by</span> nlinarith [sq_nonneg (ta - tb)]</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">  <span class="lk">have</span> hden : 0 &lt; 1 - ta ^ 2 * tb ^ 2 := <span class="lk">by</span> nlinarith</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">  <span class="lk">have</span> hsec_id : tanhSecant (a - b) (a + b) =</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">      ((1 - ta ^ 2) / (1 - ta ^ 2 * tb ^ 2)) * tanhSecant 0 b := <span class="lk">by</span></td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">    by_cases hb0 : b = 0</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">    · subst hb0; <span class="lk">have</span> htb0 : tb = 0 := <span class="lk">by</span> simp [tb]</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      simp [tanhSecant, ta, htb0]</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">    · <span class="lk">have</span> hne : a - b ≠ a + b := <span class="lk">fun</span> h =&gt; hb0 (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">      simp only [tanhSecant, hne, Ne.symm hb0, ↓reduceIte, Real.tanh_zero, sub_zero,</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">        tanh_add_eq, tanh_sub_eq]</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">      change ((ta + tb) / (1 + ta * tb) - (ta - tb) / (1 - ta * tb)) / ((a + b) - (a - b)) =</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">        (1 - ta ^ 2) / (1 - ta ^ 2 * tb ^ 2) * (tb / b)</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">      rw [<span class="lk">show</span> (a + b) - (a - b) = 2 * b <span class="lk">by</span> ring]</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">      field_simp [h1.ne&#x27;, h2.ne&#x27;, hden.ne&#x27;, hb0]; ring</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">  <span class="lk">have</span> havg_id : ((1 - Real.tanh (a + b) ^ 2) + (1 - Real.tanh (a - b) ^ 2)) / 2 =</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">      ((1 - ta ^ 2) / (1 - ta ^ 2 * tb ^ 2)) *</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">        ((1 - tb ^ 2) * (1 + ta ^ 2 * tb ^ 2) / (1 - ta ^ 2 * tb ^ 2)) := <span class="lk">by</span></td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">    rw [tanh_add_eq, tanh_sub_eq]</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    change ((1 - ((ta + tb) / (1 + ta * tb)) ^ 2) + (1 - ((ta - tb) / (1 - ta * tb)) ^ 2)) / 2 = _</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">    field_simp [h1.ne&#x27;, h2.ne&#x27;, hden.ne&#x27;]; ring</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">  <span class="lk">have</span> hsb_lo : 1 - tb ^ 2 ≤ tanhSecant 0 b := <span class="lk">by</span></td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    <span class="lk">have</span> hsech := (tanhSecant_ge_sech_sq (abs_nonneg b) (<span class="lk">by</span> rw [abs_zero]; exact abs_nonneg b) (le_refl |b|)).1</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">    <span class="lk">have</span> hcb : Real.cosh (|b|) = Real.cosh b := <span class="lk">by</span></td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">      rcases le_or_gt 0 b <span class="lk">with</span> hb | hb &lt;;&gt; [rw [abs_of_nonneg hb]; rw [abs_of_neg hb, Real.cosh_neg]]</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">    rwa [hcb, sech_sq_eq_one_sub_tanh_sq] at hsech</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">  <span class="lk">have</span> hsb_hi : tanhSecant 0 b ≤ 1 := tanhSecant_le_one 0 b</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">  set c : ℝ := (1 - ta ^ 2) / (1 - ta ^ 2 * tb ^ 2)</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">  <span class="lk">have</span> hc0 : 0 ≤ c := div_nonneg (<span class="lk">by</span> linarith) hden.le</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">  <span class="lk">have</span> hc1 : c ≤ 1 := (div_le_one hden).mpr (<span class="lk">by</span> nlinarith [sq_nonneg ta, sq_nonneg tb])</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">  set r : ℝ := (1 - tb ^ 2) * (2 * ta ^ 2 * tb ^ 2) / (1 - ta ^ 2 * tb ^ 2)</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">  <span class="lk">have</span> hr0 : 0 ≤ r := div_nonneg (mul_nonneg (<span class="lk">by</span> linarith) (<span class="lk">by</span> positivity)) hden.le</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">  <span class="lk">have</span> hr1 : r ≤ 2 * tb ^ 2 := (div_le_iff₀ hden).mpr (<span class="lk">by</span> nlinarith [sq_nonneg (1 - ta ^ 2), sq_nonneg tb, sq_nonneg ta])</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">  rw [<span class="lk">show</span> tanhSecant (a - b) (a + b) - ((1 - Real.tanh (a + b) ^ 2) + (1 - Real.tanh (a - b) ^ 2)) / 2 =</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    c * ((tanhSecant 0 b - (1 - tb ^ 2)) - r) <span class="lk">by</span> rw [hsec_id, havg_id]; dsimp [c, r]; field_simp [hden.ne&#x27;]; ring,</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">    abs_mul, abs_of_nonneg hc0]</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">  <span class="lk">have</span> hinner : |(tanhSecant 0 b - (1 - tb ^ 2)) - r| ≤ 2 * tb ^ 2 := abs_le.mpr ⟨<span class="lk">by</span> linarith, <span class="lk">by</span> linarith⟩</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">  nlinarith [sq_le_sq.mpr (abs_tanh_le_abs b), abs_nonneg ((tanhSecant 0 b - (1 - tb ^ 2)) - r)]</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code"> </td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code"><span class="lc">/-- Global unit cap on `.tanh` sibling secant minus average derivative (zero `Z_max` bound, `0-P10`). -/</span></td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code"><span class="lk">theorem</span> symSecant_sub_avgDeriv_tanh_abs_le_one (a b : ℝ) :</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">    |tanhSecant (a - b) (a + b) - ((1 - Real.tanh (a + b) ^ 2) + (1 - Real.tanh (a - b) ^ 2)) / 2| ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">  <span class="lk">have</span> hs0 := tanhSecant_pos (a - b) (a + b); <span class="lk">have</span> hs1 := tanhSecant_le_one (a - b) (a + b)</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">  <span class="lk">have</span> hd1 := tanh_sq_lt_one (a + b); <span class="lk">have</span> hd2 := tanh_sq_lt_one (a - b)</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">  exact abs_le.mpr ⟨<span class="lk">by</span> nlinarith [sq_nonneg (Real.tanh (a + b)), sq_nonneg (Real.tanh (a - b))],</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">    <span class="lk">by</span> nlinarith [sq_nonneg (Real.tanh (a + b)), sq_nonneg (Real.tanh (a - b))]⟩</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code"> </td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> tanhSecant_telescope_avg (u v : ℝ) {N : ℕ} (hN : 1 ≤ N) :</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">    <span class="lk">let</span> x : ℕ → ℝ := <span class="lk">fun</span> i =&gt; u + ((i : ℝ) / (N : ℝ)) * (v - u)</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">    tanhSecant u v = (1 / (N : ℝ)) * ∑ i ∈ Finset.range N, tanhSecant (x i) (x (i + 1)) := <span class="lk">by</span></td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">  intro x</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">  <span class="lk">have</span> hNpos : (0 : ℝ) &lt; (N : ℝ) := <span class="lk">by</span> exact_mod_cast (<span class="lk">show</span> 0 &lt; N <span class="lk">by</span> omega)</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">  by_cases huv : u = v</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">  · subst huv</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">    rw [<span class="lk">show</span> (∑ i ∈ Finset.range N, tanhSecant (x i) (x (i + 1))) = (N : ℝ) * tanhSecant u u <span class="lk">by</span></td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">      simp [x, Finset.sum_const, nsmul_eq_mul]]; field_simp [hNpos.ne&#x27;]</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">  · <span class="lk">have</span> hvu : v - u ≠ 0 := sub_ne_zero.mpr (Ne.symm huv)</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">    <span class="lk">have</span> hstep : ∀ i : ℕ, x (i + 1) - x i = (v - u) / (N : ℝ) := <span class="lk">fun</span> i =&gt; <span class="lk">by</span></td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">      dsimp [x]; push_cast; field_simp [hNpos.ne&#x27;]; ring</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">    <span class="lk">have</span> hterm : ∀ i : ℕ, tanhSecant (x i) (x (i + 1)) =</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">        ((N : ℝ) / (v - u)) * (Real.tanh (x (i + 1)) - Real.tanh (x i)) := <span class="lk">fun</span> i =&gt; <span class="lk">by</span></td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">      <span class="lk">have</span> hne : x i ≠ x (i + 1) := <span class="lk">fun</span> h =&gt;</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">        div_ne_zero hvu hNpos.ne&#x27; (<span class="lk">by</span> <span class="lk">have</span> := hstep i; rw [← h, sub_self] at this; exact this.symm)</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">      simp only [tanhSecant, hne, ↓reduceIte, hstep i]; field_simp [hvu, hNpos.ne&#x27;]</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">    simp_rw [hterm, ← Finset.mul_sum, Finset.sum_range_sub (<span class="lk">fun</span> i =&gt; Real.tanh (x i)) N]</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code">    rw [<span class="lk">show</span> x 0 = u <span class="lk">by</span> simp [x], <span class="lk">show</span> x N = v <span class="lk">by</span> dsimp [x]; rw [div_self hNpos.ne&#x27;]; ring]</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    simp only [tanhSecant, huv, ↓reduceIte]; field_simp [hvu, hNpos.ne&#x27;]</td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code"> </td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> abs_convex_le_max {t x y : ℝ} (ht0 : 0 ≤ t) (ht1 : t ≤ 1) :</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">    |(1 - t) * x + t * y| ≤ max |x| |y| := <span class="lk">by</span></td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">  refine (abs_add_le _ _).trans ?_</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">  rw [abs_mul, abs_mul, abs_of_nonneg (sub_nonneg.mpr ht1), abs_of_nonneg ht0]</td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">  linarith [mul_le_mul_of_nonneg_left (le_max_left |x| |y|) (sub_nonneg.mpr ht1),</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">    mul_le_mul_of_nonneg_left (le_max_right |x| |y|) ht0]</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code"> </td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code"><span class="lc">/-- Zero-`cosh(2Z)`, zero-FTC-2 sibling step-secant asymmetry bound (`BUG-V1-A3-1` `N`-step</span></td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code"><span class="lc">telescoping + `tanh_sq_sym_diff_le`): `|(S̄₁ - S̄₂)/2| ≤ min (1/2) (2 max |a| |a&#x27;| max |b| |b&#x27;|)`. -/</span></td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code"><span class="lk">theorem</span> tanhSecant_sibling_diff_le (a b a&#x27; b&#x27; : ℝ) :</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">    |(tanhSecant (a + b) (a&#x27; + b&#x27;) - tanhSecant (a - b) (a&#x27; - b&#x27;)) / 2| ≤</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">      min (1 / 2) (2 * max |a| |a&#x27;| * max |b| |b&#x27;|) := <span class="lk">by</span></td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">  refine le_min ?_ ?_</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">  · rw [abs_div, abs_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">    exact (div_le_div_iff_of_pos_right (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)).mpr</td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">      (abs_le.mpr ⟨<span class="lk">by</span> linarith [tanhSecant_pos (a + b) (a&#x27; + b&#x27;), tanhSecant_le_one (a - b) (a&#x27; - b&#x27;)],</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">        <span class="lk">by</span> linarith [tanhSecant_le_one (a + b) (a&#x27; + b&#x27;), tanhSecant_pos (a - b) (a&#x27; - b&#x27;)]⟩)</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">  · set u1 : ℝ := a + b; set v1 : ℝ := a&#x27; + b&#x27;; set u2 : ℝ := a - b; set v2 : ℝ := a&#x27; - b&#x27;</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">    set A : ℝ := max |a| |a&#x27;|; set B : ℝ := max |b| |b&#x27;|</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">    set C : ℝ := ((v1 - u1) ^ 2 + (v2 - u2) ^ 2) / 4</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">    <span class="lk">have</span> hC_nn : 0 ≤ C := <span class="lk">by</span> dsimp [C]; positivity</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">    <span class="lk">have</span> hforN : ∀ N : ℕ, 1 ≤ N →</td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">        |(tanhSecant u1 v1 - tanhSecant u2 v2) / 2| ≤ 2 * A * B + C / (N : ℝ) := <span class="lk">fun</span> N hN =&gt; <span class="lk">by</span></td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">      <span class="lk">have</span> hNpos : (0 : ℝ) &lt; (N : ℝ) := <span class="lk">by</span> exact_mod_cast (<span class="lk">show</span> 0 &lt; N <span class="lk">by</span> omega)</td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">      <span class="lk">have</span> hN1 : (1 : ℝ) ≤ (N : ℝ) := <span class="lk">by</span> exact_mod_cast hN</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">      <span class="lk">let</span> x1 : ℕ → ℝ := <span class="lk">fun</span> i =&gt; u1 + ((i : ℝ) / (N : ℝ)) * (v1 - u1)</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">      <span class="lk">let</span> x2 : ℕ → ℝ := <span class="lk">fun</span> i =&gt; u2 + ((i : ℝ) / (N : ℝ)) * (v2 - u2)</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">      <span class="lk">have</span> hderiv : ∀ k : ℕ, k ≤ N →</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">          |(1 - Real.tanh (x1 k) ^ 2) - (1 - Real.tanh (x2 k) ^ 2)| ≤ 4 * A * B := <span class="lk">fun</span> k hk =&gt; <span class="lk">by</span></td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">        <span class="lk">let</span> t := (k : ℝ) / (N : ℝ)</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">        <span class="lk">have</span> ht1 : t ≤ 1 := (div_le_one hNpos).mpr (<span class="lk">by</span> exact_mod_cast hk)</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">        <span class="lk">have</span> hA := abs_convex_le_max (x := a) (y := a&#x27;) (<span class="lk">show</span> 0 ≤ t <span class="lk">by</span> positivity) ht1</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">        <span class="lk">have</span> hB := abs_convex_le_max (x := b) (y := b&#x27;) (<span class="lk">show</span> 0 ≤ t <span class="lk">by</span> positivity) ht1</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">        rw [<span class="lk">show</span> x1 k = ((1 - t) * a + t * a&#x27;) + ((1 - t) * b + t * b&#x27;) <span class="lk">by</span> dsimp [x1, t, u1, v1]; ring,</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">          <span class="lk">show</span> x2 k = ((1 - t) * a + t * a&#x27;) - ((1 - t) * b + t * b&#x27;) <span class="lk">by</span> dsimp [x2, t, u2, v2]; ring]</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">        <span class="lk">have</span> hAB := mul_le_mul hA hB (abs_nonneg _) ((abs_nonneg a).trans (le_max_left _ _))</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">        linarith [tanh_sq_sym_diff_le ((1 - t) * a + t * a&#x27;) ((1 - t) * b + t * b&#x27;)]</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">      <span class="lk">have</span> hseg_err : ∀ (u v : ℝ) (i : ℕ),</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">          <span class="lk">let</span> xi := u + ((i : ℝ) / (N : ℝ)) * (v - u)</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">          <span class="lk">let</span> xi1 := u + (((i + 1 : ℕ) : ℝ) / (N : ℝ)) * (v - u)</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">          |tanhSecant xi xi1 - ((1 - Real.tanh xi1 ^ 2) + (1 - Real.tanh xi ^ 2)) / 2| ≤</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">            2 * ((v - u) / (2 * (N : ℝ))) ^ 2 := <span class="lk">fun</span> u v i =&gt; <span class="lk">by</span></td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">        dsimp only</td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">        <span class="lk">let</span> m := (u + ((i : ℝ) / (N : ℝ)) * (v - u) + (u + (((i + 1 : ℕ) : ℝ) / (N : ℝ)) * (v - u))) / 2</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">        <span class="lk">let</span> h := (v - u) / (2 * (N : ℝ))</td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">        rw [<span class="lk">show</span> u + ((i : ℝ) / (N : ℝ)) * (v - u) = m - h <span class="lk">by</span></td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code">            dsimp [m, h]; push_cast; field_simp [hNpos.ne&#x27;]; ring,</td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code">          <span class="lk">show</span> u + (((i + 1 : ℕ) : ℝ) / (N : ℝ)) * (v - u) = m + h <span class="lk">by</span></td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code">            dsimp [m, h]; push_cast; field_simp [hNpos.ne&#x27;]; ring]</td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">        exact symSecant_sub_avgDeriv_tanh_le_two_sq m h</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">      <span class="lk">have</span> hseg : ∀ i ∈ Finset.range N,</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">          |(tanhSecant (x1 i) (x1 (i + 1)) - tanhSecant (x2 i) (x2 (i + 1))) / 2| ≤</td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">            2 * A * B + C / (N : ℝ) ^ 2 := <span class="lk">fun</span> i hi =&gt; <span class="lk">by</span></td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">        <span class="lk">have</span> hiN : i &lt; N := Finset.mem_range.mp hi</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">        <span class="lk">let</span> d1 := ((1 - Real.tanh (x1 (i + 1)) ^ 2) + (1 - Real.tanh (x1 i) ^ 2)) / 2</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">        <span class="lk">let</span> d2 := ((1 - Real.tanh (x2 (i + 1)) ^ 2) + (1 - Real.tanh (x2 i) ^ 2)) / 2</td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">        <span class="lk">have</span> herr1 : |tanhSecant (x1 i) (x1 (i + 1)) - d1| ≤ 2 * ((v1 - u1) / (2 * (N : ℝ))) ^ 2 :=</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">          hseg_err u1 v1 i</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">        <span class="lk">have</span> herr2 : |tanhSecant (x2 i) (x2 (i + 1)) - d2| ≤ 2 * ((v2 - u2) / (2 * (N : ℝ))) ^ 2 :=</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">          hseg_err u2 v2 i</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">        <span class="lk">have</span> hd_mid : |(d1 - d2) / 2| ≤ 2 * A * B := <span class="lk">by</span></td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">          rw [<span class="lk">show</span> (d1 - d2) / 2 = (((1 - Real.tanh (x1 (i + 1)) ^ 2) - (1 - Real.tanh (x2 (i + 1)) ^ 2)) +</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">              ((1 - Real.tanh (x1 i) ^ 2) - (1 - Real.tanh (x2 i) ^ 2))) / 4 <span class="lk">by</span> dsimp [d1, d2]; ring,</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">            abs_div, abs_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 4)]</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">          linarith [hderiv i hiN.le, hderiv (i + 1) hiN,</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">            abs_add_le ((1 - Real.tanh (x1 (i + 1)) ^ 2) - (1 - Real.tanh (x2 (i + 1)) ^ 2))</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">              ((1 - Real.tanh (x1 i) ^ 2) - (1 - Real.tanh (x2 i) ^ 2))]</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">        <span class="lk">have</span> hC_eq : ((v1 - u1) / (2 * (N : ℝ))) ^ 2 + ((v2 - u2) / (2 * (N : ℝ))) ^ 2 =</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">            C / (N : ℝ) ^ 2 := <span class="lk">by</span> dsimp [C]; field_simp [hNpos.ne&#x27;]; ring</td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">        <span class="lk">have</span> h1&#x27; : |(tanhSecant (x1 i) (x1 (i + 1)) - d1) / 2| ≤ ((v1 - u1) / (2 * (N : ℝ))) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">          rw [abs_div, abs_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]; linarith</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">        <span class="lk">have</span> h2&#x27; : |(tanhSecant (x2 i) (x2 (i + 1)) - d2) / 2| ≤ ((v2 - u2) / (2 * (N : ℝ))) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">          rw [abs_div, abs_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]; linarith</td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code">        rw [<span class="lk">show</span> (tanhSecant (x1 i) (x1 (i + 1)) - tanhSecant (x2 i) (x2 (i + 1))) / 2 =</td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code">            (d1 - d2) / 2 + (tanhSecant (x1 i) (x1 (i + 1)) - d1) / 2 -</td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code">              (tanhSecant (x2 i) (x2 (i + 1)) - d2) / 2 <span class="lk">by</span> ring]</td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code">        linarith [abs_sub ((d1 - d2) / 2 + (tanhSecant (x1 i) (x1 (i + 1)) - d1) / 2)</td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">          ((tanhSecant (x2 i) (x2 (i + 1)) - d2) / 2),</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">          abs_add_le ((d1 - d2) / 2) ((tanhSecant (x1 i) (x1 (i + 1)) - d1) / 2)]</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">      rw [tanhSecant_telescope_avg u1 v1 hN, tanhSecant_telescope_avg u2 v2 hN,</td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">        <span class="lk">show</span> ((1 / (N : ℝ)) * ∑ i ∈ Finset.range N, tanhSecant (x1 i) (x1 (i + 1)) -</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">            (1 / (N : ℝ)) * ∑ i ∈ Finset.range N, tanhSecant (x2 i) (x2 (i + 1))) / 2 =</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">          (1 / (N : ℝ)) * ∑ i ∈ Finset.range N,</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">            (tanhSecant (x1 i) (x1 (i + 1)) - tanhSecant (x2 i) (x2 (i + 1))) / 2 <span class="lk">by</span></td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">          rw [← mul_sub, mul_div_assoc, ← Finset.sum_sub_distrib, Finset.sum_div],</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">        abs_mul, abs_of_pos (one_div_pos.mpr hNpos)]</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">      <span class="lk">calc</span> (1 / (N : ℝ)) *</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">            |∑ i ∈ Finset.range N, (tanhSecant (x1 i) (x1 (i + 1)) - tanhSecant (x2 i) (x2 (i + 1))) / 2|</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">          ≤ (1 / (N : ℝ)) * ∑ _i ∈ Finset.range N, (2 * A * B + C / (N : ℝ) ^ 2) :=</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">            mul_le_mul_of_nonneg_left ((Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum hseg))</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">              (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">        _ = 2 * A * B + C / (N : ℝ) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">            rw [Finset.sum_const, Finset.card_range, nsmul_eq_mul]; field_simp [hNpos.ne&#x27;]</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">        _ ≤ 2 * A * B + C / (N : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">            linarith [div_le_div_of_nonneg_left hC_nn hNpos (<span class="lk">show</span> (N : ℝ) ≤ (N : ℝ) ^ 2 <span class="lk">by</span> nlinarith [hN1])]</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">    by_contra! hlt</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">    set ε : ℝ := |(tanhSecant u1 v1 - tanhSecant u2 v2) / 2| - 2 * A * B</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">    <span class="lk">have</span> hε : 0 &lt; ε := sub_pos.mpr hlt</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">    <span class="lk">let</span> N : ℕ := Nat.ceil (C / ε) + 1</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">    <span class="lk">have</span> hN_gt : C / ε &lt; (N : ℝ) := <span class="lk">by</span> dsimp [N]; push_cast; linarith [Nat.le_ceil (C / ε)]</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">    <span class="lk">have</span> hNpos : (0 : ℝ) &lt; (N : ℝ) := <span class="lk">by</span> dsimp [N]; positivity</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code">    <span class="lk">have</span> hdiv : C / (N : ℝ) &lt; ε :=</td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">      (div_lt_iff₀ hNpos).mpr (((div_lt_iff₀ hε).mp hN_gt).trans_eq (mul_comm _ _))</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code">    linarith [hforN N (Nat.succ_le_succ (Nat.zero_le _))]</td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code"> </td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code"><span class="lc">/-! ## Section 4 — Zero-`ℓ_∞` Pure-`L⁴` Euler Defect &amp; Two-Step Bulk–Outlier Secant Leak -/</span></td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code"> </td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_sq_mul_sq_le_pow4 {m : ℕ} (s : Finset (Fin m)) (u v : Fin m → ℝ) :</td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">    (∑ j ∈ s, u j ^ 2 * v j ^ 2) ^ 2 ≤ (∑ j ∈ s, u j ^ 4) * (∑ j ∈ s, v j ^ 4) := <span class="lk">by</span></td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">  <span class="lk">have</span> h := Finset.sum_mul_sq_le_sq_mul_sq s (<span class="lk">fun</span> j =&gt; u j ^ 2) (<span class="lk">fun</span> j =&gt; v j ^ 2)</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code">  <span class="lk">have</span> h1 : (∑ j ∈ s, (u j ^ 2) ^ 2) = ∑ j ∈ s, u j ^ 4 := Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code">  <span class="lk">have</span> h2 : (∑ j ∈ s, (v j ^ 2) ^ 2) = ∑ j ∈ s, v j ^ 4 := Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">  rwa [h1, h2] at h</td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code"> </td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code"><span class="lc">/-- Zero-`ℓ_∞` global `L⁴` Euler defect bound (`(∑ |q_j| |z_j|³)⁴ ≤ (∑ q_j⁴) (∑ z_j⁴)³`, `0-P10`). -/</span></td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code"><span class="lk">theorem</span> l4_euler_defect_bound {m : ℕ} (q z : Fin m → ℝ) :</td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code">    (∑ j : Fin m, |q j| * |z j| ^ 3) ^ 4 ≤</td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">      (∑ j : Fin m, q j ^ 4) * (∑ j : Fin m, z j ^ 4) ^ 3 := <span class="lk">by</span></td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code">  <span class="lk">have</span> hcs1 : (∑ j : Fin m, |q j| * |z j| ^ 3) ^ 2 ≤</td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code">      (∑ j : Fin m, q j ^ 2 * z j ^ 2) * (∑ j : Fin m, z j ^ 4) := <span class="lk">by</span></td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code">    <span class="lk">have</span> h := Finset.sum_mul_sq_le_sq_mul_sq (Finset.univ : Finset (Fin m))</td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code">      (<span class="lk">fun</span> j =&gt; |q j| * |z j|) (<span class="lk">fun</span> j =&gt; z j ^ 2)</td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code">    <span class="lk">have</span> hL : (∑ j : Fin m, (|q j| * |z j|) * z j ^ 2) = ∑ j : Fin m, |q j| * |z j| ^ 3 :=</td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code">      Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> rw [← sq_abs (z j)]; ring</td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code">    <span class="lk">have</span> hR1 : (∑ j : Fin m, (|q j| * |z j|) ^ 2) = ∑ j : Fin m, q j ^ 2 * z j ^ 2 :=</td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code">      Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> rw [mul_pow, sq_abs, sq_abs]</td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code">    <span class="lk">have</span> hR2 : (∑ j : Fin m, (z j ^ 2) ^ 2) = ∑ j : Fin m, z j ^ 4 :=</td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code">      Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code">    rwa [hL, hR1, hR2] at h</td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code">  <span class="lk">have</span> hcs2 := sum_sq_mul_sq_le_pow4 Finset.univ q z</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">  <span class="lk">calc</span> (∑ j : Fin m, |q j| * |z j| ^ 3) ^ 4</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code">      ≤ ((∑ j : Fin m, q j ^ 2 * z j ^ 2) * (∑ j : Fin m, z j ^ 4)) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code">        rw [<span class="lk">show</span> (4 : ℕ) = 2 * 2 <span class="lk">by</span> rfl, pow_mul]; exact pow_le_pow_left₀ (sq_nonneg _) hcs1 2</td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code">    _ = (∑ j : Fin m, q j ^ 2 * z j ^ 2) ^ 2 * (∑ j : Fin m, z j ^ 4) ^ 2 := <span class="lk">by</span> ring</td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">    _ ≤ ((∑ j : Fin m, q j ^ 4) * (∑ j : Fin m, z j ^ 4)) * (∑ j : Fin m, z j ^ 4) ^ 2 :=</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">        mul_le_mul_of_nonneg_right hcs2 (sq_nonneg _)</td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">    _ = (∑ j : Fin m, q j ^ 4) * (∑ j : Fin m, z j ^ 4) ^ 3 := <span class="lk">by</span> ring</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code"> </td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code"><span class="lc">/-- Zero-`ℓ_∞`, zero-`cosh(2Z)` two-step bulk-plus-outlier (`U₂ = Ut ∩ Ut1`, `BUG-V1-A3-3`) `L⁴`</span></td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code"><span class="lc">secant-leak bound (`Theorem A3(3b)` + `BUG-V1-A3-1`), plus `0 &lt; (Ut ∩ Ut1).card`-guarded IPR form. -/</span></td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code"><span class="lk">theorem</span> bulk_outlier_l4_secant_leak_bound {m : ℕ} (Ut Ut1 : Finset (Fin m))</td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code">    (zPlus_t zF_t zPlus_t1 zF_t1 dzC : Fin m → ℝ) {Z0 : ℝ}</td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code">    (hUt : ∀ j ∈ Ut, |zPlus_t j| ≤ Z0) (hUt1 : ∀ j ∈ Ut1, |zPlus_t1 j| ≤ Z0) :</td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code">    <span class="lk">let</span> U2 : Finset (Fin m) := Ut ∩ Ut1</td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code">    <span class="lk">let</span> zF_bar : Fin m → ℝ := <span class="lk">fun</span> j =&gt; max |zF_t j| |zF_t1 j|</td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code">    <span class="lk">let</span> dSF : Fin m → ℝ := <span class="lk">fun</span> j =&gt;</td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code">      (tanhSecant (zPlus_t j + zF_t j / Real.sqrt 2) (zPlus_t1 j + zF_t1 j / Real.sqrt 2) -</td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">        tanhSecant (zPlus_t j - zF_t j / Real.sqrt 2) (zPlus_t1 j - zF_t1 j / Real.sqrt 2)) / 2</td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">    (∑ j : Fin m, (dSF j * dzC j) ^ 2 ≤</td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">      2 * Z0 ^ 2 * Real.sqrt ((∑ j ∈ U2, zF_bar j ^ 4) * (∑ j ∈ U2, dzC j ^ 4)) +</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">        (1 / 4 : ℝ) * ∑ j ∈ Finset.univ \ U2, dzC j ^ 2) ∧</td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">    (∀ {K4_F K4_C : ℝ}, 0 &lt; U2.card → 0 ≤ K4_F → 0 ≤ K4_C →</td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">      ∑ j ∈ U2, zF_bar j ^ 4 ≤ (K4_F / (U2.card : ℝ)) * (∑ j ∈ U2, zF_bar j ^ 2) ^ 2 →</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">      ∑ j ∈ U2, dzC j ^ 4 ≤ (K4_C / (U2.card : ℝ)) * (∑ j ∈ U2, dzC j ^ 2) ^ 2 →</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code">      ∑ j : Fin m, (dSF j * dzC j) ^ 2 ≤</td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code">        2 * Z0 ^ 2 * (Real.sqrt (K4_F * K4_C) / (U2.card : ℝ)) *</td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code">          (∑ j ∈ U2, zF_bar j ^ 2) * (∑ j ∈ U2, dzC j ^ 2) +</td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code">          (1 / 4 : ℝ) * ∑ j ∈ Finset.univ \ U2, dzC j ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code">  intro U2 zF_bar dSF</td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code">  <span class="lk">have</span> hsplit : ∑ j : Fin m, (dSF j * dzC j) ^ 2 =</td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code">      (∑ j ∈ U2, (dSF j * dzC j) ^ 2) + ∑ j ∈ Finset.univ \ U2, (dSF j * dzC j) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code">    rw [add_comm, Finset.sum_sdiff (Finset.subset_univ U2)]</td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code">  <span class="lk">have</span> hbulk_pt : ∀ j ∈ U2, (dSF j * dzC j) ^ 2 ≤ 2 * Z0 ^ 2 * (zF_bar j ^ 2 * dzC j ^ 2) := <span class="lk">fun</span> j hj =&gt; <span class="lk">by</span></td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code">    obtain ⟨hjt, hjt1⟩ := Finset.mem_inter.mp hj</td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code">    <span class="lk">have</span> hmaxA : max |zPlus_t j| |zPlus_t1 j| ≤ Z0 := max_le (hUt j hjt) (hUt1 j hjt1)</td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code">    <span class="lk">have</span> hs2 : 0 &lt; Real.sqrt 2 := Real.sqrt_pos.mpr (<span class="lk">by</span> norm_num)</td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code">    <span class="lk">have</span> hmaxB : max |zF_t j / Real.sqrt 2| |zF_t1 j / Real.sqrt 2| = zF_bar j / Real.sqrt 2 := <span class="lk">by</span></td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code">      simp only [abs_div, abs_of_pos hs2, zF_bar]</td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code">      rcases le_total |zF_t j| |zF_t1 j| <span class="lk">with</span> h | h &lt;;&gt;</td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code">        [rw [max_eq_right h, max_eq_right (div_le_div_of_nonneg_right h hs2.le)];</td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code">         rw [max_eq_left h, max_eq_left (div_le_div_of_nonneg_right h hs2.le)]]</td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code">    <span class="lk">have</span> hd_le : |dSF j| ≤ Real.sqrt 2 * Z0 * zF_bar j := <span class="lk">by</span></td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code">      <span class="lk">have</span> h1 := (tanhSecant_sibling_diff_le (zPlus_t j) (zF_t j / Real.sqrt 2)</td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code">        (zPlus_t1 j) (zF_t1 j / Real.sqrt 2)).trans (min_le_right _ _)</td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code">      rw [hmaxB] at h1</td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">      refine (h1.trans (mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hmaxA (<span class="lk">by</span> norm_num))</td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">        (div_nonneg ((abs_nonneg _).trans (le_max_left _ _)) hs2.le))).trans_eq ?_</td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">      field_simp [hs2.ne&#x27;]; rw [Real.sq_sqrt (<span class="lk">by</span> norm_num : (0 : ℝ) ≤ 2)]; ring</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code">    <span class="lk">have</span> hsq : dSF j ^ 2 ≤ 2 * Z0 ^ 2 * zF_bar j ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code">      rw [← sq_abs (dSF j)]</td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code">      exact (pow_le_pow_left₀ (abs_nonneg _) hd_le 2).trans_eq (<span class="lk">by</span> rw [mul_pow, mul_pow, Real.sq_sqrt (<span class="lk">by</span> norm_num)])</td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code">    nlinarith [sq_nonneg (dzC j), <span class="lk">show</span> (dSF j * dzC j) ^ 2 = dSF j ^ 2 * dzC j ^ 2 <span class="lk">by</span> ring]</td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code">  <span class="lk">have</span> hout_pt : ∀ j ∈ Finset.univ \ U2, (dSF j * dzC j) ^ 2 ≤ (1 / 4 : ℝ) * dzC j ^ 2 := <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code">    <span class="lk">have</span> hd_half : |dSF j| ≤ 1 / 2 := (tanhSecant_sibling_diff_le (zPlus_t j)</td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code">      (zF_t j / Real.sqrt 2) (zPlus_t1 j) (zF_t1 j / Real.sqrt 2)).trans (min_le_left _ _)</td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">    <span class="lk">have</span> hsq : dSF j ^ 2 ≤ (1 / 2 : ℝ) ^ 2 := <span class="lk">by</span> rw [← sq_abs (dSF j)]; exact pow_le_pow_left₀ (abs_nonneg _) hd_half 2</td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">    nlinarith [sq_nonneg (dzC j), <span class="lk">show</span> (dSF j * dzC j) ^ 2 = dSF j ^ 2 * dzC j ^ 2 <span class="lk">by</span> ring]</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code">  <span class="lk">have</span> hclause1 : ∑ j : Fin m, (dSF j * dzC j) ^ 2 ≤</td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code">      2 * Z0 ^ 2 * Real.sqrt ((∑ j ∈ U2, zF_bar j ^ 4) * (∑ j ∈ U2, dzC j ^ 4)) +</td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code">        (1 / 4 : ℝ) * ∑ j ∈ Finset.univ \ U2, dzC j ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code">    rw [hsplit]</td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code">    refine add_le_add ((Finset.sum_le_sum hbulk_pt).trans ?_)</td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">      (<span class="lk">by</span> simpa [← Finset.mul_sum] using Finset.sum_le_sum hout_pt)</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">    rw [← Finset.mul_sum]</td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">    exact mul_le_mul_of_nonneg_left (Real.le_sqrt_of_sq_le (sum_sq_mul_sq_le_pow4 U2 zF_bar dzC)) (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">  refine ⟨hclause1, <span class="lk">fun</span> {K4_F K4_C} hU2 hKF hKC hiprF hiprC =&gt; hclause1.trans ?_⟩</td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">  <span class="lk">have</span> hU2_pos : (0 : ℝ) &lt; (U2.card : ℝ) := Nat.cast_pos.mpr hU2</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">  set SF : ℝ := ∑ j ∈ U2, zF_bar j ^ 2; set SC : ℝ := ∑ j ∈ U2, dzC j ^ 2</td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">  <span class="lk">have</span> hSF_nn : 0 ≤ SF := Finset.sum_nonneg <span class="lk">fun</span> j _ =&gt; sq_nonneg _</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">  <span class="lk">have</span> hSC_nn : 0 ≤ SC := Finset.sum_nonneg <span class="lk">fun</span> j _ =&gt; sq_nonneg _</td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">  <span class="lk">have</span> hprod4 : (∑ j ∈ U2, zF_bar j ^ 4) * (∑ j ∈ U2, dzC j ^ 4) ≤</td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">      (K4_F * K4_C) * (SF * SC / (U2.card : ℝ)) ^ 2 :=</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">    (mul_le_mul hiprF hiprC (Finset.sum_nonneg <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> positivity) (<span class="lk">by</span> positivity)).trans_eq (<span class="lk">by</span> ring)</td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">  <span class="lk">have</span> hsqrt_le : Real.sqrt ((∑ j ∈ U2, zF_bar j ^ 4) * (∑ j ∈ U2, dzC j ^ 4)) ≤</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">      (Real.sqrt (K4_F * K4_C) / (U2.card : ℝ)) * SF * SC :=</td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code">    (Real.sqrt_le_sqrt hprod4).trans_eq (<span class="lk">by</span></td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code">      rw [Real.sqrt_mul (mul_nonneg hKF hKC), Real.sqrt_sq (<span class="lk">by</span> positivity)]; ring)</td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code">  linarith [mul_le_mul_of_nonneg_left hsqrt_le (<span class="lk">by</span> positivity : 0 ≤ 2 * Z0 ^ 2)]</td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code"> </td></tr>
+<tr id="L496"><td class="ln"><a href="#L496">496</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L497"><td class="ln"><a href="#L497">497</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L498"><td class="ln"><a href="#L498">498</a></td><td class="code"><span class="lk">end</span> Paper.DeepClosure</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Ch2MetricJetCoupling.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Ch2MetricJetCoupling.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Ch2MetricJetCoupling.lean</span>
+          <div class="code-meta">
+            <span>391 lines</span>
+            <span>12 decls</span>
+            <a href="../raw/Paper/Ch2MetricJetCoupling.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"> </td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"># Paper.Ch2MetricJetCoupling — Metric Birth from Singular Fibers &amp; EoS–Jet Coupling</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Formalizes the two exact coupling theorems uniting Manifold Geometry (Part A Gauss–Newton metric)</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">and Jet Harmonics (Part B / second-order jet `D²Φ`):</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">1. `theorem_3_1_metric_birth_equation` (Metric Birth from Singular Fibers):</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">   Along `θ(t) = θ₀ + t • u` with linearized first jet</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   `DPhi_t t v = DPhi0 v + t • D2Phi0 u v + R t v` and Part A metric</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   `gA_t t v = D2l (DPhi_t t v) (DPhi_t t v)`:</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">   - **(a)** At `t = 0` with `R 0 v = 0`, `gA_t 0 v = 0` for every `v ∈ LinearMap.ker DPhi0`.</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">   - **(b)** Exact birth expansion on `v ∈ LinearMap.ker DPhi0`:</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">     `gA_t t v = t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v) + t * (D2l (D2Phi0 u v) (R t v) + D2l (R t v) (D2Phi0 u v)) + D2l (R t v) (R t v)`,</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">     reducing to `t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v)` when `R t v = 0`, which is strictly</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">     positive for `t ≠ 0` whenever `D2Phi0 u v ≠ 0` and `D2l` is strictly positive definite.</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lc">2. `theorem_3_2_metric_evolution_and_eos_coupling` ($n = 3$ Metric Evolution &amp; EoS Coupling):</span></td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lc">   For a pushforward curve `φ : ℝ → F` (`φ(s) = DPhi_{θ + s • w} u`) with `HasDerivAt φ q 0`</span></td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lc">   (`q = D2Phi(u, w)`), a constant symmetric continuous bilinear form `B : F →L[ℝ] F →L[ℝ] ℝ`,</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lc">   and a loss-side cubic curvature factor `c : ℝ → ℝ` with `HasDerivAt c c&#x27; 0`:</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lc">   - **(a)** `HasDerivAt (fun s =&gt; B (φ s) (φ s)) (2 * B q (φ 0)) 0`.</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lc">   - **(b)** `HasDerivAt (fun s =&gt; c s * B (φ s) (φ s)) (c&#x27; * B (φ 0) (φ 0) + 2 * c 0 * B q (φ 0)) 0`.</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lc">   - **(c)** EoS self-stabilization sign law: when `c&#x27; = 0` and `0 &lt; c 0`, a negative</span></td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lc">     sharpness-gradient direction (`B q (φ 0) &lt; 0`) strictly decreases sharpness (`deriv &lt; 0`),</span></td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">     whereas for linear models (`q = 0`, i.e., `D²Φ = 0`) with `c&#x27; = 0`, `deriv = 0`.</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"> </td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lk">namespace</span> Paper.Ch2MetricJetCoupling</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"> </td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">open</span> Paper.Shared</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"> </td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"> </td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lc">/-! ## Section 1: Metric Birth from Singular Fibers (Theorem 3.1) -/</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"> </td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code"><span class="lc">/-- Linearized first jet along a path `θ(t) = θ₀ + t • u` with first-order differential</span></td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code"><span class="lc">`DPhi0 : U →ₗ[ℝ] F`, second-order jet `D2Phi0 : U →ₗ[ℝ] U →ₗ[ℝ] F`, and remainder</span></td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"><span class="lc">`R : ℝ → U → F`: `DPhi_t(t)(v) = DPhi0 v + t • D2Phi0 u v + R t v`. -/</span></td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"><span class="lk">def</span> linearizedFirstJet {U F : Type*} [AddCommGroup U] [Module ℝ U] [AddCommGroup F] [Module ℝ F]</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    (DPhi0 : U →ₗ[ℝ] F) (D2Phi0 : U →ₗ[ℝ] U →ₗ[ℝ] F) (R : ℝ → U → F)</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">    (u : U) (t : ℝ) (v : U) : F :=</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  DPhi0 v + t • D2Phi0 u v + R t v</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"> </td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lc">/-- Time-dependent Part A pullback metric induced by `linearizedFirstJet` and a bilinear loss</span></td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"><span class="lc">Hessian `D2l : F →ₗ[ℝ] F →ₗ[ℝ] ℝ`: `g_A(t)(v, v) = D²ℓ(DΦ_t(v), DΦ_t(v))`. -/</span></td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"><span class="lk">def</span> partAMetricAt {U F : Type*} [AddCommGroup U] [Module ℝ U] [AddCommGroup F] [Module ℝ F]</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">    (DPhi0 : U →ₗ[ℝ] F) (D2Phi0 : U →ₗ[ℝ] U →ₗ[ℝ] F) (D2l : F →ₗ[ℝ] F →ₗ[ℝ] ℝ)</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">    (R : ℝ → U → F) (u : U) (t : ℝ) (v : U) : ℝ :=</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">  D2l (linearizedFirstJet DPhi0 D2Phi0 R u t v) (linearizedFirstJet DPhi0 D2Phi0 R u t v)</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"> </td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"><span class="lc">/-- **Theorem 3.1 (Metric Birth Equation from Singular Fibers)**:</span></td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"><span class="lc">1. At `t = 0` with `R 0 v = 0`, the Part A metric vanishes on `LinearMap.ker DPhi0`.</span></td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lc">2. For every `v ∈ LinearMap.ker DPhi0` and `t : ℝ`, `partAMetricAt` obeys the exact birth</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code"><span class="lc">   expansion in powers of `t` and the remainder `R t v`.</span></td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code"><span class="lc">3. When `R t v = 0`, `partAMetricAt` equals `t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v)`.</span></td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code"><span class="lc">4. If `D2l` is strictly positive definite, `D2Phi0 u v ≠ 0`, and `t ≠ 0`, then</span></td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code"><span class="lc">   `partAMetricAt ... t v &gt; 0` strictly. -/</span></td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code"><span class="lk">theorem</span> theorem_3_1_metric_birth_equation</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    {U F : Type*} [AddCommGroup U] [Module ℝ U] [AddCommGroup F] [Module ℝ F]</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    (DPhi0 : U →ₗ[ℝ] F) (D2Phi0 : U →ₗ[ℝ] U →ₗ[ℝ] F) (D2l : F →ₗ[ℝ] F →ₗ[ℝ] ℝ)</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">    (R : ℝ → U → F) (u : U) :</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">    (∀ v ∈ LinearMap.ker DPhi0, R 0 v = 0 →</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">      partAMetricAt DPhi0 D2Phi0 D2l R u 0 v = 0) ∧</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">    (∀ v ∈ LinearMap.ker DPhi0, ∀ t : ℝ,</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">      partAMetricAt DPhi0 D2Phi0 D2l R u t v =</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">        t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v) +</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">          t * (D2l (D2Phi0 u v) (R t v) + D2l (R t v) (D2Phi0 u v)) +</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">          D2l (R t v) (R t v)) ∧</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">    (∀ v ∈ LinearMap.ker DPhi0, ∀ t : ℝ, R t v = 0 →</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">      partAMetricAt DPhi0 D2Phi0 D2l R u t v =</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">        t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v)) ∧</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    ((∀ y : F, y ≠ 0 → 0 &lt; D2l y y) →</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">      ∀ v ∈ LinearMap.ker DPhi0, ∀ t : ℝ,</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">        R t v = 0 → D2Phi0 u v ≠ 0 → t ≠ 0 →</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">        0 &lt; partAMetricAt DPhi0 D2Phi0 D2l R u t v) := <span class="lk">by</span></td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">  <span class="lk">have</span> hvanish : ∀ v ∈ LinearMap.ker DPhi0, R 0 v = 0 →</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">      partAMetricAt DPhi0 D2Phi0 D2l R u 0 v = 0 := <span class="lk">by</span></td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">    intro v hv hR0</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">    unfold partAMetricAt linearizedFirstJet</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    <span class="lk">have</span> hv0 : DPhi0 v = 0 := LinearMap.mem_ker.mp hv</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">    simp [hv0, hR0]</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">  <span class="lk">have</span> hexp : ∀ v ∈ LinearMap.ker DPhi0, ∀ t : ℝ,</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">      partAMetricAt DPhi0 D2Phi0 D2l R u t v =</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">        t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v) +</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">          t * (D2l (D2Phi0 u v) (R t v) + D2l (R t v) (D2Phi0 u v)) +</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">          D2l (R t v) (R t v) := <span class="lk">by</span></td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    intro v hv t</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    unfold partAMetricAt linearizedFirstJet</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">    <span class="lk">have</span> hv0 : DPhi0 v = 0 := LinearMap.mem_ker.mp hv</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    rw [hv0, zero_add]</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">    simp only [map_add, map_smul, LinearMap.add_apply, LinearMap.smul_apply, smul_eq_mul]</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">    ring</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">  <span class="lk">have</span> hquad : ∀ v ∈ LinearMap.ker DPhi0, ∀ t : ℝ, R t v = 0 →</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">      partAMetricAt DPhi0 D2Phi0 D2l R u t v =</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">        t ^ 2 * D2l (D2Phi0 u v) (D2Phi0 u v) := <span class="lk">by</span></td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">    intro v hv t hRt</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">    rw [hexp v hv t, hRt]</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">    simp only [map_zero, LinearMap.zero_apply, add_zero, mul_zero]</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">  refine ⟨hvanish, hexp, hquad, ?_⟩</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">  intro hpos v hv t hRt hq_ne ht_ne</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">  rw [hquad v hv t hRt]</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">  exact mul_pos (sq_pos_of_ne_zero ht_ne) (hpos (D2Phi0 u v) hq_ne)</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code"> </td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code"><span class="lc">/-! ## Section 2: n = 3 Metric Evolution &amp; EoS Self-Stabilization (Theorem 3.2) -/</span></td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code"> </td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code"><span class="lc">/-- Exact derivative of a quadratic metric curve `s ↦ B (φ s) (φ s)` for a constant symmetric</span></td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code"><span class="lc">continuous bilinear form `B` along a curve `φ` with `HasDerivAt φ q 0`. -/</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code"><span class="lk">lemma</span> metric_curve_hasDerivAt</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">    (B : F →L[ℝ] F →L[ℝ] ℝ) (hB_symm : ∀ x y : F, B x y = B y x)</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">    (φ : ℝ → F) (q : F) (hφ : HasDerivAt φ q 0) :</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">    HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; B (φ s) (φ s)) (2 * B q (φ 0)) 0 := <span class="lk">by</span></td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">  <span class="lk">have</span> hB_left : HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; B (φ s)) (B q) 0 :=</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    (B.hasFDerivAt : HasFDerivAt B B (φ 0)).comp_hasDerivAt 0 hφ</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">  refine (hB_left.clm_apply hφ).congr_deriv ?_</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">  rw [hB_symm (φ 0) q]</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">  ring</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code"> </td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code"><span class="lc">/-- Exact derivative of `s ↦ c s * B (φ s) (φ s)` combining a loss-side cubic curvature term</span></td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code"><span class="lc">`c&#x27;` and the second-jet coupling term `2 * c 0 * B q (φ 0)`. -/</span></td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code"><span class="lk">lemma</span> weighted_metric_curve_hasDerivAt</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">    {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">    (B : F →L[ℝ] F →L[ℝ] ℝ) (hB_symm : ∀ x y : F, B x y = B y x)</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">    (φ : ℝ → F) (q : F) (hφ : HasDerivAt φ q 0)</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    (c : ℝ → ℝ) (c&#x27; : ℝ) (hc : HasDerivAt c c&#x27; 0) :</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">    HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s))</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">      (c&#x27; * B (φ 0) (φ 0) + 2 * c 0 * B q (φ 0)) 0 := <span class="lk">by</span></td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">  <span class="lk">have</span> hB := metric_curve_hasDerivAt B hB_symm φ q hφ</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">  refine (hc.mul hB).congr_deriv ?_</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">  ring</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code"> </td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code"><span class="lc">/-- **Theorem 3.2 ($n = 3$ Metric Evolution &amp; Edge-of-Stability Coupling)**:</span></td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code"><span class="lc">For a constant symmetric continuous bilinear form `B : F →L[ℝ] F →L[ℝ] ℝ`, a tangent-pushforward</span></td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code"><span class="lc">curve `φ : ℝ → F` with `HasDerivAt φ q 0` (`q = D²Φ(u, w)`), and a scalar curvature factor</span></td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code"><span class="lc">`c : ℝ → ℝ` with `HasDerivAt c c&#x27; 0`:</span></td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"><span class="lc">1. **(a) Constant-metric evolution**: `s ↦ B (φ s) (φ s)` has derivative `2 * B q (φ 0)` at `0`.</span></td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"><span class="lc">2. **(b) Cubic + second-jet evolution**: `s ↦ c s * B (φ s) (φ s)` has derivative</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lc">   `c&#x27; * B (φ 0) (φ 0) + 2 * c 0 * B q (φ 0)` at `0`.</span></td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lc">3. **(c) EoS self-stabilization sign law**: when `c&#x27; = 0` and `0 &lt; c 0`, moving along a</span></td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"><span class="lc">   direction with `B q (φ 0) &lt; 0` strictly decreases sharpness (`deriv &lt; 0`), whereas for</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lc">   linear models (`q = 0`, representing `D²Φ = 0`) with `c&#x27; = 0`, the sharpness derivative is `0`. -/</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"><span class="lk">theorem</span> theorem_3_2_metric_evolution_and_eos_coupling</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">    {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    (B : F →L[ℝ] F →L[ℝ] ℝ) (hB_symm : ∀ x y : F, B x y = B y x)</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    (φ : ℝ → F) (q : F) (hφ : HasDerivAt φ q 0)</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    (c : ℝ → ℝ) (c&#x27; : ℝ) (hc : HasDerivAt c c&#x27; 0) :</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">    (HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; B (φ s) (φ s)) (2 * B q (φ 0)) 0 ∧</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; B (φ s) (φ s)) 0 = 2 * B q (φ 0)) ∧</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    (HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s))</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">        (c&#x27; * B (φ 0) (φ 0) + 2 * c 0 * B q (φ 0)) 0 ∧</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s)) 0 =</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">        c&#x27; * B (φ 0) (φ 0) + 2 * c 0 * B q (φ 0)) ∧</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">    ((c&#x27; = 0 → 0 &lt; c 0 → B q (φ 0) &lt; 0 →</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s)) 0 &lt; 0) ∧</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">     (q = 0 → c&#x27; = 0 →</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s)) 0 = 0)) := <span class="lk">by</span></td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">  <span class="lk">have</span> hA := metric_curve_hasDerivAt B hB_symm φ q hφ</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">  <span class="lk">have</span> hB := weighted_metric_curve_hasDerivAt B hB_symm φ q hφ c c&#x27; hc</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  <span class="lk">have</span> hdB : deriv (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s)) 0 =</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">      c&#x27; * B (φ 0) (φ 0) + 2 * c 0 * B q (φ 0) := hB.deriv</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">  refine ⟨⟨hA, hA.deriv⟩, ⟨hB, hdB⟩, ?_, ?_⟩</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">  · intro hc&#x27; hc0 hneg</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">    rw [hdB, hc&#x27;, zero_mul, zero_add]</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">    exact mul_neg_of_pos_of_neg (<span class="lk">by</span> linarith) hneg</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  · intro hq hc&#x27;</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    rw [hdB, hq, hc&#x27;, zero_mul, zero_add, B.map_zero, zero_apply, mul_zero]</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code"> </td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code"><span class="lc">/-- Explicit `(DPhi, D2Phi, u, w)` specialization of Theorem 3.2(c): when `φ 0 = DPhi u` and</span></td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code"><span class="lc">`q = D2Phi u w`, EoS self-stabilization holds along any negative sharpness-gradient direction</span></td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code"><span class="lc">`B (D2Phi u w) (DPhi u) &lt; 0` when `c&#x27; = 0` and `0 &lt; c 0`, while linear models (`D2Phi = 0`)</span></td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code"><span class="lc">cannot exhibit EoS self-stabilization when `c&#x27; = 0`. -/</span></td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code"><span class="lk">lemma</span> eos_coupling_with_second_jet</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    {U F : Type*} [AddCommGroup U] [Module ℝ U] [NormedAddCommGroup F] [NormedSpace ℝ F]</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    (B : F →L[ℝ] F →L[ℝ] ℝ) (hB_symm : ∀ x y : F, B x y = B y x)</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">    (DPhi : U →ₗ[ℝ] F) (D2Phi : U →ₗ[ℝ] U →ₗ[ℝ] F) (u w : U)</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    (φ : ℝ → F) (hφ0 : φ 0 = DPhi u) (hφ : HasDerivAt φ (D2Phi u w) 0)</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">    (c : ℝ → ℝ) (c&#x27; : ℝ) (hc : HasDerivAt c c&#x27; 0) :</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">    (c&#x27; = 0 → 0 &lt; c 0 → B (D2Phi u w) (DPhi u) &lt; 0 →</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s)) 0 &lt; 0) ∧</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    (D2Phi = 0 → c&#x27; = 0 →</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; c s * B (φ s) (φ s)) 0 = 0) := <span class="lk">by</span></td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  <span class="lk">have</span> h := theorem_3_2_metric_evolution_and_eos_coupling B hB_symm φ (D2Phi u w) hφ c c&#x27; hc</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  refine ⟨?_, ?_⟩</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">  · intro hc&#x27; hc0 hneg</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    exact h.2.2.1 hc&#x27; hc0 (<span class="lk">by</span> simpa [hφ0] using hneg)</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">  · intro hlin hc&#x27;</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">    exact h.2.2.2 (<span class="lk">by</span> simp [hlin]) hc&#x27;</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code"> </td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code"><span class="lc">/-! ## Section 3: Cokernel Schur-Complement Metric Birth &amp; General Bilinear Family Evolution -/</span></td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code"> </td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code"><span class="lc">/-- **Theorem 3.1b (True Cokernel Metric Birth via Schur Complement vs. Pure Kernel Rotation)**:</span></td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code"><span class="lc">Given `v ∈ ker DPhi0`, `q = D2Phi0 u v`, and a `D2l`-orthogonal decomposition</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code"><span class="lc">`q = DPhi0 w_star + q_perp` (so `q_perp` represents the cokernel class `[q] ∈ coker DPhi0`):</span></td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code"><span class="lc">1. For every compensating tangent `w : U` (modding out kernel rotation along `im DPhi0`),</span></td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code"><span class="lc">   `D2l (t • DPhi0 w + t • q) (t • DPhi0 w + t • q) = t ^ 2 * D2l q_perp q_perp + t ^ 2 * D2l (DPhi0 (w + w_star)) (DPhi0 (w + w_star))`.</span></td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code"><span class="lc">2. **True Metric Birth (`q ∉ im DPhi0`, i.e., `q_perp ≠ 0`)**: when `D2l` is strictly positive</span></td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code"><span class="lc">   definite and `t ≠ 0`, the Schur complement `t ^ 2 * D2l q_perp q_perp` is strictly positive</span></td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code"><span class="lc">   and lower-bounds every compensated tangent `w : U` (attained at `w = -w_star`).</span></td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code"><span class="lc">3. **Pure Kernel Rotation (`q ∈ im DPhi0`, i.e., `q_perp = 0`)**: choosing `w = -w_star`</span></td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code"><span class="lc">   gives `t • DPhi0 w + t • q = 0` and zero metric, proving that `q ≠ 0` alone does not imply</span></td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code"><span class="lc">   rank increase. -/</span></td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code"><span class="lk">theorem</span> theorem_3_1b_cokernel_schur_metric_birth</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">    {U F : Type*} [AddCommGroup U] [Module ℝ U] [AddCommGroup F] [Module ℝ F]</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">    (DPhi0 : U →ₗ[ℝ] F) (D2Phi0 : U →ₗ[ℝ] U →ₗ[ℝ] F) (D2l : F →ₗ[ℝ] F →ₗ[ℝ] ℝ)</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    (u v w_star : U) (q_perp : F)</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">    (hdecomp : D2Phi0 u v = DPhi0 w_star + q_perp)</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">    (horth_l : ∀ w : U, D2l q_perp (DPhi0 w) = 0)</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    (horth_r : ∀ w : U, D2l (DPhi0 w) q_perp = 0) :</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">    (∀ t : ℝ, ∀ w : U,</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">      D2l (t • DPhi0 w + t • D2Phi0 u v) (t • DPhi0 w + t • D2Phi0 u v) =</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">        t ^ 2 * D2l q_perp q_perp +</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">          t ^ 2 * D2l (DPhi0 (w + w_star)) (DPhi0 (w + w_star))) ∧</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    ((∀ y : F, y ≠ 0 → 0 &lt; D2l y y) → ∀ t : ℝ, t ≠ 0 → q_perp ≠ 0 →</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">      0 &lt; t ^ 2 * D2l q_perp q_perp ∧</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">      ∀ w : U, t ^ 2 * D2l q_perp q_perp ≤</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">        D2l (t • DPhi0 w + t • D2Phi0 u v) (t • DPhi0 w + t • D2Phi0 u v)) ∧</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">    (q_perp = 0 → ∀ t : ℝ,</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">      t • DPhi0 (-w_star) + t • D2Phi0 u v = 0 ∧</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      D2l (t • DPhi0 (-w_star) + t • D2Phi0 u v) (t • DPhi0 (-w_star) + t • D2Phi0 u v) = 0) := <span class="lk">by</span></td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">  <span class="lk">have</span> hexpand : ∀ t : ℝ, ∀ w : U,</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">      D2l (t • DPhi0 w + t • D2Phi0 u v) (t • DPhi0 w + t • D2Phi0 u v) =</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">        t ^ 2 * D2l q_perp q_perp +</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">          t ^ 2 * D2l (DPhi0 (w + w_star)) (DPhi0 (w + w_star)) := <span class="lk">by</span></td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">    intro t w</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">    <span class="lk">have</span> hvec : t • DPhi0 w + t • D2Phi0 u v = t • DPhi0 (w + w_star) + t • q_perp := <span class="lk">by</span></td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">      rw [hdecomp, map_add, smul_add, smul_add]</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">      abel</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    rw [hvec]</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">    simp only [map_add, map_smul, LinearMap.add_apply, LinearMap.smul_apply, smul_eq_mul,</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">      horth_l, horth_r, mul_zero, add_zero, zero_add]</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    ring</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">  refine ⟨hexpand, ?_, ?_⟩</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">  · intro hpos t ht hqp</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    <span class="lk">have</span> hschur : 0 &lt; t ^ 2 * D2l q_perp q_perp :=</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">      mul_pos (sq_pos_of_ne_zero ht) (hpos q_perp hqp)</td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">    refine ⟨hschur, <span class="lk">fun</span> w =&gt; ?_⟩</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">    rw [hexpand t w]</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    <span class="lk">have</span> hnonneg : 0 ≤ D2l (DPhi0 (w + w_star)) (DPhi0 (w + w_star)) := <span class="lk">by</span></td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">      by_cases hz : DPhi0 (w + w_star) = 0</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">      · simp [hz]</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">      · exact (hpos _ hz).le</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">    <span class="lk">have</span> hterm : 0 ≤ t ^ 2 * D2l (DPhi0 (w + w_star)) (DPhi0 (w + w_star)) :=</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">      mul_nonneg (sq_nonneg t) hnonneg</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">    linarith</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">  · intro hqp t</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    <span class="lk">have</span> hvec : t • DPhi0 (-w_star) + t • D2Phi0 u v = 0 := <span class="lk">by</span></td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">      rw [hdecomp, hqp, add_zero, map_neg, smul_neg, neg_add_cancel]</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">    refine ⟨hvec, ?_⟩</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">    rw [hvec]</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">    simp</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code"> </td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code"><span class="lc">/-- **Theorem 3.2b (General Differentiable Bilinear Family Metric Evolution)**:</span></td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code"><span class="lc">For an arbitrary differentiable family of continuous bilinear forms `B : ℝ → (F →L[ℝ] F →L[ℝ] ℝ)`</span></td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code"><span class="lc">with `HasDerivAt B B&#x27; 0` and `B 0` symmetric (covering matrix-valued Fisher metrics `I(η(s))` in</span></td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code"><span class="lc">any output/sample dimension `NC`), along a curve `φ : ℝ → F` with `HasDerivAt φ q 0`:</span></td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code"><span class="lc">`HasDerivAt (fun s =&gt; B s (φ s) (φ s)) (B&#x27; (φ 0) (φ 0) + 2 * B 0 q (φ 0)) 0`. -/</span></td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code"><span class="lk">theorem</span> theorem_3_2b_bilinear_family_metric_evolution</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">    {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]</td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">    (B : ℝ → (F →L[ℝ] F →L[ℝ] ℝ)) (B&#x27; : F →L[ℝ] F →L[ℝ] ℝ)</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">    (hB : HasDerivAt B B&#x27; 0) (hB0_symm : ∀ x y : F, B 0 x y = B 0 y x)</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">    (φ : ℝ → F) (q : F) (hφ : HasDerivAt φ q 0) :</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">    HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s))</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">      (B&#x27; (φ 0) (φ 0) + 2 * B 0 q (φ 0)) 0 ∧</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">    deriv (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s)) 0 =</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">      B&#x27; (φ 0) (φ 0) + 2 * B 0 q (φ 0) := <span class="lk">by</span></td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">  <span class="lk">have</span> h1 := hB.clm_apply hφ</td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">  <span class="lk">have</span> h2 := h1.clm_apply hφ</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">  <span class="lk">have</span> h3 : HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s))</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">      (B&#x27; (φ 0) (φ 0) + 2 * B 0 q (φ 0)) 0 := <span class="lk">by</span></td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">    refine h2.congr_deriv ?_</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">    simp only [add_apply, hB0_symm (φ 0) q]</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">    ring</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">  exact ⟨h3, h3.deriv⟩</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code"> </td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code"><span class="lc">/-! ## Section 4: Stationary Saddle Auto-Metric Birth &amp; Non-Asymptotic Finite-t Rank Birth -/</span></td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code"> </td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code"><span class="lc">/-- **Corollary 3.1c (Stationary Saddle Automatic Metric Birth)**:</span></td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code"><span class="lc">At a stationary point `D_θ L = 0` (`∀ w, Dl (DPhi0 w) = 0`), any Part B negative-curvature</span></td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code"><span class="lc">escape direction `v ∈ ker DPhi0` with `Dl (D2Phi0 v v) &lt; 0` automatically forces</span></td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code"><span class="lc">`D2Phi0 v v ∉ LinearMap.range DPhi0` (so `[D2Phi0 v v] ≠ 0 ∈ coker DPhi0`, ruling out pure</span></td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code"><span class="lc">kernel rotation and guaranteeing `Θ(t²)` Metric Birth). -/</span></td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code"><span class="lk">theorem</span> theorem_3_1c_stationary_saddle_auto_metric_birth</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">    {U F : Type*} [AddCommGroup U] [Module ℝ U] [AddCommGroup F] [Module ℝ F]</td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">    (DPhi0 : U →ₗ[ℝ] F) (D2Phi0 : U →ₗ[ℝ] U →ₗ[ℝ] F) (Dl : F →ₗ[ℝ] ℝ)</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">    (hstat : ∀ w : U, Dl (DPhi0 w) = 0)</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">    (v : U) (hneg : Dl (D2Phi0 v v) &lt; 0) :</td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">    D2Phi0 v v ∉ LinearMap.range DPhi0 := <span class="lk">by</span></td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">  rintro ⟨w, hw⟩</td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">  <span class="lk">have</span> h0 : Dl (D2Phi0 v v) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">    rw [← hw]</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">    exact hstat w</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">  linarith</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code"> </td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code"><span class="lc">/-- **Theorem 3.1d (Non-Asymptotic Finite-`t` Strict Positive Definiteness on `W₀ ⊕ ℝv`)**:</span></td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code"><span class="lc">Let `F` be a real inner-product space and `W₀` a complementary subspace to `ker DPhi0` on which</span></td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code"><span class="lc">`DPhi0` is coercive (`‖DPhi0 w‖ ≥ c0 * ‖w‖`), with `q = DPhi0 w_star + q_perp`,</span></td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code"><span class="lc">`q_perp ⊥ im DPhi0`, `‖q_perp‖ &gt; 0`, and `D2l` strictly positive definite (`∀ y ≠ 0, 0 &lt; D2l y y`).</span></td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code"><span class="lc">Whenever the nonlinear remainder `E_t(w, α) := y_t(w, α) - (DPhi0 w + α • t • q)` satisfies the</span></td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code"><span class="lc">explicit finite-step bound `‖E_t(w, α)‖ &lt; ‖DPhi0 (w + (α * t) • w_star) + (α * t) • q_perp‖`</span></td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code"><span class="lc">for all `(w, α) ≠ (0, 0)` (in particular whenever `0 &lt; |t| &lt; t_birth` for an explicit Lipschitz</span></td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code"><span class="lc">remainder bound), `y_t(w, α) ≠ 0` and hence `0 &lt; D2l (y_t w α) (y_t w α)` strictly on all of</span></td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code"><span class="lc">`(W₀ × ℝ) \ {(0, 0)}` — proving a genuine rank increase `rank(g_A(t)) ≥ rank(g_A(0)) + 1`. -/</span></td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code"><span class="lk">theorem</span> theorem_3_1d_finite_t_rank_birth</td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">    {U F : Type*} [NormedAddCommGroup U] [NormedSpace ℝ U]</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">    [NormedAddCommGroup F] [InnerProductSpace ℝ F]</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">    (DPhi0 : U →ₗ[ℝ] F) (D2l : F →ₗ[ℝ] F →ₗ[ℝ] ℝ)</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">    (hD2l_pos : ∀ y : F, y ≠ 0 → 0 &lt; D2l y y)</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">    (w_star : U) (q_perp : F) (hqp : q_perp ≠ 0)</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">    (horth : ∀ w : U, @inner ℝ F _ q_perp (DPhi0 w) = 0)</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">    (c0 : ℝ) (hc0 : 0 &lt; c0)</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">    (W0 : Submodule ℝ U) (hcoerc : ∀ w ∈ W0, c0 * ‖w‖ ≤ ‖DPhi0 w‖)</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">    (t : ℝ) (ht : t ≠ 0)</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">    (y_t : U → ℝ → F)</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">    (hrem : ∀ w ∈ W0, ∀ α : ℝ, (w ≠ 0 ∨ α ≠ 0) →</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">      ‖y_t w α - (DPhi0 w + (α * t) • (DPhi0 w_star + q_perp))‖ &lt;</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">        ‖DPhi0 w + (α * t) • (DPhi0 w_star + q_perp)‖) :</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">    ∀ w ∈ W0, ∀ α : ℝ, (w ≠ 0 ∨ α ≠ 0) →</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">      0 &lt; ‖DPhi0 w + (α * t) • (DPhi0 w_star + q_perp)‖ ∧</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">      y_t w α ≠ 0 ∧ 0 &lt; D2l (y_t w α) (y_t w α) := <span class="lk">by</span></td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">  intro w hw α hne</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">  set y0 := DPhi0 w + (α * t) • (DPhi0 w_star + q_perp)</td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">  <span class="lk">have</span> hy0_pos : 0 &lt; ‖y0‖ := <span class="lk">by</span></td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">    by_cases hα : α = 0</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">    · <span class="lk">have</span> hw_ne : w ≠ 0 := hne.resolve_right (not_not.mpr hα)</td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">      <span class="lk">have</span> hy0_eq : y0 = DPhi0 w := <span class="lk">by</span> simp [y0, hα]</td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code">      rw [hy0_eq]</td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code">      exact lt_of_lt_of_le (mul_pos hc0 (norm_pos_iff.mpr hw_ne)) (hcoerc w hw)</td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code">    · <span class="lk">have</span> hy0_eq : y0 = DPhi0 (w + (α * t) • w_star) + (α * t) • q_perp := <span class="lk">by</span></td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">        simp only [y0, map_add, map_smul, smul_add]; abel</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">      <span class="lk">have</span> hy0_ne : y0 ≠ 0 := <span class="lk">by</span></td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">        intro hzero</td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">        <span class="lk">have</span> hinner := congrArg (<span class="lk">fun</span> z =&gt; @inner ℝ F _ q_perp z) hzero</td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">        rw [hy0_eq, inner_add_right, horth, zero_add, inner_smul_right, inner_zero_right] at hinner</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">        <span class="lk">have</span> hαt : α * t ≠ 0 := mul_ne_zero hα ht</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">        <span class="lk">have</span> hqp2 : @inner ℝ F _ q_perp q_perp ≠ 0 :=</td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">          (real_inner_self_pos.mpr hqp).ne&#x27;</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">        exact mul_ne_zero hαt hqp2 hinner</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">      exact norm_pos_iff.mpr hy0_ne</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">  <span class="lk">have</span> hlt := hrem w hw α hne</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">  <span class="lk">have</span> hy_ne : y_t w α ≠ 0 := <span class="lk">by</span></td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">    intro hy0</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">    <span class="lk">have</span> hnorm : ‖y_t w α - y0‖ = ‖y0‖ := <span class="lk">by</span> rw [hy0, zero_sub, norm_neg]</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">    linarith</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">  exact ⟨hy0_pos, hy_ne, hD2l_pos (y_t w α) hy_ne⟩</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code"> </td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code"><span class="lc">/-- **Theorem 3.2c (Full Hessian `H_L = H_A + H_B` Third-Jet Directional Derivative &amp; Singular Drift)**:</span></td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code"><span class="lc">Along a parameter curve `θ(s) = θ₀ + s w`, let `B(s) = D²ℓ(Φ(θ(s)))` (with `HasDerivAt B B&#x27; 0`,</span></td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code"><span class="lc">symmetric `B 0`), `φ(s) = DΦ_{θ(s)} u` (`HasDerivAt φ q 0`, `q = D²Φ₀(u, w)`),</span></td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code"><span class="lc">`g(s) = Dℓ(Φ(θ(s)))` (`HasDerivAt g g&#x27; 0`, where `g&#x27; y = D²ℓ(DΦ₀ w, y)`), and</span></td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code"><span class="lc">`ψ(s) = D²Φ_{θ(s)}(u, u)` (`HasDerivAt ψ c3 0`, `c3 = D³Φ₀(u, u, w)`). Then:</span></td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code"><span class="lc">1. **Full 3-jet directional Hessian derivative**:</span></td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code"><span class="lc">   `d/ds|_0 (B(s)(φ(s), φ(s)) + g(s)(ψ(s))) = B&#x27;(φ 0, φ 0) + 2 B(0)(q, φ 0) + g&#x27;(ψ 0) + g(0)(c3)`.</span></td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code"><span class="lc">2. **Singular specialization (`u ∈ K₁`, i.e., `φ 0 = 0`)**:</span></td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code"><span class="lc">   `d/ds|_0 H_A(u, u) = 0`, while `d/ds|_0 H_L(u, u) = g&#x27;(ψ 0) + g(0)(c3)` governs singular</span></td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code"><span class="lc">   curvature drift completely. -/</span></td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code"><span class="lk">theorem</span> theorem_3_2c_full_hessian_directional_derivative</td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">    {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">    (B : ℝ → (F →L[ℝ] F →L[ℝ] ℝ)) (B&#x27; : F →L[ℝ] F →L[ℝ] ℝ)</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">    (hB : HasDerivAt B B&#x27; 0) (hB0_symm : ∀ x y : F, B 0 x y = B 0 y x)</td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">    (φ : ℝ → F) (q : F) (hφ : HasDerivAt φ q 0)</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">    (g : ℝ → (F →L[ℝ] ℝ)) (g&#x27; : F →L[ℝ] ℝ) (hg : HasDerivAt g g&#x27; 0)</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">    (ψ : ℝ → F) (c3 : F) (hψ : HasDerivAt ψ c3 0) :</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">    (deriv (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s) + g s (ψ s)) 0 =</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">      B&#x27; (φ 0) (φ 0) + 2 * B 0 q (φ 0) + (g&#x27; (ψ 0) + g 0 c3)) ∧</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">    (φ 0 = 0 →</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s)) 0 = 0 ∧</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">      deriv (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s) + g s (ψ s)) 0 = g&#x27; (ψ 0) + g 0 c3) := <span class="lk">by</span></td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">  <span class="lk">have</span> hA := (theorem_3_2b_bilinear_family_metric_evolution B B&#x27; hB hB0_symm φ q hφ).1</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">  <span class="lk">have</span> hB_part : HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; g s (ψ s)) (g&#x27; (ψ 0) + g 0 c3) 0 :=</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">    hg.clm_apply hψ</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">  <span class="lk">have</span> hL : HasDerivAt (<span class="lk">fun</span> s : ℝ =&gt; B s (φ s) (φ s) + g s (ψ s))</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">      (B&#x27; (φ 0) (φ 0) + 2 * B 0 q (φ 0) + (g&#x27; (ψ 0) + g 0 c3)) 0 :=</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">    hA.add hB_part</td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">  refine ⟨hL.deriv, ?_⟩</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">  intro hφ0</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">  refine ⟨?_, ?_⟩</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">  · rw [hA.deriv, hφ0]</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">    simp only [map_zero, mul_zero, add_zero]</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">  · rw [hL.deriv, hφ0]</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">    simp only [map_zero, mul_zero, add_zero, zero_add]</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code"> </td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code"><span class="lk">end</span> Paper.Ch2MetricJetCoupling</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

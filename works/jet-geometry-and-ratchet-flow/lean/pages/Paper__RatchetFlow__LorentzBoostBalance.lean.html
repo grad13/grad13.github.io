@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/RatchetFlow/LorentzBoostBalance.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/RatchetFlow/LorentzBoostBalance.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a class="active" href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/RatchetFlow/LorentzBoostBalance.lean</span>
+          <div class="code-meta">
+            <span>145 lines</span>
+            <span>6 decls</span>
+            <a href="../raw/Paper/RatchetFlow/LorentzBoostBalance.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"> </td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc"># Paper.RatchetFlow.LorentzBoostBalance — Generalized Lorentzian Boost, Inter-Layer Balance &amp; Dinh Trace Defect</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc">Standalone Mathlib-only Lean 4 (`v4.35.0`) formalization at **full finite generality**</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">(arbitrary finite rank `r : ℕ`, arbitrary finite widths `m, m_in, m_mid, m_out, b : ℕ`,</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">0 `sorry`, 0 `admit`, 0 MVT / 0 P10, standard 3 axioms only):</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">1. **Arbitrary-Rank `r` Matrix Hyperbolic Boost Lorentz Cancellation**:</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">   `boost_lorentz_metric_cancellation` (`Bᵀ J B = diag(-G0⁻¹ + η² Rᵀ R, I_r - η² R G0 Rᵀ)`).</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">2. **Exact Arbitrary-Dimension Inter-Layer Matrix Balance Conservation**:</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   `interlayer_matrix_balance_conservation`.</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">3. **Exact Dinh-Invariant Trace Alignment Defect**:</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">   `trace_gram_mul_sub_trace_sq_eq_commutator` and `trace_sq_le_trace_gram_mul`.</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"> </td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lk">namespace</span> Paper.RatchetFlow.LorentzBoostBalance</td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"> </td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lk">open</span> Matrix</td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">open</span> scoped BigOperators Matrix</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"> </td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"> </td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lc">/-! ## Section 1 — Arbitrary-Rank `r` Matrix Hyperbolic Boost Lorentz Cancellation -/</span></td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">/-- Inverse of a symmetric invertible `r × r` matrix is automatically symmetric. -/</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">lemma</span> inv_transpose_eq_self {r : ℕ}</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">    {G0 G0_inv : Matrix (Fin r) (Fin r) ℝ} (hG0_sym : G0ᵀ = G0) (hG0_mul : G0 * G0_inv = 1) :</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">    G0_invᵀ = G0_inv := <span class="lk">by</span></td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code">  <span class="lk">calc</span> G0_invᵀ = G0_invᵀ * 1 := (Matrix.mul_one _).symm</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code">    _ = G0_invᵀ * (G0 * G0_inv) := <span class="lk">by</span> rw [hG0_mul]</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">    _ = (G0_invᵀ * G0ᵀ) * G0_inv := <span class="lk">by</span> rw [hG0_sym, Matrix.mul_assoc]</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">    _ = (G0 * G0_inv)ᵀ * G0_inv := <span class="lk">by</span> rw [← Matrix.transpose_mul]</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">    _ = G0_inv := <span class="lk">by</span> rw [hG0_mul, Matrix.transpose_one, Matrix.one_mul]</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"> </td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"><span class="lc">/-- **Arbitrary-Rank `r` Matrix Hyperbolic Boost Lorentz Cancellation**:</span></td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lc">`Bᵀ J B = diag(-G0⁻¹ + η² Rᵀ R, I_r - η² R G0 Rᵀ)` with zero linear-in-`η` cross terms. -/</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"><span class="lk">theorem</span> boost_lorentz_metric_cancellation {r : ℕ}</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    (G0 G0_inv R : Matrix (Fin r) (Fin r) ℝ)</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">    (hG0_sym : G0ᵀ = G0) (hG0_mul : G0 * G0_inv = 1) (hG0_inv_mul : G0_inv * G0 = 1) (η : ℝ) :</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">    <span class="lk">let</span> B : Matrix (Fin r ⊕ Fin r) (Fin r ⊕ Fin r) ℝ :=</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">      Matrix.fromBlocks 1 (η • (G0 * Rᵀ)) (η • R) 1</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    <span class="lk">let</span> J : Matrix (Fin r ⊕ Fin r) (Fin r ⊕ Fin r) ℝ :=</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">      Matrix.fromBlocks (-G0_inv) 0 0 1</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">    Bᵀ * J * B =</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">      Matrix.fromBlocks (-G0_inv + (η ^ 2) • (Rᵀ * R)) 0 0 (1 - (η ^ 2) • (R * G0 * Rᵀ)) := <span class="lk">by</span></td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">  intro B J</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  <span class="lk">have</span> hBT : Bᵀ = Matrix.fromBlocks 1 (η • Rᵀ) (η • (R * G0)) 1 := <span class="lk">by</span></td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    dsimp [B]</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">    rw [Matrix.fromBlocks_transpose, Matrix.transpose_one, Matrix.transpose_smul,</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">      Matrix.transpose_smul, Matrix.transpose_mul, Matrix.transpose_transpose, hG0_sym]</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">  <span class="lk">have</span> hBTJ : Bᵀ * J = Matrix.fromBlocks (-G0_inv) (η • Rᵀ) (-(η • R)) 1 := <span class="lk">by</span></td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">    rw [hBT]; dsimp [J]; rw [Matrix.fromBlocks_multiply]</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">    congr 1 &lt;;&gt; simp [Matrix.mul_assoc, hG0_mul]</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">  rw [hBTJ]; dsimp [B]; rw [Matrix.fromBlocks_multiply]</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">  congr 1</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  · rw [Matrix.neg_mul, Matrix.mul_one, smul_mul_assoc, mul_smul_comm, smul_smul, sq]</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  · rw [Matrix.neg_mul, mul_smul_comm, ← Matrix.mul_assoc, hG0_inv_mul, Matrix.one_mul,</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">      Matrix.mul_one, neg_add_cancel]</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  · rw [Matrix.neg_mul, Matrix.mul_one, Matrix.one_mul, neg_add_cancel]</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">  · rw [Matrix.neg_mul, smul_mul_assoc, mul_smul_comm, smul_smul, sq, Matrix.one_mul,</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">      Matrix.mul_assoc, sub_eq_neg_add]</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code"> </td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code"><span class="lc">/-! ## Section 2 — Exact Arbitrary-Dimension Inter-Layer Matrix Balance Conservation -/</span></td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code"> </td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code"><span class="lc">/-- Exact first-order inter-layer balance cross-term identity: `W₂ᵀ dW₂ = dW₁ W₁ᵀ = η • (P₁ H₁ᵀ)`. -/</span></td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code"><span class="lk">lemma</span> interlayer_cross_term_eq {m_in m_mid m_out b : ℕ}</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    (W1 : Matrix (Fin m_mid) (Fin m_in) ℝ) (W2 : Matrix (Fin m_out) (Fin m_mid) ℝ)</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">    (H0 : Matrix (Fin m_in) (Fin b) ℝ) (P2 : Matrix (Fin m_out) (Fin b) ℝ) (η : ℝ) :</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">    <span class="lk">let</span> H1 := W1 * H0; <span class="lk">let</span> P1 := W2ᵀ * P2</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    <span class="lk">let</span> dW2 := η • (P2 * H1ᵀ); <span class="lk">let</span> dW1 := η • (P1 * H0ᵀ)</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">    W2ᵀ * dW2 = η • (P1 * H1ᵀ) ∧ dW1 * W1ᵀ = η • (P1 * H1ᵀ) := <span class="lk">by</span></td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">  intro H1 P1 dW2 dW1</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">  exact ⟨<span class="lk">by</span> dsimp [dW2, P1]; rw [Matrix.mul_smul, ← Matrix.mul_assoc],</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    <span class="lk">by</span> dsimp [dW1, H1]; rw [Matrix.smul_mul, Matrix.mul_assoc, ← Matrix.transpose_mul]⟩</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code"> </td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code"><span class="lc">/-- **Exact Arbitrary-Dimension Inter-Layer Matrix Balance Conservation**:</span></td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code"><span class="lc">to all finite step-size orders in `η`, `(W₂ + dW₂)ᵀ(W₂ + dW₂) - (W₁ + dW₁)(W₁ + dW₁)ᵀ = (W₂ᵀ W₂ - W₁ W₁ᵀ) + (dW₂ᵀ dW₂ - dW₁ dW₁ᵀ)`. -/</span></td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code"><span class="lk">theorem</span> interlayer_matrix_balance_conservation {m_in m_mid m_out b : ℕ}</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">    (W1 : Matrix (Fin m_mid) (Fin m_in) ℝ) (W2 : Matrix (Fin m_out) (Fin m_mid) ℝ)</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">    (H0 : Matrix (Fin m_in) (Fin b) ℝ) (P2 : Matrix (Fin m_out) (Fin b) ℝ) (η : ℝ) :</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">    <span class="lk">let</span> H1 := W1 * H0; <span class="lk">let</span> P1 := W2ᵀ * P2</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    <span class="lk">let</span> dW2 := η • (P2 * H1ᵀ); <span class="lk">let</span> dW1 := η • (P1 * H0ᵀ)</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">    (W2 + dW2)ᵀ * (W2 + dW2) - (W1 + dW1) * (W1 + dW1)ᵀ =</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">      (W2ᵀ * W2 - W1 * W1ᵀ) + (dW2ᵀ * dW2 - dW1 * dW1ᵀ) := <span class="lk">by</span></td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">  intro H1 P1 dW2 dW1</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">  obtain ⟨h2, h1⟩ := interlayer_cross_term_eq W1 W2 H0 P2 η</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">  <span class="lk">have</span> hcross1 : W2ᵀ * dW2 = dW1 * W1ᵀ := h2.trans h1.symm</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">  <span class="lk">have</span> hcross2 : dW2ᵀ * W2 = W1 * dW1ᵀ := <span class="lk">by</span></td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    simpa only [Matrix.transpose_mul, Matrix.transpose_transpose] using congrArg Matrix.transpose hcross1</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">  <span class="lk">have</span> hexp2 : (W2 + dW2)ᵀ * (W2 + dW2) = W2ᵀ * W2 + W2ᵀ * dW2 + dW2ᵀ * W2 + dW2ᵀ * dW2 := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">    rw [Matrix.transpose_add, Matrix.add_mul, Matrix.mul_add, Matrix.mul_add]; abel</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">  <span class="lk">have</span> hexp1 : (W1 + dW1) * (W1 + dW1)ᵀ = W1 * W1ᵀ + W1 * dW1ᵀ + dW1 * W1ᵀ + dW1 * dW1ᵀ := <span class="lk">by</span></td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">    rw [Matrix.transpose_add, Matrix.add_mul, Matrix.mul_add, Matrix.mul_add]; abel</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">  rw [hexp2, hexp1, hcross1, hcross2]; abel</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code"> </td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code"><span class="lc">/-! ## Section 3 — Exact Dinh-Invariant Trace Alignment Defect -/</span></td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code"> </td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code"><span class="lc">/-- **Exact Dinh-Invariant Trace Alignment Defect Identity**:</span></td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code"><span class="lc">`Tr((Hᵀ H)(Pᵀ P)) - Tr((Pᵀ H)²) = (1/2) ‖H Pᵀ - P Hᵀ‖_F²`. -/</span></td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code"><span class="lk">theorem</span> trace_gram_mul_sub_trace_sq_eq_commutator {m r : ℕ}</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">    (H P : Matrix (Fin m) (Fin r) ℝ) :</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">    ((Hᵀ * H) * (Pᵀ * P)).trace - ((Pᵀ * H) * (Pᵀ * H)).trace =</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">      (1 / 2 : ℝ) * ∑ i : Fin m, ∑ j : Fin m, ((H * Pᵀ - P * Hᵀ) i j) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">  <span class="lk">let</span> A : Matrix (Fin m) (Fin m) ℝ := H * Pᵀ</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">  <span class="lk">have</span> hAT : Aᵀ = P * Hᵀ := <span class="lk">by</span> dsimp [A]; rw [Matrix.transpose_mul, Matrix.transpose_transpose]</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">  <span class="lk">have</span> htr1 : ((Hᵀ * H) * (Pᵀ * P)).trace = (Aᵀ * A).trace := <span class="lk">by</span></td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    <span class="lk">calc</span> ((Hᵀ * H) * (Pᵀ * P)).trace = (((Hᵀ * H) * Pᵀ) * P).trace := <span class="lk">by</span> rw [← Matrix.mul_assoc]</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">      _ = (P * ((Hᵀ * H) * Pᵀ)).trace := Matrix.trace_mul_comm _ P</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">      _ = (Aᵀ * A).trace := <span class="lk">by</span> rw [hAT]; simp only [A, Matrix.mul_assoc]</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">  <span class="lk">have</span> htr2 : ((Pᵀ * H) * (Pᵀ * H)).trace = (A * A).trace := <span class="lk">by</span></td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    <span class="lk">calc</span> ((Pᵀ * H) * (Pᵀ * H)).trace = ((Pᵀ * H * Pᵀ) * H).trace := <span class="lk">by</span> simp only [Matrix.mul_assoc]</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">      _ = (H * (Pᵀ * H * Pᵀ)).trace := Matrix.trace_mul_comm _ H</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">      _ = (A * A).trace := <span class="lk">by</span> simp only [A, Matrix.mul_assoc]</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">  <span class="lk">have</span> hfrob1 : (Aᵀ * A).trace = ∑ i : Fin m, ∑ j : Fin m, A i j ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">    unfold Matrix.trace Matrix.diag; simp only [Matrix.mul_apply, Matrix.transpose_apply, ← sq]</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    exact Finset.sum_comm</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">  <span class="lk">have</span> hfrob2 : (A * A).trace = ∑ i : Fin m, ∑ j : Fin m, A i j * A j i := <span class="lk">by</span></td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">    unfold Matrix.trace Matrix.diag; simp only [Matrix.mul_apply]</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">  <span class="lk">have</span> hsum_sym : (∑ i : Fin m, ∑ j : Fin m, A j i ^ 2) = ∑ i : Fin m, ∑ j : Fin m, A i j ^ 2 :=</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">    Finset.sum_comm</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">  <span class="lk">have</span> hpt : ∀ i j : Fin m,</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">      ((H * Pᵀ - P * Hᵀ) i j) ^ 2 = (A i j ^ 2 + A j i ^ 2) - 2 * (A i j * A j i) := <span class="lk">fun</span> i j =&gt; <span class="lk">by</span></td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">    simp only [Matrix.sub_apply, ← hAT, Matrix.transpose_apply]; ring</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">  <span class="lk">have</span> hcomm_sum :</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">      ∑ i : Fin m, ∑ j : Fin m, ((H * Pᵀ - P * Hᵀ) i j) ^ 2 =</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">        2 * (∑ i : Fin m, ∑ j : Fin m, A i j ^ 2) - 2 * (∑ i : Fin m, ∑ j : Fin m, A i j * A j i) := <span class="lk">by</span></td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    simp_rw [hpt, Finset.sum_sub_distrib, Finset.sum_add_distrib, hsum_sym, ← Finset.mul_sum]; ring</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">  rw [htr1, htr2, hfrob1, hfrob2, hcomm_sum]; ring</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code"> </td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code"><span class="lc">/-- Nonnegativity corollary: `Tr((Pᵀ H)²) ≤ Tr((Hᵀ H)(Pᵀ P))`. -/</span></td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code"><span class="lk">theorem</span> trace_sq_le_trace_gram_mul {m r : ℕ} (H P : Matrix (Fin m) (Fin r) ℝ) :</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">    ((Pᵀ * H) * (Pᵀ * H)).trace ≤ ((Hᵀ * H) * (Pᵀ * P)).trace := <span class="lk">by</span></td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">  <span class="lk">have</span> hid := trace_gram_mul_sub_trace_sq_eq_commutator H P</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">  <span class="lk">have</span> hnn : 0 ≤ (1 / 2 : ℝ) * ∑ i : Fin m, ∑ j : Fin m, ((H * Pᵀ - P * Hᵀ) i j) ^ 2 :=</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">    mul_nonneg (<span class="lk">by</span> norm_num) (Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; sq_nonneg _)</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">  linarith</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code"> </td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lk">end</span> Paper.RatchetFlow.LorentzBoostBalance</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

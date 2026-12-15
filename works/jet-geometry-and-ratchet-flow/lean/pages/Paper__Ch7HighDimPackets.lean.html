@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Ch7HighDimPackets.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Ch7HighDimPackets.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Ch7HighDimPackets.lean</span>
+          <div class="code-meta">
+            <span>542 lines</span>
+            <span>38 decls</span>
+            <a href="../raw/Paper/Ch7HighDimPackets.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Paper.Ch2JetWavelets</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"> </td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"># Paper.Ch7HighDimPackets — High-Dimensional Wavelet Packets &amp; Dynamic Reachability (Theorems 7.3–7.5)</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">Formalizes Section 7 (`0 sorry`, `0 admit`, `0 native_decide`, Mathlib `v4.35.0`):</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">1. `theorem_7_3_additive_ridge_parseval_and_parity_obstruction`: Orthogonal-ridge `H¹` Parseval</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">   (`Pi.single` &amp; orthonormal `w`, empirical weights `p`) and discrete `d`-D parity obstruction (`d ≥ 2`).</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">2. `theorem_7_4_pyramid_finite_interpolation_and_overlap_boundary`: Normalized `ℓ¹`-pyramid atom,</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   exact finite-set &amp; `d`-D XOR interpolation (`ρ = 1/2`), coordinate `HasDerivAt`, concentric</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   `d / (ρ₀ * ρ₁) &gt; 0` and 2D `intervalIntegral` overlap witnesses (`4 * ρ₁ / ρ₀` &amp; `1`).</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">3. `theorem_7_5_depth2_threshold_dynamic_reachability_and_converses`: Finite-step reachability of</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">   `[(m - 1) * δ, m * δ - m * r)`, dead-ReLU &amp; zero-wing converses, and Layer-1 hat-sum bounds.</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lk">namespace</span> Paper.Ch7HighDimPackets</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"> </td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">open</span> Paper.Shared</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">open</span> Paper.Ch2JetWavelets</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"> </td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">/-! ## Section 1: Additive Orthogonal-Ridge `H¹` Parseval &amp; Parity Obstruction (Theorem 7.3) -/</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"> </td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lc">/-- Euclidean inner product, squared Euclidean norm, `Bool ↦ ±1` sign, and `d`-D parity. -/</span></td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lk">def</span> euclidDot {d : ℕ} (u v : Fin d → ℝ) : ℝ := ∑ k : Fin d, u k * v k</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lk">def</span> euclidNormSq {d : ℕ} (u : Fin d → ℝ) : ℝ := ∑ k : Fin d, (u k) ^ 2</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">def</span> sgnBool (b : Bool) : ℝ := <span class="lk">if</span> b <span class="lk">then</span> 1 <span class="lk">else</span> -1</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"><span class="lk">def</span> boolParity {d : ℕ} (x : Fin d → Bool) : ℝ := ∏ a : Fin d, sgnBool (x a)</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"> </td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> normSq_orthonormal_sum {X : Type*} [NormedAddCommGroup X] [InnerProductSpace ℝ X]</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">    {d : ℕ} {w : Fin d → X}</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">    (horth : ∀ a b : Fin d, inner ℝ (w a) (w b) = <span class="lk">if</span> a = b <span class="lk">then</span> 1 <span class="lk">else</span> 0) (s : Fin d → ℝ) :</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">    ‖∑ a : Fin d, s a • w a‖ ^ 2 = ∑ a : Fin d, (s a) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">  rw [← real_inner_self_eq_norm_sq, sum_inner]</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">  refine Finset.sum_congr rfl <span class="lk">fun</span> a _ =&gt; ?_</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  rw [inner_sum, Finset.sum_eq_single a]</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">  · rw [inner_smul_left, inner_smul_right, horth a a]; simp; ring</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">  · intro b _ hba; rw [inner_smul_left, inner_smul_right]; simp [horth a b, hba.symm]</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">  · intro ha; exact absurd (Finset.mem_univ a) ha</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"> </td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> boolParity_sq {d : ℕ} (x : Fin d → Bool) : (boolParity x) ^ 2 = 1 := <span class="lk">by</span></td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">  rw [sq]; unfold boolParity; rw [← Finset.prod_mul_distrib]</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">  exact Finset.prod_eq_one <span class="lk">fun</span> a _ =&gt; <span class="lk">by</span> cases x a &lt;;&gt; norm_num [sgnBool]</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"> </td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"><span class="lk">private</span> <span class="lk">def</span> flipAt {d : ℕ} (b : Fin d) : Equiv.Perm (Fin d → Bool) <span class="lk">where</span></td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">  toFun x i := <span class="lk">if</span> i = b <span class="lk">then</span> !(x i) <span class="lk">else</span> x i</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">  invFun x i := <span class="lk">if</span> i = b <span class="lk">then</span> !(x i) <span class="lk">else</span> x i</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">  left_inv x := <span class="lk">by</span> ext i; by_cases hi : i = b &lt;;&gt; simp [hi]</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">  right_inv x := <span class="lk">by</span> ext i; by_cases hi : i = b &lt;;&gt; simp [hi]</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"> </td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> boolParity_flipAt {d : ℕ} (b : Fin d) (x : Fin d → Bool) :</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">    boolParity (flipAt b x) = -boolParity x := <span class="lk">by</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  unfold boolParity</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  rw [← Finset.mul_prod_erase Finset.univ _ (Finset.mem_univ b),</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">      ← Finset.mul_prod_erase Finset.univ _ (Finset.mem_univ b)]</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  <span class="lk">have</span> hhead : sgnBool (flipAt b x b) = -sgnBool (x b) := <span class="lk">by</span></td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">    change sgnBool (<span class="lk">if</span> b = b <span class="lk">then</span> !(x b) <span class="lk">else</span> x b) = -sgnBool (x b)</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    simp only [↓reduceIte]; cases x b &lt;;&gt; norm_num [sgnBool]</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">  <span class="lk">have</span> htail : ∏ i ∈ Finset.univ.erase b, sgnBool (flipAt b x i) =</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">      ∏ i ∈ Finset.univ.erase b, sgnBool (x i) :=</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">    Finset.prod_congr rfl <span class="lk">fun</span> i hi =&gt; <span class="lk">by</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">      change sgnBool (<span class="lk">if</span> i = b <span class="lk">then</span> !(x i) <span class="lk">else</span> x i) = sgnBool (x i)</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">      simp [(Finset.mem_erase.mp hi).1]</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">  rw [hhead, htail]; ring</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code"> </td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_boolParity_mul_coord {d : ℕ} (hd : 2 ≤ d) (a : Fin d) (g : Bool → ℝ) :</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    ∑ x : Fin d → Bool, boolParity x * g (x a) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">  <span class="lk">have</span> hex : ∃ b : Fin d, b ≠ a := <span class="lk">by</span></td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">    by_cases ha : a = ⟨0, <span class="lk">by</span> omega⟩</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">    · exact ⟨⟨1, <span class="lk">by</span> omega⟩, <span class="lk">fun</span> h =&gt; <span class="lk">by</span> <span class="lk">have</span> := congrArg Fin.val (ha ▸ h); simp at this⟩</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    · exact ⟨⟨0, <span class="lk">by</span> omega⟩, <span class="lk">fun</span> h =&gt; ha h.symm⟩</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">  obtain ⟨b, hba⟩ := hex</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">  <span class="lk">have</span> hcomp := Equiv.sum_comp (flipAt b) (<span class="lk">fun</span> x =&gt; boolParity x * g (x a))</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">  <span class="lk">have</span> hneg : ∑ x : Fin d → Bool, boolParity (flipAt b x) * g ((flipAt b x) a) =</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">      -(∑ x : Fin d → Bool, boolParity x * g (x a)) := <span class="lk">by</span></td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">    simp_rw [(<span class="lk">show</span> ∀ x : Fin d → Bool,</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">        boolParity (flipAt b x) * g ((flipAt b x) a) = -(boolParity x * g (x a)) from <span class="lk">fun</span> x =&gt; <span class="lk">by</span></td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">      <span class="lk">have</span> hxa : (flipAt b x) a = x a := <span class="lk">by</span> change (<span class="lk">if</span> a = b <span class="lk">then</span> !(x a) <span class="lk">else</span> x a) = x a; simp [hba.symm]</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">      rw [boolParity_flipAt, hxa, neg_mul]), Finset.sum_neg_distrib]</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">  linarith</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code"> </td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_boolParity_mul_additive {d : ℕ} (hd : 2 ≤ d) (C0 : ℝ) (f : Fin d → Bool → ℝ) :</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">    ∑ x : Fin d → Bool, boolParity x * (C0 + ∑ a : Fin d, f a (x a)) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">  <span class="lk">have</span> h0 := sum_boolParity_mul_coord hd ⟨0, <span class="lk">by</span> omega⟩ (<span class="lk">fun</span> _ =&gt; C0)</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">  simp_rw [(<span class="lk">show</span> ∀ x : Fin d → Bool, boolParity x * (C0 + ∑ a : Fin d, f a (x a)) =</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">      boolParity x * C0 + ∑ a : Fin d, boolParity x * f a (x a) from <span class="lk">fun</span> x =&gt; <span class="lk">by</span> rw [mul_add, Finset.mul_sum]),</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    Finset.sum_add_distrib, h0, zero_add]</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">  rw [Finset.sum_comm]; exact Finset.sum_eq_zero <span class="lk">fun</span> a _ =&gt; sum_boolParity_mul_coord hd a (f a)</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code"> </td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code"><span class="lc">/-- **Theorem 7.3 (Additive Orthogonal-Ridge `H¹` Parseval &amp; Discrete `d`-D Parity Obstruction)**:</span></td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code"><span class="lc">1. **(a) Pointwise &amp; empirical orthogonal-ridge `H¹` Parseval (`ReLU` and `tanh`)**:</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code"><span class="lc">   `‖∑ a, s a • w a‖² = ∑ a, (s a)²` for `Pi.single a 1` and orthonormal `w`, and</span></td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code"><span class="lc">   `dirichletInner p x g g = ∑ a, ∑ i, p i * (s a (x i))²` for arbitrary finite weights `p`.</span></td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code"><span class="lc">2. **(b) Exact discrete `d`-D parity obstruction (`d ≥ 2`)**:</span></td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code"><span class="lc">   For any `F x = C0 + ∑ a, f a (x a)` on `Fin d → Bool`, `∑ x, boolParity x * F x = 0` and</span></td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code"><span class="lc">   `((2 : ℝ) ^ d)⁻¹ * ∑ x, (boolParity x - F x)² = 1 + ((2 : ℝ) ^ d)⁻¹ * ∑ x, (F x)² ≥ 1`. -/</span></td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code"><span class="lk">theorem</span> theorem_7_3_additive_ridge_parseval_and_parity_obstruction :</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">    (∀ {d : ℕ} (s : Fin d → ℝ),</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">      euclidNormSq (∑ a : Fin d, s a • Pi.single a (1 : ℝ)) = ∑ a : Fin d, (s a) ^ 2) ∧</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">    (∀ {X : Type*} [NormedAddCommGroup X] [InnerProductSpace ℝ X] {d N : ℕ}</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">      (p : Fin N → ℝ) (x : Fin N → X) (w : Fin d → X)</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">      (_horth : ∀ a b : Fin d, inner ℝ (w a) (w b) = <span class="lk">if</span> a = b <span class="lk">then</span> 1 <span class="lk">else</span> 0)</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">      (s : Fin d → X → ℝ),</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">      (∀ y : X, ‖∑ a : Fin d, s a y • w a‖ ^ 2 = ∑ a : Fin d, (s a y) ^ 2) ∧</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">      dirichletInner p x (<span class="lk">fun</span> y =&gt; ∑ a : Fin d, s a y • w a)</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">        (<span class="lk">fun</span> y =&gt; ∑ a : Fin d, s a y • w a) = ∑ a : Fin d, ∑ i : Fin N, p i * (s a (x i)) ^ 2) ∧</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">    (∀ {d : ℕ}, 2 ≤ d → ∀ (C0 : ℝ) (f : Fin d → Bool → ℝ),</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">      <span class="lk">let</span> F : (Fin d → Bool) → ℝ := <span class="lk">fun</span> x =&gt; C0 + ∑ a : Fin d, f a (x a)</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">      ∑ x : Fin d → Bool, boolParity x * F x = 0 ∧</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">      ((2 : ℝ) ^ d)⁻¹ * ∑ x : Fin d → Bool, (boolParity x - F x) ^ 2 =</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">        1 + ((2 : ℝ) ^ d)⁻¹ * ∑ x : Fin d → Bool, (F x) ^ 2 ∧</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">      1 ≤ ((2 : ℝ) ^ d)⁻¹ * ∑ x : Fin d → Bool, (boolParity x - F x) ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">  refine ⟨<span class="lk">fun</span> {d} s =&gt; ?_, ?_, ?_⟩</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">  · <span class="lk">have</span> hc : ∀ k : Fin d, (∑ a : Fin d, s a • Pi.single a (1 : ℝ)) k = s k := <span class="lk">fun</span> k =&gt; <span class="lk">by</span></td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">      rw [Finset.sum_apply, Finset.sum_eq_single k]</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">      · simp</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">      · intro a _ ha; simp [Ne.symm ha]</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">      · intro hk; exact absurd (Finset.mem_univ k) hk</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">    unfold euclidNormSq; exact Finset.sum_congr rfl <span class="lk">fun</span> k _ =&gt; <span class="lk">by</span> rw [hc k]</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">  · intro X _ _ d N p x w horth s</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">    refine ⟨<span class="lk">fun</span> y =&gt; normSq_orthonormal_sum horth (<span class="lk">fun</span> a =&gt; s a y), ?_⟩</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">    unfold dirichletInner</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">    <span class="lk">have</span> hterm : ∀ i : Fin N, p i * inner ℝ (∑ a : Fin d, s a (x i) • w a)</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">        (∑ a : Fin d, s a (x i) • w a) = ∑ a : Fin d, p i * (s a (x i)) ^ 2 := <span class="lk">fun</span> i =&gt; <span class="lk">by</span></td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">      rw [real_inner_self_eq_norm_sq, normSq_orthonormal_sum horth, Finset.mul_sum]</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    simp_rw [hterm]; exact Finset.sum_comm</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">  · intro d hd C0 f F</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">    <span class="lk">have</span> hsum_one : ∑ _x : Fin d → Bool, (1 : ℝ) = (2 : ℝ) ^ d := <span class="lk">by</span></td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">      rw [Finset.sum_const, Finset.card_univ, Fintype.card_fun, Fintype.card_bool,</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">        Fintype.card_fin, nsmul_eq_mul, mul_one, Nat.cast_pow, Nat.cast_ofNat]</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">    <span class="lk">have</span> hexp : ∑ x : Fin d → Bool, (boolParity x - F x) ^ 2 =</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">        (2 : ℝ) ^ d - 2 * ∑ x : Fin d → Bool, boolParity x * F x + ∑ x : Fin d → Bool, (F x) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">      simp_rw [(<span class="lk">show</span> ∀ x : Fin d → Bool, (boolParity x - F x) ^ 2 = 1 - 2 * (boolParity x * F x) + (F x) ^ 2 from</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">        <span class="lk">fun</span> x =&gt; <span class="lk">by</span> <span class="lk">have</span> := boolParity_sq x; nlinarith), Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum, hsum_one]</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">    <span class="lk">have</span> hid : ((2 : ℝ) ^ d)⁻¹ * ∑ x : Fin d → Bool, (boolParity x - F x) ^ 2 =</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">        1 + ((2 : ℝ) ^ d)⁻¹ * ∑ x : Fin d → Bool, (F x) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code">      rw [hexp, sum_boolParity_mul_additive hd C0 f, mul_zero, sub_zero, mul_add, inv_mul_cancel₀ (pow_ne_zero d (<span class="lk">by</span> norm_num))]</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">    exact ⟨sum_boolParity_mul_additive hd C0 f, hid,</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">      <span class="lk">by</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">        <span class="lk">have</span> hsq : 0 ≤ ∑ x : Fin d → Bool, (F x) ^ 2 := Finset.sum_nonneg <span class="lk">fun</span> x _ =&gt; sq_nonneg (F x)</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">        linarith [mul_nonneg (inv_nonneg.mpr (pow_nonneg (<span class="lk">by</span> norm_num : (0 : ℝ) ≤ 2) d)) hsq]⟩</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code"> </td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code"><span class="lc">/-! ## Section 2: Depth-2 `ℓ¹`-Pyramid Interpolation &amp; `H¹` Overlap Boundary (Theorem 7.4) -/</span></td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code"> </td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code"><span class="lc">/-- Normalized `ℓ¹`-pyramid atom, scalar weak sign, coordinate gradient, `{0, 1}^d` corner, and 2D vector. -/</span></td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code"><span class="lk">def</span> l1Pyramid {d : ℕ} (c : Fin d → ℝ) (ρ : ℝ) (x : Fin d → ℝ) : ℝ :=</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">  max (1 - (∑ j : Fin d, |x j - c j|) / ρ) 0</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code"><span class="lk">def</span> sgnReal (t : ℝ) : ℝ := <span class="lk">if</span> 0 &lt; t <span class="lk">then</span> 1 <span class="lk">else</span> <span class="lk">if</span> t &lt; 0 <span class="lk">then</span> -1 <span class="lk">else</span> 0</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code"><span class="lk">def</span> l1PyramidGrad {d : ℕ} (c : Fin d → ℝ) (ρ : ℝ) (x : Fin d → ℝ) : Fin d → ℝ :=</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">  <span class="lk">fun</span> j =&gt; <span class="lk">if</span> ∑ k : Fin d, |x k - c k| &lt; ρ <span class="lk">then</span> -(sgnReal (x j - c j)) / ρ <span class="lk">else</span> 0</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code"><span class="lk">def</span> boolCorner {d : ℕ} (u : Fin d → Bool) : Fin d → ℝ := <span class="lk">fun</span> k =&gt; <span class="lk">if</span> u k <span class="lk">then</span> 1 <span class="lk">else</span> 0</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code"><span class="lk">def</span> vec2 (x₁ x₂ : ℝ) : Fin 2 → ℝ := <span class="lk">fun</span> j =&gt; <span class="lk">if</span> j = 0 <span class="lk">then</span> x₁ <span class="lk">else</span> x₂</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code"> </td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> vec2_zero (x₁ x₂ : ℝ) : vec2 x₁ x₂ 0 = x₁ := <span class="lk">by</span> simp [vec2]</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> vec2_one (x₁ x₂ : ℝ) : vec2 x₁ x₂ 1 = x₂ := <span class="lk">by</span> simp [vec2]</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sgnReal_pos {t : ℝ} (ht : 0 &lt; t) : sgnReal t = 1 := <span class="lk">by</span> simp [sgnReal, ht]</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sgnReal_neg {t : ℝ} (ht : t &lt; 0) : sgnReal t = -1 := <span class="lk">by</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  simp [sgnReal, ht, not_lt.mpr ht.le]</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sgnReal_sq {t : ℝ} (ht : t ≠ 0) : sgnReal t * sgnReal t = 1 := <span class="lk">by</span></td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">  rcases lt_or_gt_of_ne ht <span class="lk">with</span> h | h &lt;;&gt; [rw [sgnReal_neg h]; rw [sgnReal_pos h]] &lt;;&gt; norm_num</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code"> </td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> l1Pyramid_eq_zero_of_le {d : ℕ} (c : Fin d → ℝ) {ρ : ℝ} (hρ : 0 &lt; ρ)</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">    (x : Fin d → ℝ) (hx : ρ ≤ ∑ j : Fin d, |x j - c j|) : l1Pyramid c ρ x = 0 := <span class="lk">by</span></td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  unfold l1Pyramid; <span class="lk">have</span> h1 := (one_le_div hρ).mpr hx; exact max_eq_right (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code"> </td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> l1Pyramid_fintype_interpolation {ι : Type*} [Fintype ι] {d : ℕ}</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    (c : ι → (Fin d → ℝ)) {ρ : ℝ} (hρ : 0 &lt; ρ)</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">    (hsep : ∀ i j : ι, i ≠ j → 2 * ρ ≤ ∑ k : Fin d, |c i k - c j k|)</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">    (r : ι → ℝ) (j : ι) : (∑ i : ι, r i * l1Pyramid (c i) ρ (c j)) = r j := <span class="lk">by</span></td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">  rw [Finset.sum_eq_single j]</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">  · simp [l1Pyramid]</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">  · intro i _ hij</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    <span class="lk">have</span> hcomm : ∑ k : Fin d, |c j k - c i k| = ∑ k : Fin d, |c i k - c j k| :=</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">      Finset.sum_congr rfl <span class="lk">fun</span> k _ =&gt; abs_sub_comm (c j k) (c i k)</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    rw [l1Pyramid_eq_zero_of_le (c i) hρ (c j) (<span class="lk">by</span> linarith [hsep i j hij]), mul_zero]</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">  · intro hj; exact absurd (Finset.mem_univ j) hj</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code"> </td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> boolCorner_sep {d : ℕ} {u v : Fin d → Bool} (huv : u ≠ v) :</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    1 ≤ ∑ k : Fin d, |boolCorner u k - boolCorner v k| := <span class="lk">by</span></td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">  <span class="lk">have</span> hex : ∃ k : Fin d, u k ≠ v k := <span class="lk">by</span></td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">    by_contra hcon; apply huv; ext k; by_contra hk; exact hcon ⟨k, hk⟩</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  obtain ⟨k₀, hk₀⟩ := hex</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">  <span class="lk">have</span> hk_one : |boolCorner u k₀ - boolCorner v k₀| = 1 := <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    cases hu : u k₀ &lt;;&gt; cases hv : v k₀ &lt;;&gt; simp_all [boolCorner]</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">  exact hk_one ▸ Finset.single_le_sum (f := <span class="lk">fun</span> k =&gt; |boolCorner u k - boolCorner v k|)</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">    (<span class="lk">fun</span> k _ =&gt; abs_nonneg _) (Finset.mem_univ k₀)</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code"> </td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> hasDerivAt_l1Pyramid_coord {d : ℕ} (c : Fin d → ℝ) {ρ : ℝ} (hρ : 0 &lt; ρ)</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">    (x : Fin d → ℝ) (j : Fin d) (hin : ∑ k : Fin d, |x k - c k| &lt; ρ) (hneq : x j ≠ c j) :</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">    HasDerivAt (<span class="lk">fun</span> t : ℝ =&gt; l1Pyramid c ρ (<span class="lk">fun</span> k =&gt; <span class="lk">if</span> k = j <span class="lk">then</span> t <span class="lk">else</span> x k))</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">      (l1PyramidGrad c ρ x j) (x j) := <span class="lk">by</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">  set ε : ℝ := min |x j - c j| (ρ - ∑ k : Fin d, |x k - c k|)</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">  <span class="lk">have</span> hε : 0 &lt; ε := lt_min (abs_pos.mpr (sub_ne_zero.mpr hneq)) (sub_pos.mpr hin)</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">  set rest : ℝ := ∑ k ∈ Finset.univ.erase j, |x k - c k|</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">  <span class="lk">have</span> hsplit : ∑ k : Fin d, |x k - c k| = |x j - c j| + rest :=</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    (Finset.add_sum_erase Finset.univ (<span class="lk">fun</span> k =&gt; |x k - c k|) (Finset.mem_univ j)).symm</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">  set s : ℝ := sgnReal (x j - c j)</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">  set C : ℝ := 1 - (rest - s * c j) / ρ</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">  <span class="lk">have</span> h_eq : ∀ᶠ t <span class="lk">in</span> nhds (x j),</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">      l1Pyramid c ρ (<span class="lk">fun</span> k =&gt; <span class="lk">if</span> k = j <span class="lk">then</span> t <span class="lk">else</span> x k) = C + (-s / ρ) * t := <span class="lk">by</span></td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">    filter_upwards [Ioo_mem_nhds (<span class="lk">by</span> linarith : x j - ε &lt; x j) (<span class="lk">by</span> linarith : x j &lt; x j + ε)] <span class="lk">with</span> t ht</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">    <span class="lk">have</span> hε1 : ε ≤ |x j - c j| := min_le_left _ _</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">    <span class="lk">have</span> ht_abs : |t - c j| = s * (t - c j) := <span class="lk">by</span></td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">      rcases lt_or_gt_of_ne hneq <span class="lk">with</span> hlt | hgt</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">      · rw [abs_of_neg (sub_neg.mpr hlt)] at hε1</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">        rw [abs_of_neg (<span class="lk">by</span> linarith [ht.2]), <span class="lk">show</span> s = -1 from sgnReal_neg (sub_neg.mpr hlt)]; ring</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">      · rw [abs_of_pos (sub_pos.mpr hgt)] at hε1</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">        rw [abs_of_pos (<span class="lk">by</span> linarith [ht.1]), <span class="lk">show</span> s = 1 from sgnReal_pos (sub_pos.mpr hgt)]; ring</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">    <span class="lk">have</span> hsum_t : ∑ k : Fin d, |(<span class="lk">if</span> k = j <span class="lk">then</span> t <span class="lk">else</span> x k) - c k| = |t - c j| + rest := <span class="lk">by</span></td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">      rw [← Finset.add_sum_erase Finset.univ _ (Finset.mem_univ j)]</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">      simp only [↓reduceIte]; congr 1</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">      exact Finset.sum_congr rfl <span class="lk">fun</span> k hk =&gt; <span class="lk">by</span> simp [(Finset.mem_erase.mp hk).1]</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">    <span class="lk">have</span> hsum_lt : ∑ k : Fin d, |(<span class="lk">if</span> k = j <span class="lk">then</span> t <span class="lk">else</span> x k) - c k| &lt; ρ := <span class="lk">by</span></td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">      <span class="lk">have</span> htri : |t - c j| ≤ |t - x j| + |x j - c j| := <span class="lk">by</span></td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">        simpa [sub_add_sub_cancel] using abs_add_le (t - x j) (x j - c j)</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">      <span class="lk">have</span> ht_dist : |t - x j| &lt; ε := abs_lt.mpr ⟨<span class="lk">by</span> linarith [ht.1], <span class="lk">by</span> linarith [ht.2]⟩</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">      <span class="lk">have</span> hε2 : ε ≤ ρ - ∑ k : Fin d, |x k - c k| := min_le_right _ _; linarith</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">    <span class="lk">have</span> hdiv := (div_le_one hρ).mpr hsum_lt.le</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">    unfold l1Pyramid; rw [max_eq_left (<span class="lk">by</span> linarith), hsum_t, ht_abs]</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">    dsimp [C]; <span class="lk">have</span> hρne : ρ ≠ 0 := hρ.ne&#x27;; field_simp; ring</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">  <span class="lk">have</span> hd : HasDerivAt (<span class="lk">fun</span> t : ℝ =&gt; C + (-s / ρ) * t) (l1PyramidGrad c ρ x j) (x j) := <span class="lk">by</span></td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">    refine (((hasDerivAt_id (x j)).const_mul (-s / ρ)).const_add C).congr_deriv ?_</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">    simp only [l1PyramidGrad, hin, ↓reduceIte, s]; ring</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">  exact hd.congr_of_eventuallyEq h_eq</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code"> </td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> intervalIntegral_congr_Ioo {a b : ℝ} (hab : a ≤ b) {f g : ℝ → ℝ}</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    (hfg : ∀ x ∈ Set.Ioo a b, f x = g x) : ∫ x <span class="lk">in</span> a..b, f x = ∫ x <span class="lk">in</span> a..b, g x := <span class="lk">by</span></td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">  rw [intervalIntegral.integral_of_le hab, intervalIntegral.integral_of_le hab,</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">    MeasureTheory.integral_Ioc_eq_integral_Ioo, MeasureTheory.integral_Ioc_eq_integral_Ioo]</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">  exact MeasureTheory.setIntegral_congr_fun measurableSet_Ioo hfg</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code"> </td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> intervalIntegrable_congr_Ioo {a b : ℝ} (hab : a ≤ b) {f g : ℝ → ℝ}</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    (hg : IntervalIntegrable g MeasureTheory.volume a b)</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">    (hfg : ∀ x ∈ Set.Ioo a b, f x = g x) : IntervalIntegrable f MeasureTheory.volume a b := <span class="lk">by</span></td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">  rw [intervalIntegrable_iff_integrableOn_Ioo_of_le hab] at hg ⊢</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">  exact hg.congr_fun (<span class="lk">fun</span> x hx =&gt; (hfg x hx).symm) measurableSet_Ioo</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code"> </td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> integral_even_cutoff {L a C : ℝ} (ha : 0 &lt; a) (haL : a ≤ L) {h : ℝ → ℝ}</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">    (hin : ∀ y : ℝ, y ≠ 0 → |y| &lt; a → h y = C) (hout : ∀ y : ℝ, a ≤ |y| → h y = 0) :</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    ∫ y <span class="lk">in</span> (-L)..L, h y = 2 * a * C := <span class="lk">by</span></td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">  <span class="lk">have</span> h1 : ∀ y ∈ Set.Ioo (-L) (-a), h y = 0 := <span class="lk">fun</span> y hy =&gt; hout y (<span class="lk">by</span> rw [abs_of_neg (<span class="lk">by</span> linarith [hy.2, ha])]; linarith [hy.2])</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">  <span class="lk">have</span> h2 : ∀ y ∈ Set.Ioo (-a) 0, h y = C := <span class="lk">fun</span> y hy =&gt; hin y hy.2.ne (<span class="lk">by</span> rw [abs_of_neg hy.2]; linarith [hy.1])</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">  <span class="lk">have</span> h3 : ∀ y ∈ Set.Ioo 0 a, h y = C := <span class="lk">fun</span> y hy =&gt; hin y hy.1.ne&#x27; (<span class="lk">by</span> rw [abs_of_pos hy.1]; linarith [hy.2])</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">  <span class="lk">have</span> h4 : ∀ y ∈ Set.Ioo a L, h y = 0 := <span class="lk">fun</span> y hy =&gt; hout y (<span class="lk">by</span> rw [abs_of_pos (<span class="lk">by</span> linarith [hy.1, ha])]; linarith [hy.1])</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">  <span class="lk">have</span> hi1 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : -L ≤ -a) intervalIntegrable_const h1</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">  <span class="lk">have</span> hi2 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : -a ≤ 0) intervalIntegrable_const h2</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">  <span class="lk">have</span> hi3 := intervalIntegrable_congr_Ioo ha.le intervalIntegrable_const h3</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">  <span class="lk">have</span> hi4 := intervalIntegrable_congr_Ioo haL intervalIntegrable_const h4</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">  rw [← intervalIntegral.integral_add_adjacent_intervals ((hi1.trans hi2).trans hi3) hi4,</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">      ← intervalIntegral.integral_add_adjacent_intervals (hi1.trans hi2) hi3,</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">      ← intervalIntegral.integral_add_adjacent_intervals hi1 hi2,</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">      intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) h1, intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) h2,</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">      intervalIntegral_congr_Ioo ha.le h3, intervalIntegral_congr_Ioo haL h4]</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">  simp only [intervalIntegral.integral_const, smul_eq_mul]; ring</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code"> </td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> integral_affine_add (a b C k : ℝ) :</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">    ∫ x <span class="lk">in</span> a..b, C * (k + x) = C * ((k + b) ^ 2 - (k + a) ^ 2) / 2 := <span class="lk">by</span></td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">  <span class="lk">have</span> hF : ∀ x : ℝ, HasDerivAt (<span class="lk">fun</span> t =&gt; (C / 2) * (k + t) ^ 2) (C * (k + x)) x := <span class="lk">fun</span> x =&gt; <span class="lk">by</span></td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">    <span class="lk">have</span> hadd : HasDerivAt (<span class="lk">fun</span> t : ℝ =&gt; k + t) 1 x := (hasDerivAt_id x).const_add k</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">    refine ((hadd.mul hadd).const_mul (C / 2) |&gt;.congr_of_eventuallyEq ?_).congr_deriv ?_</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">    · filter_upwards <span class="lk">with</span> t; simp only [Pi.mul_apply]; ring</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">    · simp; ring</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">  rw [intervalIntegral.integral_eq_sub_of_hasDerivAt (<span class="lk">fun</span> x _ =&gt; hF x)</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">    ((continuous_const.mul (continuous_const.add continuous_id)).intervalIntegrable a b)]; ring</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code"> </td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> integral_affine_sub (a b C k : ℝ) :</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">    ∫ x <span class="lk">in</span> a..b, C * (k - x) = C * ((k - a) ^ 2 - (k - b) ^ 2) / 2 := <span class="lk">by</span></td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">  <span class="lk">have</span> hF : ∀ x : ℝ, HasDerivAt (<span class="lk">fun</span> t =&gt; -(C / 2) * (k - t) ^ 2) (C * (k - x)) x := <span class="lk">fun</span> x =&gt; <span class="lk">by</span></td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">    <span class="lk">have</span> hsub : HasDerivAt (<span class="lk">fun</span> t : ℝ =&gt; k - t) (-1) x := (hasDerivAt_id x).const_sub k</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">    refine ((hsub.mul hsub).const_mul (-(C / 2)) |&gt;.congr_of_eventuallyEq ?_).congr_deriv ?_</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">    · filter_upwards <span class="lk">with</span> t; simp only [Pi.mul_apply]; ring</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">    · simp; ring</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">  rw [intervalIntegral.integral_eq_sub_of_hasDerivAt (<span class="lk">fun</span> x _ =&gt; hF x)</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">    ((continuous_const.mul (continuous_const.sub continuous_id)).intervalIntegrable a b)]; ring</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code"> </td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> concentric_grad_dot_pos {d : ℕ} (hd : 1 ≤ d) (c : Fin d → ℝ) {ρ₀ ρ₁ : ℝ}</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    (hρ₁ : 0 &lt; ρ₁) (hρ₁₀ : ρ₁ &lt; ρ₀) (x : Fin d → ℝ)</td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">    (hin : ∑ k : Fin d, |x k - c k| &lt; ρ₁) (hneq : ∀ j : Fin d, x j ≠ c j) :</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">    euclidDot (l1PyramidGrad c ρ₀ x) (l1PyramidGrad c ρ₁ x) = (d : ℝ) / (ρ₀ * ρ₁) ∧</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">      0 &lt; euclidDot (l1PyramidGrad c ρ₀ x) (l1PyramidGrad c ρ₁ x) := <span class="lk">by</span></td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">  <span class="lk">have</span> hin₀ := hin.trans hρ₁₀</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">  <span class="lk">have</span> hdot : euclidDot (l1PyramidGrad c ρ₀ x) (l1PyramidGrad c ρ₁ x) = (d : ℝ) / (ρ₀ * ρ₁) := <span class="lk">by</span></td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">    unfold euclidDot l1PyramidGrad</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">    <span class="lk">have</span> hterm : ∀ j : Fin d, (<span class="lk">if</span> ∑ k, |x k - c k| &lt; ρ₀ <span class="lk">then</span> -(sgnReal (x j - c j)) / ρ₀ <span class="lk">else</span> 0) *</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">        (<span class="lk">if</span> ∑ k, |x k - c k| &lt; ρ₁ <span class="lk">then</span> -(sgnReal (x j - c j)) / ρ₁ <span class="lk">else</span> 0) = 1 / (ρ₀ * ρ₁) := <span class="lk">fun</span> j =&gt; <span class="lk">by</span></td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">      simp only [hin₀, hin, ↓reduceIte]</td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">      rw [<span class="lk">show</span> (-(sgnReal (x j - c j)) / ρ₀) * (-(sgnReal (x j - c j)) / ρ₁) =</td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">        (sgnReal (x j - c j) * sgnReal (x j - c j)) / (ρ₀ * ρ₁) <span class="lk">by</span> ring,</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">        sgnReal_sq (sub_ne_zero.mpr (hneq j))]</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">    simp_rw [hterm, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]; ring</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">  exact ⟨hdot, hdot ▸ div_pos (Nat.cast_pos.mpr (Nat.lt_of_lt_of_le Nat.zero_lt_one hd))</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">    (mul_pos (hρ₁.trans hρ₁₀) hρ₁)⟩</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code"> </td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> vec2_concentric_integral {ρ₀ ρ₁ : ℝ} (hρ₁ : 0 &lt; ρ₁) (hρ₁₀ : ρ₁ &lt; ρ₀) :</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">    ∫ x₁ <span class="lk">in</span> (-ρ₁)..ρ₁, ∫ x₂ <span class="lk">in</span> (-ρ₁)..ρ₁, euclidDot (l1PyramidGrad (vec2 0 0) ρ₀ (vec2 x₁ x₂))</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">      (l1PyramidGrad (vec2 0 0) ρ₁ (vec2 x₁ x₂)) = 4 * ρ₁ / ρ₀ := <span class="lk">by</span></td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">  <span class="lk">let</span> g : ℝ → ℝ → ℝ := <span class="lk">fun</span> x₁ x₂ =&gt;</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">    euclidDot (l1PyramidGrad (vec2 0 0) ρ₀ (vec2 x₁ x₂)) (l1PyramidGrad (vec2 0 0) ρ₁ (vec2 x₁ x₂))</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">  <span class="lk">have</span> hnorm : ∀ x₁ x₂, ∑ k : Fin 2, |vec2 x₁ x₂ k - vec2 0 0 k| = |x₁| + |x₂| := <span class="lk">fun</span> x₁ x₂ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">    simp only [Fin.sum_univ_two, vec2_zero, vec2_one, sub_zero]</td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">  <span class="lk">have</span> hval : ∀ x₁ x₂ : ℝ, x₁ ≠ 0 → x₂ ≠ 0 →</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">      (|x₁| + |x₂| &lt; ρ₁ → g x₁ x₂ = 2 / (ρ₀ * ρ₁)) ∧ (ρ₁ ≤ |x₁| + |x₂| → g x₁ x₂ = 0) := <span class="lk">by</span></td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">    intro x₁ x₂ hx₁ hx₂; constructor</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">    · intro hin</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">      <span class="lk">have</span> hdot := (concentric_grad_dot_pos (<span class="lk">by</span> omega) (vec2 0 0) hρ₁ hρ₁₀ (vec2 x₁ x₂)</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">        (<span class="lk">by</span> rw [hnorm]; exact hin) (<span class="lk">fun</span> j =&gt; <span class="lk">by</span> fin_cases j &lt;;&gt; simp [vec2_zero, vec2_one, hx₁, hx₂])).1</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">      simpa [g] using hdot</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">    · intro hout</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">      <span class="lk">have</span> hn : ¬ ∑ k : Fin 2, |vec2 x₁ x₂ k - vec2 0 0 k| &lt; ρ₁ := <span class="lk">by</span> rw [hnorm]; exact not_lt.mpr hout</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">      unfold g euclidDot l1PyramidGrad; simp only [hn, ↓reduceIte, mul_zero, Finset.sum_const_zero]</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">  <span class="lk">have</span> hneg : ∀ x₁ ∈ Set.Ioo (-ρ₁) 0, ∫ x₂ <span class="lk">in</span> (-ρ₁)..ρ₁, g x₁ x₂ = (4 / (ρ₀ * ρ₁)) * (ρ₁ + x₁) := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">    rw [integral_even_cutoff (L := ρ₁) (a := ρ₁ + x₁) (C := 2 / (ρ₀ * ρ₁)) (<span class="lk">by</span> linarith [hx₁.1]) (<span class="lk">by</span> linarith [hx₁.2])</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">      (<span class="lk">fun</span> y hy _ =&gt; (hval x₁ y hx₁.2.ne hy).1 (<span class="lk">by</span> rw [abs_of_neg hx₁.2]; linarith))</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">      (<span class="lk">fun</span> y hy =&gt; (hval x₁ y hx₁.2.ne (<span class="lk">fun</span> h0 =&gt; <span class="lk">by</span> rw [h0, abs_zero] at hy; linarith [hx₁.1])).2 (<span class="lk">by</span> rw [abs_of_neg hx₁.2]; linarith))]; ring</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">  <span class="lk">have</span> hpos : ∀ x₁ ∈ Set.Ioo 0 ρ₁, ∫ x₂ <span class="lk">in</span> (-ρ₁)..ρ₁, g x₁ x₂ = (4 / (ρ₀ * ρ₁)) * (ρ₁ - x₁) := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">    rw [integral_even_cutoff (L := ρ₁) (a := ρ₁ - x₁) (C := 2 / (ρ₀ * ρ₁)) (<span class="lk">by</span> linarith [hx₁.2]) (<span class="lk">by</span> linarith [hx₁.1])</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">      (<span class="lk">fun</span> y hy _ =&gt; (hval x₁ y hx₁.1.ne&#x27; hy).1 (<span class="lk">by</span> rw [abs_of_pos hx₁.1]; linarith))</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">      (<span class="lk">fun</span> y hy =&gt; (hval x₁ y hx₁.1.ne&#x27; (<span class="lk">fun</span> h0 =&gt; <span class="lk">by</span> rw [h0, abs_zero] at hy; linarith [hx₁.2])).2 (<span class="lk">by</span> rw [abs_of_pos hx₁.1]; linarith))]; ring</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">  <span class="lk">have</span> hi_neg := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : -ρ₁ ≤ 0)</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">    ((continuous_const.mul (continuous_const.add continuous_id)).intervalIntegrable (-ρ₁) 0) hneg</td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">  <span class="lk">have</span> hi_pos := intervalIntegrable_congr_Ioo hρ₁.le</td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">    ((continuous_const.mul (continuous_const.sub continuous_id)).intervalIntegrable 0 ρ₁) hpos</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">  rw [← intervalIntegral.integral_add_adjacent_intervals hi_neg hi_pos,</td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">      intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) hneg, intervalIntegral_congr_Ioo hρ₁.le hpos,</td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code">      integral_affine_add (-ρ₁) 0 (4 / (ρ₀ * ρ₁)) ρ₁, integral_affine_sub 0 ρ₁ (4 / (ρ₀ * ρ₁)) ρ₁]</td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code">  <span class="lk">have</span> hρ₁_ne : ρ₁ ≠ 0 := hρ₁.ne&#x27;; field_simp; ring</td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code"> </td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> vec2_halfshift_integral {ρ : ℝ} (hρ : 0 &lt; ρ) :</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">    ∫ x₁ <span class="lk">in</span> (-ρ)..(3 * ρ / 2), ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, euclidDot (l1PyramidGrad (vec2 0 0) ρ (vec2 x₁ x₂))</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">      (l1PyramidGrad (vec2 (ρ / 2) 0) ρ (vec2 x₁ x₂)) = 1 := <span class="lk">by</span></td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">  <span class="lk">let</span> g : ℝ → ℝ → ℝ := <span class="lk">fun</span> x₁ x₂ =&gt;</td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">    euclidDot (l1PyramidGrad (vec2 0 0) ρ (vec2 x₁ x₂)) (l1PyramidGrad (vec2 (ρ / 2) 0) ρ (vec2 x₁ x₂))</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">  <span class="lk">have</span> hnorm0 : ∀ x₁ x₂, ∑ k : Fin 2, |vec2 x₁ x₂ k - vec2 0 0 k| = |x₁| + |x₂| := <span class="lk">fun</span> x₁ x₂ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">    simp only [Fin.sum_univ_two, vec2_zero, vec2_one, sub_zero]</td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">  <span class="lk">have</span> hnorm1 : ∀ x₁ x₂, ∑ k : Fin 2, |vec2 x₁ x₂ k - vec2 (ρ / 2) 0 k| = |x₁ - ρ / 2| + |x₂| :=</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">    <span class="lk">fun</span> x₁ x₂ =&gt; <span class="lk">by</span> simp only [Fin.sum_univ_two, vec2_zero, vec2_one, sub_zero]</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">  <span class="lk">have</span> hg_in_eq : ∀ x₁ y : ℝ, y ≠ 0 → sgnReal x₁ * sgnReal (x₁ - ρ / 2) = 1 →</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">      |x₁| + |y| &lt; ρ → |x₁ - ρ / 2| + |y| &lt; ρ → g x₁ y = 2 / ρ ^ 2 := <span class="lk">fun</span> x₁ y hy hp h0 h1 =&gt; <span class="lk">by</span></td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">    <span class="lk">have</span> h0&#x27; : ∑ k : Fin 2, |vec2 x₁ y k - vec2 0 0 k| &lt; ρ := <span class="lk">by</span> rw [hnorm0]; exact h0</td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">    <span class="lk">have</span> h1&#x27; : ∑ k : Fin 2, |vec2 x₁ y k - vec2 (ρ / 2) 0 k| &lt; ρ := <span class="lk">by</span> rw [hnorm1]; exact h1</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">    unfold g euclidDot l1PyramidGrad</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">    simp only [Fin.sum_univ_two, vec2_zero, vec2_one, sub_zero, h0, h1, ↓reduceIte]</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">    rw [<span class="lk">show</span> (-(sgnReal x₁) / ρ) * (-(sgnReal (x₁ - ρ / 2)) / ρ) + (-(sgnReal y) / ρ) * (-(sgnReal y) / ρ) =</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">      (sgnReal x₁ * sgnReal (x₁ - ρ / 2) + sgnReal y * sgnReal y) / ρ ^ 2 <span class="lk">by</span> ring, hp, sgnReal_sq hy]; norm_num</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">  <span class="lk">have</span> hg_zero1 : ∀ x₁ ∈ Set.Ioo (-ρ) (-ρ / 2), ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, g x₁ x₂ = 0 := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ x₂, g x₁ x₂ = 0 := <span class="lk">fun</span> x₂ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">      <span class="lk">have</span> hn : ¬ ∑ k : Fin 2, |vec2 x₁ x₂ k - vec2 (ρ / 2) 0 k| &lt; ρ := <span class="lk">by</span> rw [hnorm1, abs_of_neg (<span class="lk">by</span> linarith [hx₁.2])]; linarith [hx₁.2, abs_nonneg x₂]</td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">      unfold g euclidDot l1PyramidGrad; simp only [hn, ↓reduceIte, mul_zero, Finset.sum_const_zero]</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">    simp_rw [hpt, intervalIntegral.integral_zero]</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">  <span class="lk">have</span> hg_neg : ∀ x₁ ∈ Set.Ioo (-ρ / 2) 0, ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, g x₁ x₂ = (4 / ρ ^ 2) * (ρ / 2 + x₁) := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">    rw [integral_even_cutoff (L := ρ) (a := ρ / 2 + x₁) (C := 2 / ρ ^ 2) (<span class="lk">by</span> linarith [hx₁.1]) (<span class="lk">by</span> linarith [hx₁.2])</td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code">      (<span class="lk">fun</span> y hy _ =&gt; hg_in_eq x₁ y hy (<span class="lk">by</span> rw [sgnReal_neg hx₁.2, sgnReal_neg (<span class="lk">by</span> linarith [hx₁.2])]; norm_num)</td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code">        (<span class="lk">by</span> rw [abs_of_neg hx₁.2]; linarith) (<span class="lk">by</span> rw [abs_of_neg (<span class="lk">by</span> linarith [hx₁.2])]; linarith))</td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code">      (<span class="lk">fun</span> y hy =&gt; <span class="lk">by</span></td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code">        <span class="lk">have</span> hn : ¬ ∑ k : Fin 2, |vec2 x₁ y k - vec2 (ρ / 2) 0 k| &lt; ρ := <span class="lk">by</span> rw [hnorm1, abs_of_neg (<span class="lk">by</span> linarith [hx₁.2])]; linarith</td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">        unfold g euclidDot l1PyramidGrad; simp only [hn, ↓reduceIte, mul_zero, Finset.sum_const_zero])]; ring</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">  <span class="lk">have</span> hg_mid : ∀ x₁ ∈ Set.Ioo 0 (ρ / 2), ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, g x₁ x₂ = 0 := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">    <span class="lk">have</span> hzero : ∀ y : ℝ, y ≠ 0 → g x₁ y = 0 := <span class="lk">fun</span> y hy =&gt; <span class="lk">by</span></td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">      unfold g euclidDot l1PyramidGrad</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">      by_cases h0 : ∑ k : Fin 2, |vec2 x₁ y k - vec2 0 0 k| &lt; ρ</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">      · by_cases h1 : ∑ k : Fin 2, |vec2 x₁ y k - vec2 (ρ / 2) 0 k| &lt; ρ</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">        · <span class="lk">have</span> h0a : |x₁| + |y| &lt; ρ := <span class="lk">by</span> rwa [← hnorm0]</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">          <span class="lk">have</span> h1a : |x₁ - ρ / 2| + |y| &lt; ρ := <span class="lk">by</span> rwa [← hnorm1]</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">          simp only [Fin.sum_univ_two, vec2_zero, vec2_one, sub_zero, h0a, h1a, ↓reduceIte, sgnReal_pos hx₁.1, sgnReal_neg (<span class="lk">by</span> linarith [hx₁.2] : x₁ - ρ / 2 &lt; 0)]</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">          rw [<span class="lk">show</span> (-1 / ρ) * (-(-1) / ρ) + (-sgnReal y / ρ) * (-sgnReal y / ρ) = (-1 + sgnReal y * sgnReal y) / ρ ^ 2 <span class="lk">by</span> ring, sgnReal_sq hy]; norm_num</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">        · simp only [h1, ↓reduceIte, mul_zero, Finset.sum_const_zero]</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">      · simp only [h0, ↓reduceIte, zero_mul, Finset.sum_const_zero]</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">    rw [← intervalIntegral.integral_add_adjacent_intervals</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">          (intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : -ρ ≤ 0) intervalIntegrable_const (<span class="lk">fun</span> y hy =&gt; hzero y hy.2.ne))</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">          (intervalIntegrable_congr_Ioo hρ.le intervalIntegrable_const (<span class="lk">fun</span> y hy =&gt; hzero y hy.1.ne&#x27;)),</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">        intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) (<span class="lk">fun</span> y hy =&gt; hzero y hy.2.ne), intervalIntegral_congr_Ioo hρ.le (<span class="lk">fun</span> y hy =&gt; hzero y hy.1.ne&#x27;)]; simp</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">  <span class="lk">have</span> hg_pos : ∀ x₁ ∈ Set.Ioo (ρ / 2) ρ, ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, g x₁ x₂ = (4 / ρ ^ 2) * (ρ - x₁) := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">    rw [integral_even_cutoff (L := ρ) (a := ρ - x₁) (C := 2 / ρ ^ 2) (<span class="lk">by</span> linarith [hx₁.2]) (<span class="lk">by</span> linarith [hx₁.1])</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">      (<span class="lk">fun</span> y hy _ =&gt; hg_in_eq x₁ y hy (<span class="lk">by</span> rw [sgnReal_pos (<span class="lk">by</span> linarith [hx₁.1]), sgnReal_pos (<span class="lk">by</span> linarith [hx₁.1])]; norm_num)</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">        (<span class="lk">by</span> rw [abs_of_pos (<span class="lk">by</span> linarith [hx₁.1])]; linarith) (<span class="lk">by</span> rw [abs_of_pos (<span class="lk">by</span> linarith [hx₁.1])]; linarith))</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">      (<span class="lk">fun</span> y hy =&gt; <span class="lk">by</span></td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">        <span class="lk">have</span> hn : ¬ ∑ k : Fin 2, |vec2 x₁ y k - vec2 0 0 k| &lt; ρ := <span class="lk">by</span> rw [hnorm0, abs_of_pos (<span class="lk">by</span> linarith [hx₁.1])]; linarith</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">        unfold g euclidDot l1PyramidGrad; simp only [hn, ↓reduceIte, zero_mul, Finset.sum_const_zero])]; ring</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">  <span class="lk">have</span> hg_zero2 : ∀ x₁ ∈ Set.Ioo ρ (3 * ρ / 2), ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, g x₁ x₂ = 0 := <span class="lk">fun</span> x₁ hx₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ x₂, g x₁ x₂ = 0 := <span class="lk">fun</span> x₂ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">      <span class="lk">have</span> hn : ¬ ∑ k : Fin 2, |vec2 x₁ x₂ k - vec2 0 0 k| &lt; ρ := <span class="lk">by</span> rw [hnorm0, abs_of_pos (<span class="lk">by</span> linarith [hx₁.1])]; linarith [hx₁.1, abs_nonneg x₂]</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code">      unfold g euclidDot l1PyramidGrad; simp only [hn, ↓reduceIte, zero_mul, Finset.sum_const_zero]</td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code">    simp_rw [hpt, intervalIntegral.integral_zero]</td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code">  <span class="lk">have</span> hi1 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : -ρ ≤ -ρ / 2) intervalIntegrable_const hg_zero1</td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code">  <span class="lk">have</span> hi2 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : -ρ / 2 ≤ 0)</td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code">    ((continuous_const.mul (continuous_const.add continuous_id)).intervalIntegrable (-ρ / 2) 0) hg_neg</td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">  <span class="lk">have</span> hi3 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : 0 ≤ ρ / 2) intervalIntegrable_const hg_mid</td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">  <span class="lk">have</span> hi4 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : ρ / 2 ≤ ρ)</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code">    ((continuous_const.mul (continuous_const.sub continuous_id)).intervalIntegrable (ρ / 2) ρ) hg_pos</td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code">  <span class="lk">have</span> hi5 := intervalIntegrable_congr_Ioo (<span class="lk">by</span> linarith : ρ ≤ 3 * ρ / 2) intervalIntegrable_const hg_zero2</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">  rw [← intervalIntegral.integral_add_adjacent_intervals (((hi1.trans hi2).trans hi3).trans hi4) hi5,</td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code">      ← intervalIntegral.integral_add_adjacent_intervals ((hi1.trans hi2).trans hi3) hi4,</td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code">      ← intervalIntegral.integral_add_adjacent_intervals (hi1.trans hi2) hi3, ← intervalIntegral.integral_add_adjacent_intervals hi1 hi2,</td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code">      intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) hg_zero1, intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) hg_neg,</td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code">      intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) hg_mid, intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) hg_pos,</td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">      intervalIntegral_congr_Ioo (<span class="lk">by</span> linarith) hg_zero2, intervalIntegral.integral_zero, intervalIntegral.integral_zero,</td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code">      intervalIntegral.integral_zero, integral_affine_add (-ρ / 2) 0 (4 / ρ ^ 2) (ρ / 2), integral_affine_sub (ρ / 2) ρ (4 / ρ ^ 2) ρ]</td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code">  <span class="lk">have</span> hρne : ρ ≠ 0 := hρ.ne&#x27;; field_simp; ring</td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code"> </td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code"><span class="lc">/-- **Theorem 7.4 (Depth-2 `ℓ¹`-Pyramid Finite-Set Interpolation &amp; `H¹` Overlap Boundary)**:</span></td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code"><span class="lc">1. **(a) Peak &amp; support isolation**: `l1Pyramid c ρ c = 1`, `ρ ≤ ∑ j, |x j - c j| → l1Pyramid c ρ x = 0`,</span></td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code"><span class="lc">   and `ρ⁻¹ * depth2ReluPyramid δ₁ (δ₁ - ρ) (fun j =&gt; x j - c j) = l1Pyramid c ρ x`.</span></td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code"><span class="lc">2. **(b) Exact finite-set interpolation &amp; `d`-D XOR witness**: Under `2 * ρ ≤ ∑ k, |c i k - c j k|`</span></td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code"><span class="lc">   (`i ≠ j`), `∑ i, r i * l1Pyramid (c i) ρ (c j) = r j`; on `{0, 1}^d` at `ρ = 1/2`,</span></td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code"><span class="lc">   `∑ u : Fin d → Bool, r u * l1Pyramid (boolCorner u) (1 / 2) (boolCorner v) = r v`.</span></td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code"><span class="lc">3. **(c) `H¹` orthogonality breakdown witness**: Coordinate `HasDerivAt` formula `l1PyramidGrad`,</span></td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code"><span class="lc">   concentric dot product `d / (ρ₀ * ρ₁) &gt; 0` (2D integral `4 * ρ₁ / ρ₀`), and 2D half-shift `1 &gt; 0`. -/</span></td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code"><span class="lk">theorem</span> theorem_7_4_pyramid_finite_interpolation_and_overlap_boundary :</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">    (∀ {d : ℕ} (c : Fin d → ℝ) (ρ : ℝ), 0 &lt; ρ →</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code">      l1Pyramid c ρ c = 1 ∧ (∀ x : Fin d → ℝ, ρ ≤ ∑ j : Fin d, |x j - c j| → l1Pyramid c ρ x = 0) ∧</td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code">      (1 ≤ d → ∀ δ₁ : ℝ, ρ &lt; δ₁ → ∀ x : Fin d → ℝ,</td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code">        ρ⁻¹ * depth2ReluPyramid δ₁ (δ₁ - ρ) (<span class="lk">fun</span> j =&gt; x j - c j) = l1Pyramid c ρ x)) ∧</td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">    (∀ {d N : ℕ} (c : Fin N → (Fin d → ℝ)) (ρ : ℝ), 0 &lt; ρ →</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">      (∀ i j : Fin N, i ≠ j → 2 * ρ ≤ ∑ k : Fin d, |c i k - c j k|) →</td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">      ∀ (r : Fin N → ℝ) (j : Fin N), (∑ i : Fin N, r i * l1Pyramid (c i) ρ (c j)) = r j) ∧</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code">    (∀ {d : ℕ} (r : (Fin d → Bool) → ℝ) (v : Fin d → Bool),</td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code">      (∑ u : Fin d → Bool, r u * l1Pyramid (boolCorner u) (1 / 2) (boolCorner v)) = r v) ∧</td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code">    ((∀ {d : ℕ} (c : Fin d → ℝ) (ρ : ℝ), 0 &lt; ρ →</td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code">      ∀ (x : Fin d → ℝ) (j : Fin d), ∑ k : Fin d, |x k - c k| &lt; ρ → x j ≠ c j →</td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code">      HasDerivAt (<span class="lk">fun</span> t : ℝ =&gt; l1Pyramid c ρ (<span class="lk">fun</span> k =&gt; <span class="lk">if</span> k = j <span class="lk">then</span> t <span class="lk">else</span> x k)) (l1PyramidGrad c ρ x j) (x j)) ∧</td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code">     (∀ {d : ℕ}, 1 ≤ d → ∀ (c : Fin d → ℝ) (ρ₀ ρ₁ : ℝ), 0 &lt; ρ₁ → ρ₁ &lt; ρ₀ →</td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code">      ∀ x : Fin d → ℝ, ∑ k : Fin d, |x k - c k| &lt; ρ₁ → (∀ j : Fin d, x j ≠ c j) →</td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code">      euclidDot (l1PyramidGrad c ρ₀ x) (l1PyramidGrad c ρ₁ x) = (d : ℝ) / (ρ₀ * ρ₁) ∧</td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code">      0 &lt; euclidDot (l1PyramidGrad c ρ₀ x) (l1PyramidGrad c ρ₁ x)) ∧</td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code">     (∀ ρ₀ ρ₁ : ℝ, 0 &lt; ρ₁ → ρ₁ &lt; ρ₀ →</td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">      ∫ x₁ <span class="lk">in</span> (-ρ₁)..ρ₁, ∫ x₂ <span class="lk">in</span> (-ρ₁)..ρ₁, euclidDot (l1PyramidGrad (vec2 0 0) ρ₀ (vec2 x₁ x₂))</td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">        (l1PyramidGrad (vec2 0 0) ρ₁ (vec2 x₁ x₂)) = 4 * ρ₁ / ρ₀) ∧</td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">     (∀ ρ : ℝ, 0 &lt; ρ →</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">      ∫ x₁ <span class="lk">in</span> (-ρ)..(3 * ρ / 2), ∫ x₂ <span class="lk">in</span> (-ρ)..ρ, euclidDot (l1PyramidGrad (vec2 0 0) ρ (vec2 x₁ x₂))</td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">        (l1PyramidGrad (vec2 (ρ / 2) 0) ρ (vec2 x₁ x₂)) = 1)) := <span class="lk">by</span></td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">  refine ⟨<span class="lk">fun</span> {d} c ρ hρ =&gt; ⟨<span class="lk">by</span> simp [l1Pyramid], <span class="lk">fun</span> x hx =&gt; l1Pyramid_eq_zero_of_le c hρ x hx,</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">      <span class="lk">fun</span> hd δ₁ hρδ x =&gt; ?_⟩,</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code">    <span class="lk">fun</span> c ρ hρ hsep r j =&gt; l1Pyramid_fintype_interpolation c hρ hsep r j,</td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code">    <span class="lk">fun</span> r v =&gt; l1Pyramid_fintype_interpolation boolCorner (<span class="lk">by</span> norm_num) (<span class="lk">fun</span> u w huw =&gt; <span class="lk">by</span> linarith [boolCorner_sep huw]) r v,</td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code">    ⟨<span class="lk">fun</span> c ρ hρ x j hin hneq =&gt; hasDerivAt_l1Pyramid_coord c hρ x j hin hneq,</td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code">     <span class="lk">fun</span> hd c ρ₀ ρ₁ hρ₁ hρ₁₀ x hin hneq =&gt; concentric_grad_dot_pos hd c hρ₁ hρ₁₀ x hin hneq,</td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code">     <span class="lk">fun</span> ρ₀ ρ₁ hρ₁ hρ₁₀ =&gt; vec2_concentric_integral hρ₁ hρ₁₀, <span class="lk">fun</span> ρ hρ =&gt; vec2_halfshift_integral hρ⟩⟩</td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code">  <span class="lk">have</span> hid := (theorem_2_8_depth2_relu_l1_pyramid_wavelet_packet hd (hρ.trans hρδ)</td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code">    (sub_pos.mpr hρδ) (sub_lt_self δ₁ hρ)).1 (<span class="lk">fun</span> j =&gt; x j - c j)</td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code">  rw [hid]; unfold l1Pyramid; rw [<span class="lk">show</span> δ₁ - (δ₁ - ρ) = ρ <span class="lk">by</span> ring]</td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code">  by_cases hle : ∑ j : Fin d, |x j - c j| ≤ ρ</td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code">  · <span class="lk">have</span> hdiv := (div_le_one hρ).mpr hle</td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code">    rw [max_eq_left (<span class="lk">by</span> linarith), max_eq_left (<span class="lk">by</span> linarith)]; <span class="lk">have</span> hρne : ρ ≠ 0 := hρ.ne&#x27;; field_simp</td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code">  · <span class="lk">have</span> hdiv := (one_lt_div hρ).mpr (lt_of_not_ge hle)</td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code">    rw [max_eq_right (<span class="lk">by</span> linarith), max_eq_right (<span class="lk">by</span> linarith), mul_zero]</td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code"> </td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code"><span class="lc">/-! ## Section 3: Dynamic Reachability of Depth-2 Thresholds &amp; Converses (Theorem 7.5) -/</span></td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code"> </td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code"><span class="lc">/-- Layer-1 aggregate of `m` compactly supported hat wavelets `∑ j, reluHatWavelet δ (u j)`. -/</span></td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code"><span class="lk">def</span> layer1HatSum {m : ℕ} (δ : ℝ) (u : Fin m → ℝ) : ℝ := ∑ j : Fin m, reluHatWavelet δ (u j)</td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code"> </td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> exists_first_crossing {P : ℕ → Prop} {T : ℕ}</td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code">    (h0 : ¬ P 0) (hex : ∃ t ≤ T, P t) : ∃ t &lt; T, ¬ P t ∧ P (t + 1) := <span class="lk">by</span></td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">  induction T <span class="lk">with</span></td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">  | zero =&gt; obtain ⟨t, ht0, hpt⟩ := hex; exact absurd ((Nat.le_zero.mp ht0) ▸ hpt) h0</td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">  | succ T ih =&gt;</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code">    obtain ⟨t, ht, hpt⟩ := hex</td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code">    by_cases hexT : ∃ s ≤ T, P s</td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code">    · obtain ⟨s, hs, hns, hps⟩ := ih hexT; exact ⟨s, Nat.lt_succ_of_lt hs, hns, hps⟩</td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code">    · exact ⟨T, Nat.lt_succ_self T, <span class="lk">fun</span> h =&gt; hexT ⟨T, le_rfl, h⟩,</td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code">        (<span class="lk">by</span> by_contra hne; exact hexT ⟨t, Nat.lt_succ_iff.mp (lt_of_le_of_ne ht hne), hpt⟩ : t = T + 1) ▸ hpt⟩</td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code"> </td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> finite_step_window_entry (b : ℕ → ℝ) {m : ℕ} {δ r η Δ v2 : ℝ}</td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">    (hb0 : b 0 &lt; ((m : ℝ) - 1) * δ) (hη : 0 &lt; η) (hΔ : 0 &lt; Δ) (hv2 : η * v2 &lt; δ - (m : ℝ) * r)</td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">    (hstep : ∀ t, b t &lt; ((m : ℝ) - 1) * δ → b t + η * Δ ≤ b (t + 1) ∧ b (t + 1) ≤ b t + η * v2) :</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code">    ∃ t ≤ Nat.ceil ((((m : ℝ) - 1) * δ - b 0) / (η * Δ)) + 1,</td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code">      ((m : ℝ) - 1) * δ ≤ b t ∧ b t &lt; (m : ℝ) * δ - (m : ℝ) * r := <span class="lk">by</span></td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code">  set lo : ℝ := ((m : ℝ) - 1) * δ</td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code">  set T : ℕ := Nat.ceil ((lo - b 0) / (η * Δ)) + 1</td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code">  <span class="lk">have</span> hreach : ∃ t ≤ T, lo ≤ b t := <span class="lk">by</span></td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">    by_contra hno; push Not at hno</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">    <span class="lk">have</span> hlin : ∀ t ≤ T, b 0 + (t : ℝ) * (η * Δ) ≤ b t := <span class="lk">fun</span> t ht =&gt; <span class="lk">by</span></td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">      induction t <span class="lk">with</span></td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">      | zero =&gt; simp</td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">      | succ t ih =&gt;</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">        <span class="lk">have</span> htT := Nat.le_of_succ_le ht</td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">        rw [<span class="lk">show</span> b 0 + ((t + 1 : ℕ) : ℝ) * (η * Δ) = (b 0 + (t : ℝ) * (η * Δ)) + η * Δ <span class="lk">by</span> push_cast; ring]</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">        linarith [(hstep t (hno t htT)).1, ih htT]</td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">    <span class="lk">have</span> hceil : (lo - b 0) / (η * Δ) &lt; (T : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">      <span class="lk">have</span> hle := Nat.le_ceil ((lo - b 0) / (η * Δ))</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">      <span class="lk">have</span> hTcast : (T : ℝ) = (Nat.ceil ((lo - b 0) / (η * Δ)) : ℝ) + 1 := <span class="lk">by</span> simp [T]</td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">      linarith</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">    <span class="lk">have</span> hgap : lo - b 0 &lt; (T : ℝ) * (η * Δ) := (div_lt_iff₀ (mul_pos hη hΔ)).mp hceil</td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code">    linarith [hlin T le_rfl, hno T le_rfl]</td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code">  obtain ⟨t, htT, hbt_lt, hbt1_ge⟩ := exists_first_crossing (P := <span class="lk">fun</span> s =&gt; lo ≤ b s) (not_le.mpr hb0) hreach</td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code">  exact ⟨t + 1, htT, hbt1_ge, <span class="lk">by</span></td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code">    <span class="lk">have</span> := (hstep t (not_le.mp hbt_lt)).2</td></tr>
+<tr id="L496"><td class="ln"><a href="#L496">496</a></td><td class="code">    <span class="lk">have</span> hhi : lo + (δ - (m : ℝ) * r) = (m : ℝ) * δ - (m : ℝ) * r := <span class="lk">by</span> dsimp [lo]; ring</td></tr>
+<tr id="L497"><td class="ln"><a href="#L497">497</a></td><td class="code">    linarith⟩</td></tr>
+<tr id="L498"><td class="ln"><a href="#L498">498</a></td><td class="code"> </td></tr>
+<tr id="L499"><td class="ln"><a href="#L499">499</a></td><td class="code"><span class="lc">/-- **Theorem 7.5 (Dynamic Reachability of Depth-2 Thresholds &amp; Converses)**:</span></td></tr>
+<tr id="L500"><td class="ln"><a href="#L500">500</a></td><td class="code"><span class="lc">1. **(a) Monotone finite-step reachability**: `b` enters `[(m - 1) * δ, m * δ - m * r)` within</span></td></tr>
+<tr id="L501"><td class="ln"><a href="#L501">501</a></td><td class="code"><span class="lc">   `Nat.ceil (((m - 1) * δ - b 0) / (η * Δ)) + 1` steps under positive drift `Δ` and `η * v2 &lt; δ - m * r`.</span></td></tr>
+<tr id="L502"><td class="ln"><a href="#L502">502</a></td><td class="code"><span class="lc">2. **(b) Dead-ReLU ceiling converse**: `b 0 &gt; m * δ` with `b t &gt; m * δ → b (t + 1) = b t` stays stuck.</span></td></tr>
+<tr id="L503"><td class="ln"><a href="#L503">503</a></td><td class="code"><span class="lc">3. **(c) Zero-wing / wrong-sign drift converse**: `b 0 &lt; (m - 1) * δ` with `b (t + 1) ≤ b t` never enters.</span></td></tr>
+<tr id="L504"><td class="ln"><a href="#L504">504</a></td><td class="code"><span class="lc">4. **(d) Layer-1 hat-sum bounds**: `layer1HatSum δ u ≤ m * δ` globally, `≥ m * δ - m * r` on corners,</span></td></tr>
+<tr id="L505"><td class="ln"><a href="#L505">505</a></td><td class="code"><span class="lc">   and `≤ (m - 1) * δ` on single-slab wings. -/</span></td></tr>
+<tr id="L506"><td class="ln"><a href="#L506">506</a></td><td class="code"><span class="lk">theorem</span> theorem_7_5_depth2_threshold_dynamic_reachability_and_converses :</td></tr>
+<tr id="L507"><td class="ln"><a href="#L507">507</a></td><td class="code">    (∀ (b : ℕ → ℝ) (m : ℕ) (δ r η Δ v2 : ℝ),</td></tr>
+<tr id="L508"><td class="ln"><a href="#L508">508</a></td><td class="code">      b 0 &lt; ((m : ℝ) - 1) * δ → 0 &lt; η → 0 &lt; Δ → η * v2 &lt; δ - (m : ℝ) * r →</td></tr>
+<tr id="L509"><td class="ln"><a href="#L509">509</a></td><td class="code">      (∀ t : ℕ, b t &lt; ((m : ℝ) - 1) * δ → b t + η * Δ ≤ b (t + 1) ∧ b (t + 1) ≤ b t + η * v2) →</td></tr>
+<tr id="L510"><td class="ln"><a href="#L510">510</a></td><td class="code">      ∃ t ≤ Nat.ceil ((((m : ℝ) - 1) * δ - b 0) / (η * Δ)) + 1,</td></tr>
+<tr id="L511"><td class="ln"><a href="#L511">511</a></td><td class="code">        ((m : ℝ) - 1) * δ ≤ b t ∧ b t &lt; (m : ℝ) * δ - (m : ℝ) * r) ∧</td></tr>
+<tr id="L512"><td class="ln"><a href="#L512">512</a></td><td class="code">    (∀ (b : ℕ → ℝ) (m : ℕ) (δ : ℝ),</td></tr>
+<tr id="L513"><td class="ln"><a href="#L513">513</a></td><td class="code">      (m : ℝ) * δ &lt; b 0 → (∀ t : ℕ, (m : ℝ) * δ &lt; b t → b (t + 1) = b t) → ∀ t : ℕ, b t = b 0) ∧</td></tr>
+<tr id="L514"><td class="ln"><a href="#L514">514</a></td><td class="code">    (∀ (b : ℕ → ℝ) (m : ℕ) (δ : ℝ),</td></tr>
+<tr id="L515"><td class="ln"><a href="#L515">515</a></td><td class="code">      b 0 &lt; ((m : ℝ) - 1) * δ → (∀ t : ℕ, b (t + 1) ≤ b t) → ∀ t : ℕ, b t &lt; ((m : ℝ) - 1) * δ) ∧</td></tr>
+<tr id="L516"><td class="ln"><a href="#L516">516</a></td><td class="code">    (∀ {m : ℕ}, 1 ≤ m → ∀ {δ r : ℝ}, 0 &lt; δ → 0 ≤ r → r ≤ δ →</td></tr>
+<tr id="L517"><td class="ln"><a href="#L517">517</a></td><td class="code">      (∀ u : Fin m → ℝ, layer1HatSum δ u ≤ (m : ℝ) * δ) ∧</td></tr>
+<tr id="L518"><td class="ln"><a href="#L518">518</a></td><td class="code">      (∀ u : Fin m → ℝ, (∀ j : Fin m, |u j| ≤ r) → (m : ℝ) * δ - (m : ℝ) * r ≤ layer1HatSum δ u) ∧</td></tr>
+<tr id="L519"><td class="ln"><a href="#L519">519</a></td><td class="code">      (∀ u : Fin m → ℝ, (∃ j₀ : Fin m, δ ≤ |u j₀|) → layer1HatSum δ u ≤ ((m : ℝ) - 1) * δ)) := <span class="lk">by</span></td></tr>
+<tr id="L520"><td class="ln"><a href="#L520">520</a></td><td class="code">  refine ⟨<span class="lk">fun</span> b m δ r η Δ v2 hb0 hη hΔ hv2 hstep =&gt; finite_step_window_entry b hb0 hη hΔ hv2 hstep,</td></tr>
+<tr id="L521"><td class="ln"><a href="#L521">521</a></td><td class="code">    <span class="lk">fun</span> b m δ hb0 hstuck t =&gt; <span class="lk">by</span> induction t <span class="lk">with</span> | zero =&gt; rfl | succ t ih =&gt; exact (hstuck t (ih ▸ hb0)).trans ih,</td></tr>
+<tr id="L522"><td class="ln"><a href="#L522">522</a></td><td class="code">    <span class="lk">fun</span> b m δ hb0 hdec t =&gt; (<span class="lk">by</span> induction t <span class="lk">with</span> | zero =&gt; exact le_rfl | succ t ih =&gt; exact (hdec t).trans ih : b t ≤ b 0).trans_lt hb0,</td></tr>
+<tr id="L523"><td class="ln"><a href="#L523">523</a></td><td class="code">    <span class="lk">fun</span> {m} hm {δ r} hδ _ _ =&gt; ?_⟩</td></tr>
+<tr id="L524"><td class="ln"><a href="#L524">524</a></td><td class="code">  <span class="lk">have</span> hhat := (theorem_2_4_relu_kink_haar_and_hat_wavelets hδ).2.1</td></tr>
+<tr id="L525"><td class="ln"><a href="#L525">525</a></td><td class="code">  <span class="lk">have</span> hhat_le : ∀ z : ℝ, reluHatWavelet δ z ≤ δ := <span class="lk">fun</span> z =&gt; <span class="lk">by</span> rw [hhat z]; exact max_le (<span class="lk">by</span> linarith [abs_nonneg z]) hδ.le</td></tr>
+<tr id="L526"><td class="ln"><a href="#L526">526</a></td><td class="code">  refine ⟨<span class="lk">fun</span> u =&gt; (Finset.sum_le_sum <span class="lk">fun</span> j _ =&gt; hhat_le (u j)).trans_eq (<span class="lk">by</span> simp [Finset.card_univ, Fintype.card_fin]),</td></tr>
+<tr id="L527"><td class="ln"><a href="#L527">527</a></td><td class="code">    <span class="lk">fun</span> u hu =&gt; ?_, <span class="lk">fun</span> u ⟨j₀, hj₀⟩ =&gt; ?_⟩</td></tr>
+<tr id="L528"><td class="ln"><a href="#L528">528</a></td><td class="code">  · <span class="lk">calc</span> (m : ℝ) * δ - (m : ℝ) * r = ∑ _j : Fin m, (δ - r) := <span class="lk">by</span></td></tr>
+<tr id="L529"><td class="ln"><a href="#L529">529</a></td><td class="code">          simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]; ring</td></tr>
+<tr id="L530"><td class="ln"><a href="#L530">530</a></td><td class="code">      _ ≤ layer1HatSum δ u := Finset.sum_le_sum <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> rw [hhat (u j)]; exact le_trans (<span class="lk">by</span> linarith [hu j]) (le_max_left _ _)</td></tr>
+<tr id="L531"><td class="ln"><a href="#L531">531</a></td><td class="code">  · <span class="lk">have</span> hj₀_zero := (theorem_2_4_relu_kink_haar_and_hat_wavelets hδ).2.2.1 (u j₀) hj₀</td></tr>
+<tr id="L532"><td class="ln"><a href="#L532">532</a></td><td class="code">    unfold layer1HatSum</td></tr>
+<tr id="L533"><td class="ln"><a href="#L533">533</a></td><td class="code">    rw [← Finset.add_sum_erase Finset.univ (<span class="lk">fun</span> j =&gt; reluHatWavelet δ (u j)) (Finset.mem_univ j₀), hj₀_zero, zero_add]</td></tr>
+<tr id="L534"><td class="ln"><a href="#L534">534</a></td><td class="code">    <span class="lk">calc</span> ∑ j ∈ Finset.univ.erase j₀, reluHatWavelet δ (u j)</td></tr>
+<tr id="L535"><td class="ln"><a href="#L535">535</a></td><td class="code">        ≤ ∑ _j ∈ Finset.univ.erase j₀, δ := Finset.sum_le_sum <span class="lk">fun</span> j _ =&gt; hhat_le (u j)</td></tr>
+<tr id="L536"><td class="ln"><a href="#L536">536</a></td><td class="code">      _ = ((m : ℝ) - 1) * δ := <span class="lk">by</span></td></tr>
+<tr id="L537"><td class="ln"><a href="#L537">537</a></td><td class="code">        rw [Finset.sum_const, nsmul_eq_mul, Finset.card_erase_of_mem (Finset.mem_univ j₀),</td></tr>
+<tr id="L538"><td class="ln"><a href="#L538">538</a></td><td class="code">          Finset.card_univ, Fintype.card_fin, Nat.cast_sub hm, Nat.cast_one]</td></tr>
+<tr id="L539"><td class="ln"><a href="#L539">539</a></td><td class="code"> </td></tr>
+<tr id="L540"><td class="ln"><a href="#L540">540</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L541"><td class="ln"><a href="#L541">541</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L542"><td class="ln"><a href="#L542">542</a></td><td class="code"><span class="lk">end</span> Paper.Ch7HighDimPackets</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

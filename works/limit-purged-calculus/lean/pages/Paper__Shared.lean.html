@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Shared.lean — Limit-Purged Calculus (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Limit-Purged Calculus</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Limit-Purged Calculus</h1>
+        <div class="paper-authors" style="margin:0;">6 Lean files &middot; 1,687 lines &middot; 72 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/limit-purged-calculus-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Shared.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (12)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__ContagionAndSeparation.lean.html">Paper/ContagionAndSeparation.lean</a></li>
+          <li><a href="../pages/Paper__EmergentPhenomena.lean.html">Paper/EmergentPhenomena.lean</a></li>
+          <li><a href="../pages/Paper__HalfAdderHolonomy.lean.html">Paper/HalfAdderHolonomy.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/Paper__StructuralResolutions.lean.html">Paper/StructuralResolutions.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__README.md.html">Paper/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Shared.lean</span>
+          <div class="code-meta">
+            <span>33 lines</span>
+            <span>2 decls</span>
+            <a href="../raw/Paper/Shared.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Log.Basic</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Mathlib.Data.Matrix.Mul</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"> </td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"># Paper.Shared — Shared ReLU and Matrix Frobenius-Norm Primitives</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">Minimal shared primitives used across the `Paper.*` formalization modules:</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">- `relu`: standard rectified linear unit `max x 0`.</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">- `frobNormSq`: squared Frobenius norm `∑ i, ∑ j, A i j ^ 2` for real matrices.</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"> </td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lk">namespace</span> Paper.Shared</td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"> </td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lk">open</span> Matrix</td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"> </td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lc">/-- Rectified linear unit `relu x = max x 0`. -/</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">def</span> relu (x : ℝ) : ℝ := max x 0</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"> </td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lc">/-- Squared Frobenius norm `‖A‖_F² = ∑ i, ∑ j, A i j ^ 2`. -/</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">def</span> frobNormSq {p q : ℕ} (A : Matrix (Fin p) (Fin q) ℝ) : ℝ :=</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code">  ∑ i : Fin p, ∑ j : Fin q, A i j ^ 2</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"> </td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lk">end</span> Paper.Shared</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

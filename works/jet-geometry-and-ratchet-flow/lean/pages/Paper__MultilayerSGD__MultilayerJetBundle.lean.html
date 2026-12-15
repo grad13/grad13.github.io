@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/MultilayerSGD/MultilayerJetBundle.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/MultilayerSGD/MultilayerJetBundle.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a class="active" href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/MultilayerSGD/MultilayerJetBundle.lean</span>
+          <div class="code-meta">
+            <span>542 lines</span>
+            <span>25 decls</span>
+            <a href="../raw/Paper/MultilayerSGD/MultilayerJetBundle.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">import</span> Mathlib.Analysis.MeanInequalities</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"> </td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"># Paper.MultilayerSGD.MultilayerJetBundle — Universal Dinh-Invariant Mean–Variance Law &amp; Multilayer Jet Bundle</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Unifies the two halves of the monograph into a single exact finite-step algebraic spine</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">(zero `sorry`, zero Taylor remainders, zero `η → 0`, zero P10 calculus axioms):</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">1. `theorem_15_9_dinh_invariant_interface_mean_variance_law`: exact interface mean–variance</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">   decomposition `(A1)`, Dinh gauge invariance `(A7)`, 2×2 area law `(A2)` &amp; coherent shear</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">   dilution `(A3)` (Laplacian valley information accumulating into the mean over frozen variance),</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   and simultaneous `L`-layer K-tension AM–GM lower bound `(A6)` (no layerwise time-scale split).</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">2. `theorem_15_10_multilayer_jet_cascade_and_architectures`: exact pairwise cross-layer 3-jet</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">   identity `2 * J₃^{cross} = J₂² - ∑ ρ_V² ≤ J₂²`, data-Laplacian distortion split (CNN vs. MLP),</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">   plain MLP jet ceiling `L ≤ θ / ρ_min`, and ResNet `ε`-perturbation (`O(1)` at `ε = 1 / L`).</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lk">namespace</span> Paper.MultilayerSGD.MultilayerJetBundle</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"> </td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"> </td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"> </td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lc">/-! ## 1. Interface Mean–Variance Primitives &amp; Dinh Gauge Invariance -/</span></td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">/-- Euclidean inner product `∑ j, u j * v j` on `Fin m → ℝ`. -/</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">def</span> vecDot {m : ℕ} (u v : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">  ∑ j : Fin m, u j * v j</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"> </td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">/-- Squared Euclidean norm `∑ j, (u j) ^ 2` on `Fin m → ℝ`. -/</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">def</span> vecSqNorm {m : ℕ} (u : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">  ∑ j : Fin m, (u j) ^ 2</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"> </td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lc">/-- Squared bivector area `A_V² = ‖h‖² ‖p‖² - ⟨h, p⟩²` of an interface pair `(h, p)`. -/</span></td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lk">def</span> interfaceAreaSq {m : ℕ} (h p : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">  vecSqNorm h * vecSqNorm p - (vecDot h p) ^ 2</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"> </td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"><span class="lc">/-- Variance (dispersion) part `D_V = ‖p - (⟨h, p⟩ / ‖h‖²) h‖²` of `p` orthogonal to `h`. -/</span></td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code"><span class="lk">def</span> interfaceDispersion {m : ℕ} (h p : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  vecSqNorm (<span class="lk">fun</span> j =&gt; p j - (vecDot h p / vecSqNorm h) * h j)</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"> </td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"><span class="lc">/-- Dinh-invariant interface tension `τ_V = ‖h‖² ‖p‖² / ⟨h, p⟩² = sec² θ_V`. -/</span></td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"><span class="lk">def</span> interfaceTension {m : ℕ} (h p : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">  vecSqNorm h * vecSqNorm p / (vecDot h p) ^ 2</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code"> </td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"><span class="lc">/-- Interface permeability `p_V = τ_V⁻¹ = ⟨h, p⟩² / (‖h‖² ‖p‖²) = cos² θ_V`. -/</span></td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lk">def</span> interfacePermeability {m : ℕ} (h p : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  (vecDot h p) ^ 2 / (vecSqNorm h * vecSqNorm p)</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"> </td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code"><span class="lc">/-- Variance-to-mean² ratio `tan² θ_V = A_V² / ⟨h, p⟩²`. -/</span></td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code"><span class="lk">def</span> interfaceTanSq {m : ℕ} (h p : Fin m → ℝ) : ℝ :=</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">  interfaceAreaSq h p / (vecDot h p) ^ 2</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"> </td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"><span class="lk">lemma</span> vecSqNorm_nonneg {m : ℕ} (u : Fin m → ℝ) : 0 ≤ vecSqNorm u :=</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">  Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; sq_nonneg _</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lk">lemma</span> vecDot_comm {m : ℕ} (u v : Fin m → ℝ) : vecDot u v = vecDot v u :=</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; mul_comm _ _</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code"><span class="lk">lemma</span> vecDot_add_left {m : ℕ} (u₁ u₂ v : Fin m → ℝ) :</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">    vecDot (<span class="lk">fun</span> j =&gt; u₁ j + u₂ j) v = vecDot u₁ v + vecDot u₂ v := <span class="lk">by</span></td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  unfold vecDot; rw [← Finset.sum_add_distrib]; exact Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code"><span class="lk">lemma</span> vecDot_add_right {m : ℕ} (u v₁ v₂ : Fin m → ℝ) :</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    vecDot u (<span class="lk">fun</span> j =&gt; v₁ j + v₂ j) = vecDot u v₁ + vecDot u v₂ := <span class="lk">by</span></td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">  unfold vecDot; rw [← Finset.sum_add_distrib]; exact Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code"><span class="lk">lemma</span> vecDot_smul_left {m : ℕ} (c : ℝ) (u v : Fin m → ℝ) :</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">    vecDot (<span class="lk">fun</span> j =&gt; c * u j) v = c * vecDot u v := <span class="lk">by</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">  unfold vecDot; rw [Finset.mul_sum]; exact Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code"><span class="lk">lemma</span> vecDot_smul_right {m : ℕ} (c : ℝ) (u v : Fin m → ℝ) :</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    vecDot u (<span class="lk">fun</span> j =&gt; c * v j) = c * vecDot u v := <span class="lk">by</span></td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">  unfold vecDot; rw [Finset.mul_sum]; exact Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code"><span class="lk">lemma</span> vecSqNorm_smul {m : ℕ} (c : ℝ) (u : Fin m → ℝ) :</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    vecSqNorm (<span class="lk">fun</span> j =&gt; c * u j) = c ^ 2 * vecSqNorm u := <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">  unfold vecSqNorm; rw [Finset.mul_sum]; exact Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code"><span class="lk">lemma</span> vecSqNorm_add {m : ℕ} (u v : Fin m → ℝ) :</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">    vecSqNorm (<span class="lk">fun</span> j =&gt; u j + v j) = vecSqNorm u + 2 * vecDot u v + vecSqNorm v := <span class="lk">by</span></td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">  unfold vecSqNorm vecDot</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">  rw [Finset.mul_sum, ← Finset.sum_add_distrib, ← Finset.sum_add_distrib]</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">  exact Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code"><span class="lk">lemma</span> vecSqNorm_add_of_orth {m : ℕ} {u v : Fin m → ℝ} (huv : vecDot u v = 0) :</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    vecSqNorm (<span class="lk">fun</span> j =&gt; u j + v j) = vecSqNorm u + vecSqNorm v := <span class="lk">by</span></td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">  rw [vecSqNorm_add, huv]; ring</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code"> </td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code"><span class="lc">/-- Exact Cauchy–Schwarz / Lagrange bivector identity: `interfaceAreaSq h p ≥ 0`. -/</span></td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code"><span class="lk">lemma</span> interfaceAreaSq_nonneg {m : ℕ} (h p : Fin m → ℝ) : 0 ≤ interfaceAreaSq h p := <span class="lk">by</span></td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">  <span class="lk">have</span> hlag : 2 * interfaceAreaSq h p =</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">      ∑ i : Fin m, ∑ j : Fin m, (h i * p j - h j * p i) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">    unfold interfaceAreaSq vecSqNorm vecDot</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">    <span class="lk">have</span> h1 :</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">        ∑ i : Fin m, ∑ j : Fin m, (h i * p j - h j * p i) ^ 2 =</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">          (∑ i : Fin m, ∑ j : Fin m, (h i) ^ 2 * (p j) ^ 2)</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">          - 2 * (∑ i : Fin m, ∑ j : Fin m, (h i * p i) * (h j * p j))</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">          + (∑ i : Fin m, ∑ j : Fin m, (h j) ^ 2 * (p i) ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">      <span class="lk">have</span> hpt : ∀ i j : Fin m, (h i * p j - h j * p i) ^ 2 =</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">          (h i) ^ 2 * (p j) ^ 2 - 2 * ((h i * p i) * (h j * p j)) + (h j) ^ 2 * (p i) ^ 2 :=</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">        <span class="lk">fun</span> i j =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">      simp_rw [hpt, Finset.sum_add_distrib, Finset.sum_sub_distrib]</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">      <span class="lk">have</span> h2 : ∑ i : Fin m, ∑ j : Fin m, 2 * ((h i * p i) * (h j * p j)) =</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">          2 * ∑ i : Fin m, ∑ j : Fin m, (h i * p i) * (h j * p j) := <span class="lk">by</span></td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">        simp_rw [← Finset.mul_sum]</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">      rw [h2]</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">    rw [h1]</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">    <span class="lk">have</span> hA : ∑ i : Fin m, ∑ j : Fin m, (h i) ^ 2 * (p j) ^ 2 =</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">        (∑ i : Fin m, (h i) ^ 2) * (∑ j : Fin m, (p j) ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">      rw [Finset.sum_mul]</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> i _ =&gt; <span class="lk">by</span> rw [← Finset.mul_sum]</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    <span class="lk">have</span> hB : ∑ i : Fin m, ∑ j : Fin m, (h j) ^ 2 * (p i) ^ 2 =</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">        (∑ i : Fin m, (h i) ^ 2) * (∑ j : Fin m, (p j) ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">      rw [Finset.sum_comm, Finset.sum_mul]</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> rw [← Finset.mul_sum]</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">    <span class="lk">have</span> hC : ∑ i : Fin m, ∑ j : Fin m, (h i * p i) * (h j * p j) =</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">        (∑ i : Fin m, h i * p i) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">      rw [sq, Finset.sum_mul]</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> i _ =&gt; <span class="lk">by</span> rw [← Finset.mul_sum]</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">    rw [hA, hB, hC]</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">    ring</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">  <span class="lk">have</span> hsum : 0 ≤ ∑ i : Fin m, ∑ j : Fin m, (h i * p j - h j * p i) ^ 2 :=</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">    Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; sq_nonneg _</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">  linarith</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code"> </td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code"><span class="lc">/-- Exact mean–variance split `(A1)`: `‖p‖² = F² / ‖h‖² + D_V` and `A_V² = ‖h‖² D_V`. -/</span></td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code"><span class="lk">lemma</span> interface_mean_variance_split {m : ℕ} (h p : Fin m → ℝ) (hh : 0 &lt; vecSqNorm h) :</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">    vecSqNorm p = (vecDot h p) ^ 2 / vecSqNorm h + interfaceDispersion h p ∧</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">    interfaceAreaSq h p = vecSqNorm h * interfaceDispersion h p := <span class="lk">by</span></td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">  <span class="lk">have</span> hne : vecSqNorm h ≠ 0 := hh.ne&#x27;</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">  set c : ℝ := vecDot h p / vecSqNorm h</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">  <span class="lk">have</span> hdisp : interfaceDispersion h p =</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">      vecSqNorm p - 2 * c * vecDot h p + c ^ 2 * vecSqNorm h := <span class="lk">by</span></td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">    unfold interfaceDispersion</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    change vecSqNorm (<span class="lk">fun</span> j =&gt; p j - c * h j) = vecSqNorm p - 2 * c * vecDot h p + c ^ 2 * vecSqNorm h</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">    unfold vecSqNorm vecDot</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ j : Fin m, (p j - c * h j) ^ 2 =</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">        (p j) ^ 2 - (2 * c) * (h j * p j) + c ^ 2 * (h j) ^ 2 := <span class="lk">fun</span> j =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">    rw [Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; hpt j,</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">      Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum, ← Finset.mul_sum]</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">  <span class="lk">have</span> hsimp : interfaceDispersion h p = vecSqNorm p - (vecDot h p) ^ 2 / vecSqNorm h := <span class="lk">by</span></td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">    rw [hdisp]</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">    dsimp [c]</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">    field_simp [hne]</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">    ring</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">  refine ⟨<span class="lk">by</span> linarith, ?_⟩</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">  unfold interfaceAreaSq</td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code">  rw [hsimp]</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">  field_simp [hne]</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"> </td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lc">/-- Exact 2×2 in-plane + orthogonal out-of-plane area law `(A2)`. -/</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"><span class="lk">lemma</span> interface_area_step_law {m : ℕ} (h p x y : Fin m → ℝ)</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">    (m11 m12 m21 m22 : ℝ)</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    (hhx : vecDot h x = 0) (hpx : vecDot p x = 0)</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    (hhy : vecDot h y = 0) (hpy : vecDot p y = 0) :</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    <span class="lk">let</span> u : Fin m → ℝ := <span class="lk">fun</span> j =&gt; m11 * h j + m12 * p j</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">    <span class="lk">let</span> v : Fin m → ℝ := <span class="lk">fun</span> j =&gt; m21 * h j + m22 * p j</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">    <span class="lk">let</span> h&#x27; : Fin m → ℝ := <span class="lk">fun</span> j =&gt; u j + x j</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    <span class="lk">let</span> p&#x27; : Fin m → ℝ := <span class="lk">fun</span> j =&gt; v j + y j</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">    interfaceAreaSq h&#x27; p&#x27; =</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">      (m11 * m22 - m12 * m21) ^ 2 * interfaceAreaSq h p +</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">      (vecSqNorm u * vecSqNorm y + vecSqNorm x * vecSqNorm v - 2 * vecDot u v * vecDot x y) +</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">      interfaceAreaSq x y ∧</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">    (m11 * m22 - m12 * m21) ^ 2 * interfaceAreaSq h p ≤ interfaceAreaSq h&#x27; p&#x27; := <span class="lk">by</span></td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">  intro u v h&#x27; p&#x27;</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">  <span class="lk">have</span> hux : vecDot u x = 0 := <span class="lk">by</span></td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">    change vecDot (<span class="lk">fun</span> j =&gt; m11 * h j + m12 * p j) x = 0</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    rw [vecDot_add_left, vecDot_smul_left, vecDot_smul_left, hhx, hpx]; ring</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  <span class="lk">have</span> huy : vecDot u y = 0 := <span class="lk">by</span></td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">    change vecDot (<span class="lk">fun</span> j =&gt; m11 * h j + m12 * p j) y = 0</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">    rw [vecDot_add_left, vecDot_smul_left, vecDot_smul_left, hhy, hpy]; ring</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">  <span class="lk">have</span> hvx : vecDot v x = 0 := <span class="lk">by</span></td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">    change vecDot (<span class="lk">fun</span> j =&gt; m21 * h j + m22 * p j) x = 0</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">    rw [vecDot_add_left, vecDot_smul_left, vecDot_smul_left, hhx, hpx]; ring</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  <span class="lk">have</span> hvy : vecDot v y = 0 := <span class="lk">by</span></td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    change vecDot (<span class="lk">fun</span> j =&gt; m21 * h j + m22 * p j) y = 0</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">    rw [vecDot_add_left, vecDot_smul_left, vecDot_smul_left, hhy, hpy]; ring</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">  <span class="lk">have</span> hxv : vecDot x v = 0 := <span class="lk">by</span> rw [vecDot_comm, hvx]</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">  <span class="lk">have</span> hnh&#x27; : vecSqNorm h&#x27; = vecSqNorm u + vecSqNorm x := vecSqNorm_add_of_orth hux</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">  <span class="lk">have</span> hnp&#x27; : vecSqNorm p&#x27; = vecSqNorm v + vecSqNorm y := vecSqNorm_add_of_orth hvy</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">  <span class="lk">have</span> hdhp&#x27; : vecDot h&#x27; p&#x27; = vecDot u v + vecDot x y := <span class="lk">by</span></td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    change vecDot (<span class="lk">fun</span> j =&gt; u j + x j) (<span class="lk">fun</span> j =&gt; v j + y j) = vecDot u v + vecDot x y</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    rw [vecDot_add_left, vecDot_add_right u v y, vecDot_add_right x v y, huy, hxv]</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    ring</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">  <span class="lk">have</span> hnu : vecSqNorm u = m11 ^ 2 * vecSqNorm h + 2 * m11 * m12 * vecDot h p + m12 ^ 2 * vecSqNorm p := <span class="lk">by</span></td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    change vecSqNorm (<span class="lk">fun</span> j =&gt; m11 * h j + m12 * p j) = _</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">    rw [vecSqNorm_add, vecSqNorm_smul, vecSqNorm_smul, vecDot_smul_left, vecDot_smul_right]</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">    ring</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">  <span class="lk">have</span> hnv : vecSqNorm v = m21 ^ 2 * vecSqNorm h + 2 * m21 * m22 * vecDot h p + m22 ^ 2 * vecSqNorm p := <span class="lk">by</span></td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    change vecSqNorm (<span class="lk">fun</span> j =&gt; m21 * h j + m22 * p j) = _</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">    rw [vecSqNorm_add, vecSqNorm_smul, vecSqNorm_smul, vecDot_smul_left, vecDot_smul_right]</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">    ring</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  <span class="lk">have</span> hduv : vecDot u v =</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">      m11 * m21 * vecSqNorm h + (m11 * m22 + m12 * m21) * vecDot h p + m12 * m22 * vecSqNorm p := <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    change vecDot (<span class="lk">fun</span> j =&gt; m11 * h j + m12 * p j) (<span class="lk">fun</span> j =&gt; m21 * h j + m22 * p j) = _</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">    rw [vecDot_add_left, vecDot_add_right, vecDot_add_right,</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">      vecDot_smul_left, vecDot_smul_right, vecDot_smul_left, vecDot_smul_right,</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">      vecDot_smul_left, vecDot_smul_right, vecDot_smul_left, vecDot_smul_right, vecDot_comm p h]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">    <span class="lk">have</span> hhh : vecDot h h = vecSqNorm h := <span class="lk">by</span></td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">      unfold vecDot vecSqNorm</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">    <span class="lk">have</span> hpp : vecDot p p = vecSqNorm p := <span class="lk">by</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">      unfold vecDot vecSqNorm</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">    rw [hhh, hpp]</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">    ring</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">  <span class="lk">have</span> hgram : interfaceAreaSq u v = (m11 * m22 - m12 * m21) ^ 2 * interfaceAreaSq h p := <span class="lk">by</span></td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    unfold interfaceAreaSq</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">    rw [hnu, hnv, hduv]</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">    ring</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">  <span class="lk">have</span> heq : interfaceAreaSq h&#x27; p&#x27; =</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">      (m11 * m22 - m12 * m21) ^ 2 * interfaceAreaSq h p +</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">      (vecSqNorm u * vecSqNorm y + vecSqNorm x * vecSqNorm v - 2 * vecDot u v * vecDot x y) +</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">      interfaceAreaSq x y := <span class="lk">by</span></td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    rw [← hgram]</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">    unfold interfaceAreaSq</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">    rw [hnh&#x27;, hnp&#x27;, hdhp&#x27;]</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    ring</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">  refine ⟨heq, ?_⟩</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">  <span class="lk">have</span> hAxy : 0 ≤ interfaceAreaSq x y := interfaceAreaSq_nonneg x y</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">  <span class="lk">have</span> hAuv : 0 ≤ interfaceAreaSq u v := interfaceAreaSq_nonneg u v</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">  <span class="lk">have</span> hcs_uv : (vecDot u v) ^ 2 ≤ vecSqNorm u * vecSqNorm v := <span class="lk">by</span></td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    unfold interfaceAreaSq at hAuv; linarith</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">  <span class="lk">have</span> hcs_xy : (vecDot x y) ^ 2 ≤ vecSqNorm x * vecSqNorm y := <span class="lk">by</span></td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">    unfold interfaceAreaSq at hAxy; linarith</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">  <span class="lk">have</span> hcross_nn :</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">      0 ≤ vecSqNorm u * vecSqNorm y + vecSqNorm x * vecSqNorm v - 2 * vecDot u v * vecDot x y := <span class="lk">by</span></td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">    <span class="lk">have</span> hhelper : ∀ A B C : ℝ, 0 ≤ A → 0 ≤ B → C ^ 2 ≤ A * B → 0 ≤ A + B - 2 * C := <span class="lk">by</span></td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      intro A B C hA hB hC</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">      <span class="lk">have</span> h1 : (2 * C) ^ 2 ≤ (A + B) ^ 2 := <span class="lk">by</span> nlinarith [sq_nonneg (A - B)]</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">      nlinarith [sq_nonneg (A + B - 2 * C)]</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">    <span class="lk">have</span> hsq_bound : (vecDot u v * vecDot x y) ^ 2 ≤</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">        (vecSqNorm u * vecSqNorm y) * (vecSqNorm x * vecSqNorm v) := <span class="lk">by</span></td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">      <span class="lk">have</span> h1 : (vecDot u v * vecDot x y) ^ 2 = (vecDot u v) ^ 2 * (vecDot x y) ^ 2 := <span class="lk">by</span> ring</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">      rw [h1]</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">      <span class="lk">calc</span> (vecDot u v) ^ 2 * (vecDot x y) ^ 2</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">          ≤ (vecSqNorm u * vecSqNorm v) * (vecSqNorm x * vecSqNorm y) :=</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">            mul_le_mul hcs_uv hcs_xy (sq_nonneg _) (mul_nonneg (vecSqNorm_nonneg u) (vecSqNorm_nonneg v))</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">        _ = (vecSqNorm u * vecSqNorm y) * (vecSqNorm x * vecSqNorm v) := <span class="lk">by</span> ring</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">    <span class="lk">have</span> h := hhelper (vecSqNorm u * vecSqNorm y) (vecSqNorm x * vecSqNorm v) (vecDot u v * vecDot x y)</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">      (mul_nonneg (vecSqNorm_nonneg u) (vecSqNorm_nonneg y))</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">      (mul_nonneg (vecSqNorm_nonneg x) (vecSqNorm_nonneg v)) hsq_bound</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">    linarith</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">  linarith</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code"> </td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code"><span class="lc">/-- Product of `(1 + a V)` is at least `1 + ∑ V, a V` for nonnegative `a`. -/</span></td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code"><span class="lk">lemma</span> prod_one_add_ge_one_add_sum {L : ℕ} (a : Fin L → ℝ) (ha : ∀ V, 0 ≤ a V) :</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    1 + ∑ V : Fin L, a V ≤ ∏ V : Fin L, (1 + a V) := <span class="lk">by</span></td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">  <span class="lk">have</span> hgen : ∀ (s : Finset (Fin L)), 1 + ∑ V ∈ s, a V ≤ ∏ V ∈ s, (1 + a V) := <span class="lk">by</span></td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">    intro s</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    classical</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">    induction s using Finset.induction_on <span class="lk">with</span></td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">    | empty =&gt; simp</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">    | @insert V s hVs ih =&gt;</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">      rw [Finset.sum_insert hVs, Finset.prod_insert hVs]</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">      <span class="lk">have</span> haV : 0 ≤ a V := ha V</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">      <span class="lk">have</span> hsum_nn : 0 ≤ ∑ U ∈ s, a U := Finset.sum_nonneg <span class="lk">fun</span> U _ =&gt; ha U</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">      <span class="lk">have</span> hprod_ge : 1 + ∑ U ∈ s, a U ≤ ∏ U ∈ s, (1 + a U) := ih</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">      nlinarith</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">  exact hgen Finset.univ</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code"> </td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code"><span class="lc">/-! ## 2. Theorem 15.9 — Universal Dinh-Invariant Mean–Variance Interface Law &amp; Joint K-Tension -/</span></td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code"> </td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code"><span class="lc">/-- **Theorem 15.9 (Universal Dinh-Invariant Mean–Variance Law, Shear Dilution &amp; Joint K-Tension)**:</span></td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code"><span class="lc">1. **Mean–Variance Split `(A1)`**: At any hidden interface `(h, p)` with `‖h‖² &gt; 0`,</span></td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code"><span class="lc">   `‖p‖² = F²/‖h‖² + D_V`, `A_V² = ‖h‖² D_V ≥ 0`, `τ_V = 1 + tan²θ_V`, and</span></td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code"><span class="lc">   `p_V = (1 + tan²θ_V)⁻¹` (when `F ≠ 0`).</span></td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code"><span class="lc">2. **Dinh Gauge Invariance `(A7)`**: Under `(h, p) ↦ (λ • h, λ⁻¹ • p)` (`λ ≠ 0`),</span></td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code"><span class="lc">   `F`, `A_V²`, and `τ_V` are strictly invariant.</span></td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code"><span class="lc">3. **Laplacian Valley Accumulation via Shear Dilution `(A3)`**: Under a coherent shear</span></td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code"><span class="lc">   `p⁺ = p + g • h`, variance/area `A_V²` is strictly invariant while the valley signal accumulates</span></td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code"><span class="lc">   into the mean `F⁺ = F + g‖h‖²`, diluting `tan²θ⁺ = tan²θ · F² / (F⁺)²`.</span></td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code"><span class="lc">4. **Simultaneous Joint `L`-Layer K-Tension Lower Bound `(A6)`** (zero layerwise time-scale</span></td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code"><span class="lc">   separation): if `K_0, ..., K_L ≥ 0` obey `∏ k, K k = C_F * ∏ V, (1 + r V)` (`C_F ≥ 0`, `r V ≥ 0`),</span></td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code"><span class="lc">   then `((∑ k, K k) / (L + 1)) ^ (L + 1) ≥ C_F * ∏ V, (1 + r V) ≥ C_F * (1 + ∑ V, r V)`. -/</span></td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code"><span class="lk">theorem</span> theorem_15_9_dinh_invariant_interface_mean_variance_law</td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">    {m L : ℕ} (h p : Fin m → ℝ) {lam g C_F : ℝ}</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">    (hh : 0 &lt; vecSqNorm h) (hF : vecDot h p ≠ 0) (hlam : lam ≠ 0)</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">    (hF_plus : vecDot h p + g * vecSqNorm h ≠ 0)</td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">    (K : Fin (L + 1) → ℝ) (hK_nn : ∀ k, 0 ≤ K k)</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">    (r : Fin L → ℝ) (hr_nn : ∀ V, 0 ≤ r V) (hCF : 0 ≤ C_F)</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">    (hprod : ∏ k : Fin (L + 1), K k = C_F * ∏ V : Fin L, (1 + r V)) :</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">    <span class="lc">-- (1) Mean–variance split &amp; permeability</span></td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">    (vecSqNorm p = (vecDot h p) ^ 2 / vecSqNorm h + interfaceDispersion h p ∧</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">      interfaceAreaSq h p = vecSqNorm h * interfaceDispersion h p ∧</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">      interfaceTension h p = 1 + interfaceTanSq h p ∧</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code">      interfacePermeability h p = (1 + interfaceTanSq h p)⁻¹) ∧</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    <span class="lc">-- (2) Dinh gauge invariance</span></td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">    (vecDot (<span class="lk">fun</span> j =&gt; lam * h j) (<span class="lk">fun</span> j =&gt; lam⁻¹ * p j) = vecDot h p ∧</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">      interfaceAreaSq (<span class="lk">fun</span> j =&gt; lam * h j) (<span class="lk">fun</span> j =&gt; lam⁻¹ * p j) = interfaceAreaSq h p ∧</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">      interfaceTension (<span class="lk">fun</span> j =&gt; lam * h j) (<span class="lk">fun</span> j =&gt; lam⁻¹ * p j) = interfaceTension h p) ∧</td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">    <span class="lc">-- (3) Coherent shear invariance of area &amp; exact valley-mean dilution</span></td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">    (<span class="lk">let</span> p_plus : Fin m → ℝ := <span class="lk">fun</span> j =&gt; p j + g * h j;</td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">      interfaceAreaSq h p_plus = interfaceAreaSq h p ∧</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">      vecDot h p_plus = vecDot h p + g * vecSqNorm h ∧</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">      interfaceTanSq h p_plus =</td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">        interfaceTanSq h p * ((vecDot h p) ^ 2 / (vecDot h p_plus) ^ 2)) ∧</td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">    <span class="lc">-- (4) Simultaneous joint K-tension lower bound (AM–GM, no time-scale separation)</span></td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">    (C_F * (1 + ∑ V : Fin L, r V) ≤ C_F * ∏ V : Fin L, (1 + r V) ∧</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">      C_F * ∏ V : Fin L, (1 + r V) ≤ ((∑ k : Fin (L + 1), K k) / ((L + 1 : ℕ) : ℝ)) ^ (L + 1)) := <span class="lk">by</span></td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">  <span class="lc">-- (1) Mean-variance split</span></td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">  <span class="lk">have</span> hmv := interface_mean_variance_split h p hh</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">  <span class="lk">have</span> hF2 : (vecDot h p) ^ 2 ≠ 0 := pow_ne_zero 2 hF</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">  <span class="lk">have</span> hτ : interfaceTension h p = 1 + interfaceTanSq h p := <span class="lk">by</span></td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">    unfold interfaceTension interfaceTanSq interfaceAreaSq</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">    field_simp [hF2]</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">    ring</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">  <span class="lk">have</span> hperm : interfacePermeability h p = (1 + interfaceTanSq h p)⁻¹ := <span class="lk">by</span></td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">    rw [← hτ]</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">    unfold interfacePermeability interfaceTension</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">    rw [inv_div]</td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">  <span class="lc">-- (2) Dinh gauge invariance</span></td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">  <span class="lk">have</span> hdinh_dot : vecDot (<span class="lk">fun</span> j =&gt; lam * h j) (<span class="lk">fun</span> j =&gt; lam⁻¹ * p j) = vecDot h p := <span class="lk">by</span></td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">    rw [vecDot_smul_left, vecDot_smul_right, ← mul_assoc, mul_inv_cancel₀ hlam, one_mul]</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">  <span class="lk">have</span> hdinh_area :</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">      interfaceAreaSq (<span class="lk">fun</span> j =&gt; lam * h j) (<span class="lk">fun</span> j =&gt; lam⁻¹ * p j) = interfaceAreaSq h p := <span class="lk">by</span></td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">    unfold interfaceAreaSq</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">    rw [vecSqNorm_smul, vecSqNorm_smul, hdinh_dot]</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">    <span class="lk">have</span> hl2 : lam ^ 2 * (lam⁻¹) ^ 2 = 1 := <span class="lk">by</span> field_simp [hlam]</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">    <span class="lk">calc</span> lam ^ 2 * vecSqNorm h * ((lam⁻¹) ^ 2 * vecSqNorm p) - (vecDot h p) ^ 2</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">        = (lam ^ 2 * (lam⁻¹) ^ 2) * (vecSqNorm h * vecSqNorm p) - (vecDot h p) ^ 2 := <span class="lk">by</span> ring</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">      _ = vecSqNorm h * vecSqNorm p - (vecDot h p) ^ 2 := <span class="lk">by</span> rw [hl2, one_mul]</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">  <span class="lk">have</span> hdinh_tau :</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">      interfaceTension (<span class="lk">fun</span> j =&gt; lam * h j) (<span class="lk">fun</span> j =&gt; lam⁻¹ * p j) = interfaceTension h p := <span class="lk">by</span></td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">    unfold interfaceTension</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">    rw [vecSqNorm_smul, vecSqNorm_smul, hdinh_dot]</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">    <span class="lk">have</span> hl2 : lam ^ 2 * (lam⁻¹) ^ 2 = 1 := <span class="lk">by</span> field_simp [hlam]</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">    <span class="lk">calc</span> lam ^ 2 * vecSqNorm h * ((lam⁻¹) ^ 2 * vecSqNorm p) / (vecDot h p) ^ 2</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">        = (lam ^ 2 * (lam⁻¹) ^ 2) * (vecSqNorm h * vecSqNorm p) / (vecDot h p) ^ 2 := <span class="lk">by</span> ring</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">      _ = vecSqNorm h * vecSqNorm p / (vecDot h p) ^ 2 := <span class="lk">by</span> rw [hl2, one_mul]</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">  <span class="lc">-- (3) Coherent shear dilution</span></td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">  <span class="lk">have</span> hshear_dot : vecDot h (<span class="lk">fun</span> j =&gt; p j + g * h j) = vecDot h p + g * vecSqNorm h := <span class="lk">by</span></td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">    rw [vecDot_add_right, vecDot_smul_right]</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">    <span class="lk">have</span> hhh : vecDot h h = vecSqNorm h := <span class="lk">by</span></td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">      unfold vecDot vecSqNorm</td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code">    rw [hhh]</td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code">  <span class="lk">have</span> hshear_area : interfaceAreaSq h (<span class="lk">fun</span> j =&gt; p j + g * h j) = interfaceAreaSq h p := <span class="lk">by</span></td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">    unfold interfaceAreaSq</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">    rw [hshear_dot, vecSqNorm_add, vecSqNorm_smul, vecDot_smul_right, vecDot_comm p h]</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">    ring</td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">  <span class="lk">have</span> hshear_tan :</td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">      interfaceTanSq h (<span class="lk">fun</span> j =&gt; p j + g * h j) =</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">        interfaceTanSq h p *</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">          ((vecDot h p) ^ 2 / (vecDot h (<span class="lk">fun</span> j =&gt; p j + g * h j)) ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">    unfold interfaceTanSq</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">    rw [hshear_area, hshear_dot]</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">    <span class="lk">have</span> hFp2 : (vecDot h p + g * vecSqNorm h) ^ 2 ≠ 0 := pow_ne_zero 2 hF_plus</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">    field_simp [hF2, hFp2]</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">  <span class="lc">-- (4) Joint K-tension AM-GM lower bound</span></td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">  <span class="lk">have</span> hprod_lb : C_F * (1 + ∑ V : Fin L, r V) ≤ C_F * ∏ V : Fin L, (1 + r V) :=</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">    mul_le_mul_of_nonneg_left (prod_one_add_ge_one_add_sum r hr_nn) hCF</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">  <span class="lk">have</span> hamgm :</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">      C_F * ∏ V : Fin L, (1 + r V) ≤</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">        ((∑ k : Fin (L + 1), K k) / ((L + 1 : ℕ) : ℝ)) ^ (L + 1) := <span class="lk">by</span></td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">    rw [← hprod]</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">    <span class="lk">have</span> hLpos : (0 : ℝ) &lt; ((L + 1 : ℕ) : ℝ) := Nat.cast_pos.mpr (Nat.succ_pos L)</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">    <span class="lk">have</span> hw_sum : ∑ _k : Fin (L + 1), (((L + 1 : ℕ) : ℝ)⁻¹) = 1 := <span class="lk">by</span></td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">      rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">      exact mul_inv_cancel₀ hLpos.ne&#x27;</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">    <span class="lk">have</span> hmean := Real.geom_mean_le_arith_mean_weighted Finset.univ</td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">      (<span class="lk">fun</span> _ : Fin (L + 1) =&gt; (((L + 1 : ℕ) : ℝ)⁻¹)) K</td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code">      (<span class="lk">fun</span> _ _ =&gt; inv_nonneg.mpr hLpos.le) hw_sum (<span class="lk">fun</span> k _ =&gt; hK_nn k)</td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code">    <span class="lk">have</span> hprod_nn : 0 ≤ ∏ k : Fin (L + 1), K k := Finset.prod_nonneg <span class="lk">fun</span> k _ =&gt; hK_nn k</td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code">    <span class="lk">have</span> hlhs : ∏ k : Fin (L + 1), K k ^ (((L + 1 : ℕ) : ℝ)⁻¹) =</td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code">        (∏ k : Fin (L + 1), K k) ^ (((L + 1 : ℕ) : ℝ)⁻¹) := <span class="lk">by</span></td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">      rw [Real.finsetProd_rpow _ _ (<span class="lk">fun</span> k _ =&gt; hK_nn k)]</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">    <span class="lk">have</span> hrhs : ∑ k : Fin (L + 1), (((L + 1 : ℕ) : ℝ)⁻¹) * K k =</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">        (∑ k : Fin (L + 1), K k) / ((L + 1 : ℕ) : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">      rw [← Finset.mul_sum, inv_mul_eq_div]</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">    rw [hlhs, hrhs] at hmean</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">    <span class="lk">have</span> hpow := pow_le_pow_left₀ (Real.rpow_nonneg hprod_nn _) hmean (L + 1)</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">    <span class="lk">have</span> hcancel :</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">        ((∏ k : Fin (L + 1), K k) ^ (((L + 1 : ℕ) : ℝ)⁻¹)) ^ (L + 1) =</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">          ∏ k : Fin (L + 1), K k := <span class="lk">by</span></td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">      rw [← Real.rpow_natCast, ← Real.rpow_mul hprod_nn,</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">        inv_mul_cancel₀ hLpos.ne&#x27;, Real.rpow_one]</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">    linarith</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">  exact ⟨⟨hmv.1, hmv.2, hτ, hperm⟩,</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">    ⟨hdinh_dot, hdinh_area, hdinh_tau⟩,</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">    ⟨hshear_area, hshear_dot, hshear_tan⟩,</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">    ⟨hprod_lb, hamgm⟩⟩</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code"> </td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code"><span class="lc">/-! ## 3. Theorem 15.10 — Multilayer 2-Jet / 3-Jet Cascade, Laplacian Distortion &amp; ResNet Law -/</span></td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code"> </td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code"><span class="lc">/-- Total dimensionless 2-jet cascade budget `J₂(L) = ∑_{V=1}^L ρ_V`. -/</span></td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code"><span class="lk">def</span> jet2Budget {L : ℕ} (ρ : Fin L → ℝ) : ℝ :=</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">  ∑ V : Fin L, ρ V</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code"> </td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code"><span class="lc">/-- Pairwise cross-layer emergent 3-jet cascade `J₃^{cross}(L) = ∑_{U &lt; V} ρ_U ρ_V`. -/</span></td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code"><span class="lk">def</span> jet3CrossCascade {L : ℕ} (ρ : Fin L → ℝ) : ℝ :=</td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">  ∑ U : Fin L, ∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; U &lt; V), ρ U * ρ V</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code"> </td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code"><span class="lc">/-- Exact elementary identity: `2 * ∑_{U &lt; V} ρ_U ρ_V = (∑_V ρ_V)² - ∑_V ρ_V²`. -/</span></td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code"><span class="lk">lemma</span> two_mul_jet3CrossCascade {L : ℕ} (ρ : Fin L → ℝ) :</td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code">    2 * jet3CrossCascade ρ = (jet2Budget ρ) ^ 2 - ∑ V : Fin L, (ρ V) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code">  unfold jet3CrossCascade jet2Budget</td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">  <span class="lk">have</span> hsq : (∑ V : Fin L, ρ V) ^ 2 = ∑ U : Fin L, ∑ V : Fin L, ρ U * ρ V := <span class="lk">by</span></td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">    rw [sq, Finset.sum_mul]</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> U _ =&gt; <span class="lk">by</span> rw [Finset.mul_sum]</td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code">  rw [hsq]</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">  <span class="lk">have</span> hsplit : ∀ U : Fin L,</td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code">      ∑ V : Fin L, ρ U * ρ V =</td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code">        (∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; U &lt; V), ρ U * ρ V) +</td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code">        (∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V &lt; U), ρ U * ρ V) +</td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code">        (ρ U) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">    intro U</td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code">    <span class="lk">have</span> hlt_eq : Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V ≠ U) =</td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code">        Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; U &lt; V) ∪</td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code">        Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V &lt; U) := <span class="lk">by</span></td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code">      ext V</td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code">      simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_union]</td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code">      exact ⟨<span class="lk">fun</span> h =&gt; (ne_iff_lt_or_gt.mp h).symm, <span class="lk">fun</span> h =&gt; <span class="lk">by</span></td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code">        rcases h <span class="lk">with</span> h | h</td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code">        · exact h.ne&#x27;</td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code">        · exact h.ne⟩</td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code">    <span class="lk">have</span> hdisj : Disjoint (Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; U &lt; V))</td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code">        (Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V &lt; U)) := <span class="lk">by</span></td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code">      rw [Finset.disjoint_filter]</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">      intro V _ h1 h2</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code">      exact lt_asymm h1 h2</td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code">    <span class="lk">have</span> hadd : ∑ V : Fin L, ρ U * ρ V =</td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code">        (∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V ≠ U), ρ U * ρ V) + ρ U * ρ U := <span class="lk">by</span></td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">      <span class="lk">have</span> := Finset.add_sum_erase Finset.univ (<span class="lk">fun</span> V : Fin L =&gt; ρ U * ρ V) (Finset.mem_univ U)</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">      <span class="lk">have</span> herase : Finset.univ.erase U = Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V ≠ U) := <span class="lk">by</span></td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">        ext V; simp [Finset.mem_erase]</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code">      rw [herase] at this</td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code">      linarith</td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code">    rw [hadd, hlt_eq, Finset.sum_union hdisj, sq]</td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code">  <span class="lk">have</span> htot :</td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code">      ∑ U : Fin L, ∑ V : Fin L, ρ U * ρ V =</td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code">        (∑ U : Fin L, ∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; U &lt; V), ρ U * ρ V) +</td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code">        (∑ U : Fin L, ∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V &lt; U), ρ U * ρ V) +</td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code">        ∑ U : Fin L, (ρ U) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code">    simp_rw [hsplit, Finset.sum_add_distrib]</td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code">  <span class="lk">have</span> hsym :</td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">      ∑ U : Fin L, ∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; V &lt; U), ρ U * ρ V =</td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">        ∑ U : Fin L, ∑ V ∈ Finset.univ.filter (<span class="lk">fun</span> V : Fin L =&gt; U &lt; V), ρ U * ρ V := <span class="lk">by</span></td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">    simp_rw [Finset.sum_filter]</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">    rw [Finset.sum_comm]</td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> U _ =&gt; Finset.sum_congr rfl <span class="lk">fun</span> V _ =&gt; ?_</td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">    split_ifs &lt;;&gt; ring</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">  rw [htot, hsym]</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code">  ring</td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code"> </td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code"><span class="lc">/-- **Theorem 15.10 (Multilayer 2-Jet / 3-Jet Cascade, Laplacian Distortion &amp; ResNet Identity Law)**:</span></td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code"><span class="lc">1. **Exact Cross-Layer 3-Jet Domination**:</span></td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code"><span class="lc">   `2 * J₃^{cross}(L) = J₂(L)² - ∑_V ρ_V²`, so `J₃^{cross}(L) ≤ J₂(L)² / 2`, and inside the</span></td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code"><span class="lc">   jet-coherence window `J₂(L) ≤ θ`, combined nonlinear leakage obeys</span></td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code"><span class="lc">   `J₂(L) + J₃^{cross}(L) ≤ θ + θ² / 2`.</span></td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code"><span class="lc">2. **Data-Laplacian Distortion Split (CNN vs. MLP)**:</span></td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code"><span class="lc">   Decomposing per-layer Laplacian band leakage as `δ_tot(V) = δ₁(V) + ρ(V)` (1-jet band</span></td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code"><span class="lc">   non-commutativity + 2-jet activation wavelet defect), a shift-equivariant CNN (`δ₁ = 0`)</span></td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code"><span class="lc">   strictly reduces cumulative Laplacian distortion by `≥ L * δ_min` relative to an MLP with</span></td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code"><span class="lc">   `δ₁_MLP(V) ≥ δ_min`.</span></td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code"><span class="lc">3. **Plain MLP Ceiling &amp; ResNet Identity-Jet `ε`-Perturbation**:</span></td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code"><span class="lc">   - Plain MLP with `ρ_V ≥ ρ_min &gt; 0` forces `J₂(L) ≥ L * ρ_min`, so `J₂(L) ≤ θ` imposes the</span></td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code"><span class="lc">     jet-coherence ceiling `(L : ℝ) ≤ θ / ρ_min`.</span></td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code"><span class="lc">   - ResNet (`ρ_res(V) = ε * ρ(V)`) rescales `J₂(ρ_res) = ε * J₂(ρ)` and</span></td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code"><span class="lc">     `J₃^{cross}(ρ_res) = ε² * J₃^{cross}(ρ) ≤ ε² * J₂(ρ)² / 2`; at `ε = 1 / L` (`L ≥ 1`) with</span></td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code"><span class="lc">     `ρ_V ≤ ρ_max`, both `J₂(ρ_res) ≤ ρ_max` and `J₃^{cross}(ρ_res) ≤ ρ_max² / 2` stay uniform</span></td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code"><span class="lc">     in depth `L`. -/</span></td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code"><span class="lk">theorem</span> theorem_15_10_multilayer_jet_cascade_and_architectures</td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code">    {L : ℕ} (ρ δ1_mlp : Fin L → ℝ) {θ ρ_min ρ_max δ_min ε : ℝ}</td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">    (hρ_nn : ∀ V, 0 ≤ ρ V)</td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">    (hθ_nn : 0 ≤ θ) (hJ2_le : jet2Budget ρ ≤ θ)</td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">    (hδ1 : ∀ V, δ_min ≤ δ1_mlp V)</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code">    (hρ_min_pos : 0 &lt; ρ_min) (hρ_ge : ∀ V, ρ_min ≤ ρ V)</td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code">    (hρ_le : ∀ V, ρ V ≤ ρ_max) (hρ_max_nn : 0 ≤ ρ_max)</td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code">    (hL_pos : 0 &lt; L) :</td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code">    <span class="lc">-- (1) Exact 3-jet domination &amp; jet-coherence window</span></td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code">    (2 * jet3CrossCascade ρ = (jet2Budget ρ) ^ 2 - ∑ V : Fin L, (ρ V) ^ 2 ∧</td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code">      jet3CrossCascade ρ ≤ (jet2Budget ρ) ^ 2 / 2 ∧</td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code">      jet2Budget ρ + jet3CrossCascade ρ ≤ θ + θ ^ 2 / 2) ∧</td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">    <span class="lc">-- (2) Data-Laplacian distortion split: CNN (δ1 = 0) vs MLP (δ1 ≥ δ_min)</span></td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">    (∑ V : Fin L, ((0 : ℝ) + ρ V) + (L : ℝ) * δ_min ≤ ∑ V : Fin L, (δ1_mlp V + ρ V)) ∧</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code">    <span class="lc">-- (3) Plain MLP jet-coherence depth ceiling</span></td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code">    ((L : ℝ) * ρ_min ≤ jet2Budget ρ ∧ (L : ℝ) ≤ θ / ρ_min) ∧</td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code">    <span class="lc">-- (4) ResNet ε-perturbation &amp; depth-uniform O(1) scaling at ε = 1 / L</span></td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code">    (jet2Budget (<span class="lk">fun</span> V =&gt; ε * ρ V) = ε * jet2Budget ρ ∧</td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code">      jet3CrossCascade (<span class="lk">fun</span> V =&gt; ε * ρ V) = ε ^ 2 * jet3CrossCascade ρ ∧</td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">      jet2Budget (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V) ≤ ρ_max ∧</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">      jet3CrossCascade (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V) ≤ ρ_max ^ 2 / 2) := <span class="lk">by</span></td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">  <span class="lc">-- (1) Cross-layer 3-jet domination</span></td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">  <span class="lk">have</span> hid := two_mul_jet3CrossCascade ρ</td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">  <span class="lk">have</span> hsq_nn : 0 ≤ ∑ V : Fin L, (ρ V) ^ 2 := Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; sq_nonneg _</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">  <span class="lk">have</span> hJ2_nn : 0 ≤ jet2Budget ρ := Finset.sum_nonneg <span class="lk">fun</span> V _ =&gt; hρ_nn V</td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">  <span class="lk">have</span> hJ3_ub : jet3CrossCascade ρ ≤ (jet2Budget ρ) ^ 2 / 2 := <span class="lk">by</span> linarith</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">  <span class="lk">have</span> hwin : jet2Budget ρ + jet3CrossCascade ρ ≤ θ + θ ^ 2 / 2 := <span class="lk">by</span></td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">    <span class="lk">have</span> hsq_le : (jet2Budget ρ) ^ 2 ≤ θ ^ 2 := <span class="lk">by</span> nlinarith</td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">    linarith</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">  <span class="lc">-- (2) CNN vs MLP Laplacian distortion split</span></td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">  <span class="lk">have</span> hcnn_mlp :</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">      ∑ V : Fin L, ((0 : ℝ) + ρ V) + (L : ℝ) * δ_min ≤ ∑ V : Fin L, (δ1_mlp V + ρ V) := <span class="lk">by</span></td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code">    <span class="lk">have</span> hsum_δ : (L : ℝ) * δ_min ≤ ∑ V : Fin L, δ1_mlp V := <span class="lk">by</span></td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code">      <span class="lk">calc</span> (L : ℝ) * δ_min = ∑ _V : Fin L, δ_min := <span class="lk">by</span> simp</td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code">        _ ≤ ∑ V : Fin L, δ1_mlp V := Finset.sum_le_sum <span class="lk">fun</span> V _ =&gt; hδ1 V</td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code">    simp_rw [zero_add, Finset.sum_add_distrib]</td></tr>
+<tr id="L496"><td class="ln"><a href="#L496">496</a></td><td class="code">    linarith</td></tr>
+<tr id="L497"><td class="ln"><a href="#L497">497</a></td><td class="code">  <span class="lc">-- (3) Plain MLP depth ceiling</span></td></tr>
+<tr id="L498"><td class="ln"><a href="#L498">498</a></td><td class="code">  <span class="lk">have</span> hmlp_lb : (L : ℝ) * ρ_min ≤ jet2Budget ρ := <span class="lk">by</span></td></tr>
+<tr id="L499"><td class="ln"><a href="#L499">499</a></td><td class="code">    unfold jet2Budget</td></tr>
+<tr id="L500"><td class="ln"><a href="#L500">500</a></td><td class="code">    <span class="lk">calc</span> (L : ℝ) * ρ_min = ∑ _V : Fin L, ρ_min := <span class="lk">by</span> simp</td></tr>
+<tr id="L501"><td class="ln"><a href="#L501">501</a></td><td class="code">      _ ≤ ∑ V : Fin L, ρ V := Finset.sum_le_sum <span class="lk">fun</span> V _ =&gt; hρ_ge V</td></tr>
+<tr id="L502"><td class="ln"><a href="#L502">502</a></td><td class="code">  <span class="lk">have</span> hmlp_ceil : (L : ℝ) ≤ θ / ρ_min := <span class="lk">by</span></td></tr>
+<tr id="L503"><td class="ln"><a href="#L503">503</a></td><td class="code">    rw [le_div_iff₀ hρ_min_pos]</td></tr>
+<tr id="L504"><td class="ln"><a href="#L504">504</a></td><td class="code">    linarith</td></tr>
+<tr id="L505"><td class="ln"><a href="#L505">505</a></td><td class="code">  <span class="lc">-- (4) ResNet ε-perturbation &amp; depth-uniformity at ε = 1 / L</span></td></tr>
+<tr id="L506"><td class="ln"><a href="#L506">506</a></td><td class="code">  <span class="lk">have</span> hres_J2 : ∀ c : ℝ, jet2Budget (<span class="lk">fun</span> V =&gt; c * ρ V) = c * jet2Budget ρ := <span class="lk">by</span></td></tr>
+<tr id="L507"><td class="ln"><a href="#L507">507</a></td><td class="code">    intro c</td></tr>
+<tr id="L508"><td class="ln"><a href="#L508">508</a></td><td class="code">    unfold jet2Budget</td></tr>
+<tr id="L509"><td class="ln"><a href="#L509">509</a></td><td class="code">    rw [Finset.mul_sum]</td></tr>
+<tr id="L510"><td class="ln"><a href="#L510">510</a></td><td class="code">  <span class="lk">have</span> hres_J3 : ∀ c : ℝ, jet3CrossCascade (<span class="lk">fun</span> V =&gt; c * ρ V) = c ^ 2 * jet3CrossCascade ρ := <span class="lk">by</span></td></tr>
+<tr id="L511"><td class="ln"><a href="#L511">511</a></td><td class="code">    intro c</td></tr>
+<tr id="L512"><td class="ln"><a href="#L512">512</a></td><td class="code">    unfold jet3CrossCascade</td></tr>
+<tr id="L513"><td class="ln"><a href="#L513">513</a></td><td class="code">    rw [Finset.mul_sum]</td></tr>
+<tr id="L514"><td class="ln"><a href="#L514">514</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> U _ =&gt; ?_</td></tr>
+<tr id="L515"><td class="ln"><a href="#L515">515</a></td><td class="code">    rw [Finset.mul_sum]</td></tr>
+<tr id="L516"><td class="ln"><a href="#L516">516</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> V _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L517"><td class="ln"><a href="#L517">517</a></td><td class="code">  <span class="lk">have</span> hL_real_pos : (0 : ℝ) &lt; (L : ℝ) := Nat.cast_pos.mpr hL_pos</td></tr>
+<tr id="L518"><td class="ln"><a href="#L518">518</a></td><td class="code">  <span class="lk">have</span> hJ2_ub_L : jet2Budget ρ ≤ (L : ℝ) * ρ_max := <span class="lk">by</span></td></tr>
+<tr id="L519"><td class="ln"><a href="#L519">519</a></td><td class="code">    unfold jet2Budget</td></tr>
+<tr id="L520"><td class="ln"><a href="#L520">520</a></td><td class="code">    <span class="lk">calc</span> ∑ V : Fin L, ρ V ≤ ∑ _V : Fin L, ρ_max := Finset.sum_le_sum <span class="lk">fun</span> V _ =&gt; hρ_le V</td></tr>
+<tr id="L521"><td class="ln"><a href="#L521">521</a></td><td class="code">      _ = (L : ℝ) * ρ_max := <span class="lk">by</span> simp</td></tr>
+<tr id="L522"><td class="ln"><a href="#L522">522</a></td><td class="code">  <span class="lk">have</span> hres_unif_J2 : jet2Budget (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V) ≤ ρ_max := <span class="lk">by</span></td></tr>
+<tr id="L523"><td class="ln"><a href="#L523">523</a></td><td class="code">    rw [hres_J2]</td></tr>
+<tr id="L524"><td class="ln"><a href="#L524">524</a></td><td class="code">    <span class="lk">have</span> h1 := mul_le_mul_of_nonneg_left hJ2_ub_L (inv_nonneg.mpr hL_real_pos.le)</td></tr>
+<tr id="L525"><td class="ln"><a href="#L525">525</a></td><td class="code">    rw [← mul_assoc, inv_mul_cancel₀ hL_real_pos.ne&#x27;, one_mul] at h1</td></tr>
+<tr id="L526"><td class="ln"><a href="#L526">526</a></td><td class="code">    exact h1</td></tr>
+<tr id="L527"><td class="ln"><a href="#L527">527</a></td><td class="code">  <span class="lk">have</span> hres_unif_J3 : jet3CrossCascade (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V) ≤ ρ_max ^ 2 / 2 := <span class="lk">by</span></td></tr>
+<tr id="L528"><td class="ln"><a href="#L528">528</a></td><td class="code">    <span class="lk">have</span> h3 := two_mul_jet3CrossCascade (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V)</td></tr>
+<tr id="L529"><td class="ln"><a href="#L529">529</a></td><td class="code">    <span class="lk">have</span> hsq_res : 0 ≤ ∑ V : Fin L, (((L : ℝ)⁻¹) * ρ V) ^ 2 :=</td></tr>
+<tr id="L530"><td class="ln"><a href="#L530">530</a></td><td class="code">      Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; sq_nonneg _</td></tr>
+<tr id="L531"><td class="ln"><a href="#L531">531</a></td><td class="code">    <span class="lk">have</span> hJ2_res_nn : 0 ≤ jet2Budget (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V) := <span class="lk">by</span></td></tr>
+<tr id="L532"><td class="ln"><a href="#L532">532</a></td><td class="code">      rw [hres_J2]</td></tr>
+<tr id="L533"><td class="ln"><a href="#L533">533</a></td><td class="code">      exact mul_nonneg (inv_nonneg.mpr hL_real_pos.le) hJ2_nn</td></tr>
+<tr id="L534"><td class="ln"><a href="#L534">534</a></td><td class="code">    <span class="lk">have</span> hsq_le : (jet2Budget (<span class="lk">fun</span> V =&gt; ((L : ℝ)⁻¹) * ρ V)) ^ 2 ≤ ρ_max ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L535"><td class="ln"><a href="#L535">535</a></td><td class="code">      nlinarith</td></tr>
+<tr id="L536"><td class="ln"><a href="#L536">536</a></td><td class="code">    linarith</td></tr>
+<tr id="L537"><td class="ln"><a href="#L537">537</a></td><td class="code">  exact ⟨⟨hid, hJ3_ub, hwin⟩, hcnn_mlp, ⟨hmlp_lb, hmlp_ceil⟩,</td></tr>
+<tr id="L538"><td class="ln"><a href="#L538">538</a></td><td class="code">    ⟨hres_J2 ε, hres_J3 ε, hres_unif_J2, hres_unif_J3⟩⟩</td></tr>
+<tr id="L539"><td class="ln"><a href="#L539">539</a></td><td class="code"> </td></tr>
+<tr id="L540"><td class="ln"><a href="#L540">540</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L541"><td class="ln"><a href="#L541">541</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L542"><td class="ln"><a href="#L542">542</a></td><td class="code"><span class="lk">end</span> Paper.MultilayerSGD.MultilayerJetBundle</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

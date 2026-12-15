@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Shared.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Shared.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Shared.lean</span>
+          <div class="code-meta">
+            <span>213 lines</span>
+            <span>26 decls</span>
+            <a href="../raw/Paper/Shared.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.InnerProductSpace.PiL2</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.InnerProductSpace.Projection.Basic</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Log.Basic</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.Real.Sqrt</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code">public <span class="lk">import</span> Mathlib.Data.Matrix.Mul</td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"> </td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc"># Paper.Shared — Shared Harmonic-Analysis, Kronecker-Band, and CC-Tension Primitives</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"> </td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lk">namespace</span> Paper.Shared</td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"> </td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lk">open</span> Matrix</td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"> </td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lk">def</span> relu (x : ℝ) : ℝ := max x 0</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"> </td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">def</span> reluSlope (x : ℝ) : ℝ := <span class="lk">if</span> 0 ≤ x <span class="lk">then</span> 1 <span class="lk">else</span> 0</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"> </td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">def</span> tanhSlope (x : ℝ) : ℝ := 1 - (Real.tanh x) ^ 2</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lk">def</span> tanhD2 (x : ℝ) : ℝ := -2 * Real.tanh x * tanhSlope x</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"> </td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">def</span> ceProb (γ : ℝ) : ℝ := 1 / (1 + Real.exp (-γ))</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"> </td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lk">def</span> ceFisherWeight (γ : ℝ) : ℝ := ceProb γ * (1 - ceProb γ)</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"> </td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"><span class="lk">lemma</span> ceFisherWeight_le_exp_neg (γ : ℝ) : ceFisherWeight γ ≤ Real.exp (-γ) := <span class="lk">by</span></td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">  unfold ceFisherWeight ceProb</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">  <span class="lk">have</span> hexp : 0 &lt; Real.exp (-γ) := Real.exp_pos (-γ)</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">  <span class="lk">have</span> hden : 0 &lt; 1 + Real.exp (-γ) := <span class="lk">by</span> linarith</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">  <span class="lk">have</span> h1 : 1 / (1 + Real.exp (-γ)) * (1 - 1 / (1 + Real.exp (-γ))) =</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">      Real.exp (-γ) / (1 + Real.exp (-γ)) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">    field_simp</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    ring</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  rw [h1, div_le_iff₀ (sq_pos_of_pos hden)]</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">  <span class="lk">have</span> hsq : (1 : ℝ) ≤ (1 + Real.exp (-γ)) ^ 2 := <span class="lk">by</span> nlinarith</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">  nlinarith</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"> </td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"><span class="lk">def</span> sgdStep {V : Type*} [AddCommGroup V] [Module ℝ V] (g : V → V) (η : ℝ) (θ : V) : V :=</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  θ - η • g θ</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"> </td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lk">def</span> sgdComm {V : Type*} [AddCommGroup V] [Module ℝ V] (g₁ g₂ : V → V) (η : ℝ) (θ : V) : V :=</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  sgdStep g₂ η (sgdStep g₁ η θ) - sgdStep g₁ η (sgdStep g₂ η θ)</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"> </td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code"><span class="lk">def</span> IsCCAlloc {k : ℕ} (a : Fin k → ℝ) : Prop := ∑ j : Fin k, a j = 1</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code"> </td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"><span class="lk">def</span> ccTension {k : ℕ} (a : Fin k → ℝ) : ℝ := ∑ j : Fin k, (a j) ^ 2</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"> </td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"><span class="lk">def</span> kroneckerAlloc (k : ℕ) : Fin k → ℝ := <span class="lk">fun</span> _ =&gt; 1 / (k : ℝ)</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"> </td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lk">lemma</span> ccTension_excess_identity {k : ℕ} (hk : 1 ≤ k) {a : Fin k → ℝ} (ha : IsCCAlloc a) :</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">    ccTension a - 1 / (k : ℝ) = ∑ j : Fin k, (a j - 1 / (k : ℝ)) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  <span class="lk">have</span> hk_pos : (0 : ℝ) &lt; (k : ℝ) := Nat.cast_pos.mpr (Nat.lt_of_lt_of_le Nat.zero_lt_one hk)</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">  <span class="lk">have</span> hk_ne : (k : ℝ) ≠ 0 := hk_pos.ne&#x27;</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  unfold ccTension IsCCAlloc at *</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">  <span class="lk">have</span> hexp : ∑ j : Fin k, (a j - 1 / (k : ℝ)) ^ 2 =</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">      (∑ j : Fin k, (a j) ^ 2) - (2 / (k : ℝ)) * (∑ j : Fin k, a j) +</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">        ∑ _j : Fin k, (1 / (k : ℝ)) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ j : Fin k, (a j - 1 / (k : ℝ)) ^ 2 =</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">        (a j) ^ 2 - (2 / (k : ℝ)) * a j + (1 / (k : ℝ)) ^ 2 := <span class="lk">fun</span> j =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">    simp_rw [hpt, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum]</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">  rw [hexp, ha, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">  field_simp</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">  ring</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code"> </td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code"><span class="lk">def</span> frobNormSq {p q : ℕ} (A : Matrix (Fin p) (Fin q) ℝ) : ℝ :=</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">  ∑ i : Fin p, ∑ j : Fin q, A i j ^ 2</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code"> </td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code"><span class="lk">def</span> expect {n : ℕ} (p : Fin n → ℝ) (f : Fin n → ℝ) : ℝ := ∑ i : Fin n, p i * f i</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code"> </td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code"><span class="lk">def</span> finitePoolProb (n m : ℕ) (_ω : Fin m → Fin n) : ℝ := 1 / ((n : ℝ) ^ m)</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code"> </td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code"><span class="lc">/-- Orthogonal projection absorption for nested subspaces `U ≤ V`:</span></td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code"><span class="lc">`U.starProjection (V.starProjection v) = U.starProjection v`. -/</span></td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code"><span class="lk">lemma</span> starProjection_of_le {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">    {U V : Submodule ℝ E} [U.HasOrthogonalProjection] [V.HasOrthogonalProjection]</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">    (hUV : U ≤ V) (v : E) :</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    (U.starProjection (V.starProjection v : E) : E) = (U.starProjection v : E) := <span class="lk">by</span></td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">  set w : E := (U.starProjection (V.starProjection v : E) : E) - (U.starProjection v : E)</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">  <span class="lk">have</span> hw_mem : w ∈ U :=</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">    U.sub_mem (U.starProjection_apply_mem _) (U.starProjection_apply_mem _)</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">  <span class="lk">have</span> h1 : inner ℝ ((V.starProjection v : E) -</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">      (U.starProjection (V.starProjection v : E) : E)) w = 0 :=</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">    U.starProjection_inner_eq_zero (V.starProjection v : E) w hw_mem</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">  <span class="lk">have</span> h2 : inner ℝ (v - (V.starProjection v : E)) w = 0 :=</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    V.starProjection_inner_eq_zero v w (hUV hw_mem)</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">  <span class="lk">have</span> h3 : inner ℝ (v - (U.starProjection v : E)) w = 0 :=</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    U.starProjection_inner_eq_zero v w hw_mem</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">  <span class="lk">have</span> hw_eq : w = (v - (U.starProjection v : E)) - (v - (V.starProjection v : E)) -</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">      ((V.starProjection v : E) - (U.starProjection (V.starProjection v : E) : E)) := <span class="lk">by</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">    dsimp [w]; abel</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">  <span class="lk">have</span> hself : inner ℝ ((v - (U.starProjection v : E)) - (v - (V.starProjection v : E)) -</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">      ((V.starProjection v : E) - (U.starProjection (V.starProjection v : E) : E))) w = 0 := <span class="lk">by</span></td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">    rw [inner_sub_left, inner_sub_left, h3, h2, h1, sub_zero, sub_zero]</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">  rw [← hw_eq] at hself</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  exact sub_eq_zero.mp (inner_self_eq_zero.mp hself)</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code"> </td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code"><span class="lk">def</span> bandProj {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">    (k : Fin (K + 1)) (v : E) : E :=</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">  Fin.cases ((U 0).starProjection v : E)</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    (<span class="lk">fun</span> j =&gt; ((U j.succ).starProjection v : E) - ((U j.castSucc).starProjection v : E)) k</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code"> </td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code"><span class="lk">lemma</span> bandProj_sum_eq_last {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection] (v : E) :</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">    ∑ k : Fin (K + 1), bandProj U k v = ((U (Fin.last K)).starProjection v : E) := <span class="lk">by</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">  induction K <span class="lk">with</span></td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">  | zero =&gt; simp [bandProj]</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">  | succ K ih =&gt;</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    rw [Fin.sum_univ_castSucc]</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">    <span class="lk">have</span> hcast : ∑ i : Fin (K + 1), bandProj U i.castSucc v =</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">        ∑ i : Fin (K + 1), bandProj (<span class="lk">fun</span> j =&gt; U j.castSucc) i v :=</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">      Finset.sum_congr rfl <span class="lk">fun</span> i _ =&gt; <span class="lk">by</span> cases i using Fin.cases &lt;;&gt; rfl</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">    rw [hcast, ih (<span class="lk">fun</span> j =&gt; U j.castSucc)]</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">    change ((U (Fin.last K).castSucc).starProjection v : E) +</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">      (((U (Fin.last K).succ).starProjection v : E) -</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">        ((U (Fin.last K).castSucc).starProjection v : E)) = _</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">    abel</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code"> </td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code"><span class="lk">lemma</span> bandProj_mem {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    (hmono : Monotone U) (k : Fin (K + 1)) (v : E) :</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">    bandProj U k v ∈ U k := <span class="lk">by</span></td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">  cases k using Fin.cases <span class="lk">with</span></td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">  | zero =&gt; exact (U 0).starProjection_apply_mem v</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">  | succ j =&gt;</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">    <span class="lk">have</span> hle : j.castSucc ≤ j.succ := <span class="lk">by</span> change j.val ≤ j.val + 1; omega</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">    exact (U j.succ).sub_mem ((U j.succ).starProjection_apply_mem v)</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">      (hmono hle ((U j.castSucc).starProjection_apply_mem v))</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code"> </td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"><span class="lk">lemma</span> bandProj_succ_orth_of_mem {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">    (hmono : Monotone U) (j : Fin K) (u w : E) (hu : u ∈ U j.castSucc) :</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">    inner ℝ u (bandProj U j.succ w) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">  change inner ℝ u (((U j.succ).starProjection w : E) - ((U j.castSucc).starProjection w : E)) = 0</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">  <span class="lk">have</span> hle : j.castSucc ≤ j.succ := <span class="lk">by</span> change j.val ≤ j.val + 1; omega</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">  <span class="lk">have</span> h1 : inner ℝ u (w - ((U j.succ).starProjection w : E)) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    rw [real_inner_comm]; exact (U j.succ).starProjection_inner_eq_zero w u (hmono hle hu)</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">  <span class="lk">have</span> h2 : inner ℝ u (w - ((U j.castSucc).starProjection w : E)) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    rw [real_inner_comm]; exact (U j.castSucc).starProjection_inner_eq_zero w u hu</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">  <span class="lk">have</span> hdiff : ((U j.succ).starProjection w : E) - ((U j.castSucc).starProjection w : E) =</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">      (w - ((U j.castSucc).starProjection w : E)) - (w - ((U j.succ).starProjection w : E)) := <span class="lk">by</span></td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    abel</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">  rw [hdiff, inner_sub_right, h2, h1, sub_zero]</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code"> </td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code"><span class="lk">lemma</span> bandProj_orthogonal {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">    (hmono : Monotone U) {s s&#x27; : Fin (K + 1)} (hne : s ≠ s&#x27;) (u w : E) :</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">    inner ℝ (bandProj U s u) (bandProj U s&#x27; w) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">  rcases lt_trichotomy s s&#x27; <span class="lk">with</span> hlt | rfl | hgt</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">  · cases s&#x27; using Fin.cases <span class="lk">with</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">    | zero =&gt; exact absurd hlt (Nat.not_lt_zero _)</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">    | succ j =&gt;</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">      <span class="lk">have</span> hs_le : s ≤ j.castSucc := Nat.le_of_lt_succ hlt</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">      <span class="lk">have</span> hmem : bandProj U s u ∈ U j.castSucc := hmono hs_le (bandProj_mem U hmono s u)</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">      exact bandProj_succ_orth_of_mem U hmono j (bandProj U s u) w hmem</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">  · exact absurd rfl hne</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  · rw [real_inner_comm]</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    cases s using Fin.cases <span class="lk">with</span></td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">    | zero =&gt; exact absurd hgt (Nat.not_lt_zero _)</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    | succ j =&gt;</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">      <span class="lk">have</span> hs&#x27;_le : s&#x27; ≤ j.castSucc := Nat.le_of_lt_succ hgt</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">      <span class="lk">have</span> hmem : bandProj U s&#x27; w ∈ U j.castSucc := hmono hs&#x27;_le (bandProj_mem U hmono s&#x27; w)</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">      exact bandProj_succ_orth_of_mem U hmono j (bandProj U s&#x27; w) u hmem</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code"> </td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code"><span class="lk">lemma</span> bandProj_parseval {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    (hmono : Monotone U) (v : E) :</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">    ‖((U (Fin.last K)).starProjection v : E)‖ ^ 2 =</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">      ∑ s : Fin (K + 1), ‖bandProj U s v‖ ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">  rw [← bandProj_sum_eq_last U v, ← real_inner_self_eq_norm_sq, sum_inner]</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">  refine Finset.sum_congr rfl <span class="lk">fun</span> s _ =&gt; ?_</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">  rw [inner_sum, Finset.sum_eq_single s]</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  · exact real_inner_self_eq_norm_sq (bandProj U s v)</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  · intro s&#x27; _ hne</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">    exact bandProj_orthogonal U hmono hne.symm v v</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">  · intro hs</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">    exact absurd (Finset.mem_univ s) hs</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code"> </td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code"> </td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code"><span class="lc">/-- First-order discrete forward difference `δ_u g(x) = g(x + u) - g(x)`. -/</span></td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code"><span class="lk">def</span> delta1 {U V : Type*} [AddCommGroup U] [AddCommGroup V]</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">    (g : U → V) (u x : U) : V :=</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">  g (x + u) - g x</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code"> </td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code"><span class="lc">/-- Second-order discrete mixed difference `δ²_{u,v} g(x) = g(x+u+v) - g(x+u) - g(x+v) + g(x)`. -/</span></td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code"><span class="lk">def</span> delta2 {U V : Type*} [AddCommGroup U] [AddCommGroup V]</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">    (g : U → V) (u v x : U) : V :=</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">  g (x + u + v) - g (x + u) - g (x + v) + g x</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code"> </td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code"><span class="lc">/-- Virtual affine parallelogram vertex `ỹ₁₁ = g(x) + δ_u g(x) + δ_v g(x)`. -/</span></td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code"><span class="lk">def</span> y11_tilde {U V : Type*} [AddCommGroup U] [AddCommGroup V]</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">    (g : U → V) (u v x : U) : V :=</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">  g x + delta1 g u x + delta1 g v x</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code"> </td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code"><span class="lk">end</span> Paper.Shared</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

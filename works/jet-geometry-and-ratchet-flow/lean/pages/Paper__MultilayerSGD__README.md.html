@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/MultilayerSGD/README.md — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/MultilayerSGD/README.md">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a class="active" href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/MultilayerSGD/README.md</span>
+          <div class="code-meta">
+            <span>37 lines</span>
+            
+            <a href="../raw/Paper/MultilayerSGD/README.md">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code"># `Paper/MultilayerSGD/` — Arbitrary-Depth Vanilla Mini-Batch CE-SGD Ratio Law</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">Connects `Theorem 15.3` directly to an actual `L`-hidden-layer vanilla MLP (`ReLU` or `tanh`,</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">arbitrary widths, arbitrary biases, arbitrary finite `η &gt; 0`, arbitrary mini-batch sequences):</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">- `VanillaModel.lean`: Pure definitions (0 lemmas) for arbitrary-depth `MLPArch`, `forwardActs`,</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">  `ceLogitResidual`, `backpropSens`, `firstLayerSGDStep`, and `firstLayerStepAction`.</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code">- `MultilayerRatioLaw.lean`: Exact 1-step (`theorem_15_6_vanilla_multilayer_one_step_ratio`) and</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code">  `T`-step trajectory (`theorem_15_7_vanilla_multilayer_trajectory_ratio`) trunk-cancelling ratio</td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code">  laws, eliminating `η`, `m_b`, and the grown trunk norm `‖δ̄_0‖` identically with zero `L`-th power</td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code">  blowup and zero `hw_step` assumption.</td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code">- `RatioDischarge.lean`: Complete discharge of all three trajectory premises (`hdisp`, `halign`,</td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code">  `hdraw`) on an arbitrary-depth vanilla ReLU MLP under binary CE and `E`-epoch Random Reshuffling</td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code">  (`theorem_15_8_discharged_multilayer_rr_ratio`), yielding `(κ_ep / (K * m_b)) * (r_* / β_c) * (exp Δ / (2 - exp Δ))`</td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code">  at probability 1 with zero `L`-th power or weight-norm dependence.</td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code">- `MultilayerJetBundle.lean`: Universal Dinh-invariant interface mean–variance law, shear</td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code">  dilution, and simultaneous `L`-layer K-tension lower bound</td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code">  (`theorem_15_9_dinh_invariant_interface_mean_variance_law`), together with the multilayer</td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code">  2-jet/3-jet cascade, data-Laplacian distortion split (CNN vs. MLP), and ResNet identity-jet</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code">  `ε`-perturbation law (`theorem_15_10_multilayer_jet_cascade_and_architectures`).</td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code">- `MarginLockStep.lean`: Euler kernel–area–gain identity `K_k = (F² + A_{k+1}²) / G_k`,</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code">  multilayer chain identity, path-independent margin-forced gain floor</td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code">  `G_k ≥ G_k(θ₀) + m_*(F) - ℓ⁺ - ℓ_k⁻`, and `T`-independent loss-budget lock-step leak bound</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code">  (`theorem_15_11_margin_forced_gain_floor_and_lockstep`), plus the activation-independent</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code">  two-class Gram permeability ceiling `p_V ≤ 1 - cos² α` (`tan² θ ≥ cot² α` functional contrast</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code">  tension floor) and even-jet rectification (`ReLU`) vs. odd-jet saturation (`tanh`) dichotomy</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">  (`theorem_15_14_two_class_gram_ceiling_and_parity_jet_dichotomy`), and the exact 3-term</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code">  regression split `tan² θ = cot² α + E_λ + E_⊥`, shared-gate `cot²(α/2)` tightening, exact</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code">  in-plane dilution `E_⊥⁺ = E_⊥ F² / (F⁺)²`, and depth-`V` floor scaling</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code">  (`theorem_15_15_two_class_gram_three_term_split_and_dilution`).</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code">- `BatchNormGaugePinning.lean`: Two-stage Dynamic/Static BatchNorm on the jet bundle: dynamic</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code">  scale/shift invariance and Pythagorean auto-annealing `η / ‖w⁺‖² ≤ η / ‖w‖²`, DC annihilation</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">  and unit variance pinning, orthogonal static–dynamic energy split `β² + γ² Var/(Var+ε)`, and</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">  dynamic backward double-orthogonal projection `P_{ {1, ẑ}⊥ }` contraction</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code">  (`theorem_15_12_batchnorm_dynamic_static_gauge_pinning`), plus exact `O(1/b)` 1-sample</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code">  cross-sample perturbation, train/eval distribution-shift gap, `O(1/T)` trajectory</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">  auto-annealing, and minimum batch-size preservation of coherent-vs-private ordering</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">  (`theorem_15_13_batchnorm_cross_sample_train_eval_and_annealing`).</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

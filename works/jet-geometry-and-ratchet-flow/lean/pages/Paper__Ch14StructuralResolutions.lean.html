@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Ch14StructuralResolutions.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Ch14StructuralResolutions.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Ch14StructuralResolutions.lean</span>
+          <div class="code-meta">
+            <span>275 lines</span>
+            <span>3 decls</span>
+            <a href="../raw/Paper/Ch14StructuralResolutions.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Ch12DiscreteSeparation</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Paper.Ch13EmergentLimitPurged</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"> </td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"># Paper.Ch14StructuralResolutions — Cut-and-Slack Closure, Symmetry-Fiber Pruning &amp; ReLU Witness</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">Formalizes Propositions 3.1, 5.1, and 5.2 of the paper (`0 sorry`, `0 admit`, `0 native_decide`,</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">Mathlib `v4.35.0`):</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">1. `proposition_3_1_cut_and_slack_closure` (Section 3, Proposition 3.1):</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   - Inter-block isolation across a dimensionless cut (`a = 0`).</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   - Intra-block log-slack budget: inflating a single edge by `log_c &lt; μ` preserves cycle</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">     feasibility (`log_beta + log_c &lt; 0`), and `log_c &lt; μ - Real.log 2` preserves at least</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">     one full dyadic bit (`2 * lo &lt; hi`), guaranteeing a `2 ^ p` (`p : ℤ`) witness.</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">2. `proposition_5_1_symmetry_fiber_pruning` (Section 5, Proposition 5.1):</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">   - Exact commutativity of forward finite differences on any additive commutative group.</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">   - All-order (`n ≥ 1`) annihilation of every iterated finite difference `iterDiff vs (g ∘ f)`</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc">     containing a symmetry-fiber vector `d_par` (`∀ y, f (y + d_par) = f y`).</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lc">   - Quotient reduction `(g ∘ f) (x + d_par + d_perp) - (g ∘ f) x = (g ∘ f) (x + d_perp) - (g ∘ f) x`.</span></td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lc">3. `proposition_5_2_end_to_end_two_layer_relu_witness` (Section 5, Proposition 5.2):</span></td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lc">   - End-to-end finite-step `O(1)` witness on a 2-layer `k`-copy ReLU network.</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"> </td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">namespace</span> Paper.Ch14StructuralResolutions</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"> </td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"> </td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lc">/-- Forward finite difference `(δ_v h)(x) = h(x + v) - h(x)` on any additive commutative groups. -/</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">public <span class="lk">def</span> fwdDiff {V W : Type*} [AddCommGroup V] [AddCommGroup W] (v : V) (h : V → W) (x : V) : W :=</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">  h (x + v) - h x</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"> </td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lc">/-- Iterated forward finite difference along an arbitrary finite list of directions `vs`. -/</span></td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">public <span class="lk">def</span> iterDiff {V W : Type*} [AddCommGroup V] [AddCommGroup W] :</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">    List V → (V → W) → V → W</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">  | [], h, x =&gt; h x</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">  | v :: vs, h, x =&gt; fwdDiff v (iterDiff vs h) x</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"> </td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lk">lemma</span> iterDiff_zero_fun {V W : Type*} [AddCommGroup V] [AddCommGroup W]</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">    (vs : List V) (x : V) :</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    iterDiff vs (<span class="lk">fun</span> _ : V =&gt; (0 : W)) x = 0 := <span class="lk">by</span></td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  induction vs generalizing x <span class="lk">with</span></td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">  | nil =&gt; rfl</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">  | cons v vs ih =&gt;</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    simp only [iterDiff, fwdDiff, ih, sub_self]</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"> </td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code"><span class="lk">lemma</span> fwdDiff_comm {V W : Type*} [AddCommGroup V] [AddCommGroup W]</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">    (u v : V) (h : V → W) (x : V) :</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">    fwdDiff u (fwdDiff v h) x = fwdDiff v (fwdDiff u h) x := <span class="lk">by</span></td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  simp only [fwdDiff]</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">  <span class="lk">have</span> hadd : x + u + v = x + v + u := add_right_comm x u v</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">  rw [hadd]</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">  abel</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"> </td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"><span class="lk">lemma</span> iterDiff_fwdDiff_comm {V W : Type*} [AddCommGroup V] [AddCommGroup W]</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">    (vs : List V) (u : V) (h : V → W) (x : V) :</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">    iterDiff vs (fwdDiff u h) x = fwdDiff u (iterDiff vs h) x := <span class="lk">by</span></td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">  induction vs generalizing x <span class="lk">with</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  | nil =&gt; rfl</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  | cons v vs ih =&gt;</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">    simp only [iterDiff]</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">    <span class="lk">have</span> h1 : fwdDiff v (iterDiff vs (fwdDiff u h)) x =</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">        fwdDiff v (fwdDiff u (iterDiff vs h)) x := <span class="lk">by</span></td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">      simp only [fwdDiff, ih]</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    rw [h1, fwdDiff_comm]</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code"> </td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code"><span class="lc">/-- **Proposition 3.1 (Cut-and-Slack Finite Constant Closure)**:</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code"><span class="lc">(1) Across a dimensionless cut (`a = 0`), arbitrary external scales `u_ext` coexist with any</span></td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code"><span class="lc">finite core bound `B ≥ 0` without back-propagation.</span></td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code"><span class="lc">(2) Inside a coupled block with cycle log-slack `log_beta ≤ -μ` (`μ &gt; 0`), inflating an edge</span></td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code"><span class="lc">constant by `log_c &lt; μ` preserves strict cycle feasibility (`log_beta + log_c &lt; 0`); if</span></td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code"><span class="lc">moreover `log_c &lt; μ - Real.log 2`, any positive lower bound `lo &gt; 0` with upper bound</span></td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code"><span class="lc">`hi = lo * Real.exp (-(log_beta + log_c))` satisfies `2 * lo &lt; hi` and admits an exact `1`-bit</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code"><span class="lc">dyadic witness `2 ^ p ∈ (lo, hi)`. -/</span></td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">public <span class="lk">theorem</span> proposition_3_1_cut_and_slack_closure :</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">    (∀ (b B : ℝ), 0 ≤ B → ∀ (K : ℝ), ∃ u_ext : ℝ, K ≤ |u_ext| ∧ |0 * u_ext + b * 0| ≤ B) ∧</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    (∀ (μ log_beta log_c : ℝ),</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">      0 &lt; μ → log_beta ≤ -μ → log_c &lt; μ → log_beta + log_c &lt; 0) ∧</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">    (∀ (μ log_beta log_c lo : ℝ),</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">      0 &lt; μ → log_beta ≤ -μ → log_c &lt; μ - Real.log 2 → 0 &lt; lo →</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">      <span class="lk">let</span> hi := lo * Real.exp (-(log_beta + log_c))</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">      2 * lo &lt; hi ∧ ∃ p : ℤ, lo &lt; (2 : ℝ) ^ p ∧ (2 : ℝ) ^ p &lt; hi) := <span class="lk">by</span></td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">  refine ⟨?_, ?_, ?_⟩</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">  · intro b B hB K</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    exact ⟨max K 0, le_trans (le_max_left K 0) (le_abs_self _), <span class="lk">by</span> simpa using hB⟩</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">  · intro μ log_beta log_c _hμ hβ hc</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">    linarith</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">  · intro μ log_beta log_c lo _hμ hβ hc hlo</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">    <span class="lk">have</span> hgap : Real.log 2 &lt; -(log_beta + log_c) := <span class="lk">by</span> linarith</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">    <span class="lk">have</span> hexp : (2 : ℝ) &lt; Real.exp (-(log_beta + log_c)) := <span class="lk">by</span></td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">      <span class="lk">calc</span> (2 : ℝ) = Real.exp (Real.log 2) := (Real.exp_log (<span class="lk">by</span> norm_num)).symm</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">        _ &lt; Real.exp (-(log_beta + log_c)) := Real.exp_lt_exp.mpr hgap</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    <span class="lk">have</span> h2lo : 2 * lo &lt; lo * Real.exp (-(log_beta + log_c)) := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">      nlinarith</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    refine ⟨h2lo, ?_⟩</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">    exact (Paper.Ch12DiscreteSeparation.theorem_5_1_contagion_of_infinity_and_scaling_holonomy).2.2.2.2</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">      hlo h2lo</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code"> </td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code"><span class="lc">/-- **Proposition 5.1 (Symmetry-Fiber Pruning for `n ≥ 3`)**:</span></td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code"><span class="lc">If `d_par` lies in an exact finite symmetry fiber of `f` (`∀ y, f (y + d_par) = f y`), then:</span></td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code"><span class="lc">(1) Every iterated finite difference `iterDiff vs (g ∘ f)` containing `d_par` vanishes identically</span></td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code"><span class="lc">    at all orders `n ≥ 1`.</span></td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code"><span class="lc">(2) The composite jump `(g ∘ f) (x + d_par + d_perp) - (g ∘ f) x` depends solely on the</span></td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code"><span class="lc">    transverse quotient displacement `d_perp`. -/</span></td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">public <span class="lk">theorem</span> proposition_5_1_symmetry_fiber_pruning</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">    {V U W : Type*} [AddCommGroup V] [AddCommGroup W]</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    (f : V → U) (g : U → W) (d_par : V)</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">    (hfiber : ∀ y : V, f (y + d_par) = f y) :</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">    (∀ (vs : List V), d_par ∈ vs → ∀ x : V, iterDiff vs (<span class="lk">fun</span> z =&gt; g (f z)) x = 0) ∧</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    (∀ (x d_perp : V),</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">      g (f (x + d_par + d_perp)) - g (f x) = g (f (x + d_perp)) - g (f x)) := <span class="lk">by</span></td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">  <span class="lk">have</span> hdiff0 : ∀ y : V, fwdDiff d_par (<span class="lk">fun</span> z =&gt; g (f z)) y = 0 := <span class="lk">by</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">    intro y</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    simp [fwdDiff, hfiber y]</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">  refine ⟨?_, ?_⟩</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">  · intro vs hmem</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">    induction vs <span class="lk">with</span></td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">    | nil =&gt; cases hmem</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    | cons v vs ih =&gt;</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">      intro x</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">      simp only [List.mem_cons] at hmem</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">      rcases hmem <span class="lk">with</span> rfl | htail</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">      · simp only [iterDiff]</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">        rw [← iterDiff_fwdDiff_comm]</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">        <span class="lk">have</span> hfun : fwdDiff d_par (<span class="lk">fun</span> z =&gt; g (f z)) = <span class="lk">fun</span> _ =&gt; (0 : W) := funext hdiff0</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">        rw [hfun]</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">        exact iterDiff_zero_fun vs x</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">      · simp only [iterDiff, fwdDiff, ih htail, sub_self]</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">  · intro x d_perp</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    rw [add_right_comm x d_par d_perp, hfiber (x + d_perp)]</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code"> </td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code"><span class="lc">/-- Two-layer `k`-copy ReLU readout `F(v, z) = ∑ j, v j * relu z` with shared pre-activation `z`. -/</span></td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">public <span class="lk">def</span> twoLayerCopyRelu {k : ℕ} (v : Fin k → ℝ) (z : ℝ) : ℝ :=</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">  ∑ j : Fin k, v j * Paper.Shared.relu z</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code"> </td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code"><span class="lc">/-- **Proposition 5.2 (End-to-End Finite-Step `O(1)` Witness on a 2-Layer `k`-Copy ReLU Network)**:</span></td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code"><span class="lc">Combines Proposition 5.1, Theorem 4.1(1), Theorem 4.4, and Theorem 2.2(3) (`M = 0`) on</span></td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code"><span class="lc">`F(v, z) = ∑ j, v j * relu z`:</span></td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code"><span class="lc">(1) Every zero-sum output-weight shift `∑ j, dv_par j = 0` is an exact global additive symmetry</span></td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code"><span class="lc">    fiber `∀ v z, F (v + dv_par) z = F v z`, even across the ReLU kink `z = 0`.</span></td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"><span class="lc">(2) For any arbitrary displacement `dv : Fin k → ℝ` (decomposed into fiber + transverse sum</span></td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"><span class="lc">    `∑ j, dv j`) and any `z₀ ≠ z₁`, the exact secant slope</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lc">    `s = (relu z₁ - relu z₀) / (z₁ - z₀)` satisfies `0 ≤ s ≤ 1` globally on `ℝ` and</span></td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lc">    `F (v + dv) z₁ - F v z₀ = (∑ j, v j) * s * (z₁ - z₀) + (∑ j, dv j) * relu z₁`,</span></td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"><span class="lc">    yielding `|F (v + dv) z₁ - F v z₀| ≤ |∑ j, v j| * |z₁ - z₀| + |∑ j, dv j| * |relu z₁|`</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lc">    with zero Taylor remainder (`M = 0`) and no kink radius cap `r &lt; α / M`.</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"><span class="lc">(3) Concrete `O(1)` dyadic non-vacuity instance (`k = 2`, `v = (1/2, 1/2)`, `dv = (1, -1)`,</span></td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code"><span class="lc">    `z₀ = -1/2`, `z₁ = 1/2`, `δ = 1 = 2^0`): kink-crossing secant `S_relu(-1/2, 1/2) = 1/2`,</span></td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code"><span class="lc">    hat Carry `δ²_1 relu(-1/2) = 1/2`, and quadratic target loss `ℓ(y) = (y - 1)^2 / 2`</span></td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code"><span class="lc">    strictly drops from `1/2` to `1/8` in `T = 1` step. -/</span></td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">public <span class="lk">theorem</span> proposition_5_2_end_to_end_two_layer_relu_witness :</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">    (∀ (k : ℕ) (v dv_par : Fin k → ℝ) (z : ℝ),</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">      (∑ j : Fin k, dv_par j) = 0 →</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">      twoLayerCopyRelu (v + dv_par) z = twoLayerCopyRelu v z) ∧</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">    (∀ (k : ℕ) (v dv : Fin k → ℝ) (z₀ z₁ : ℝ),</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">      z₀ ≠ z₁ →</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">      <span class="lk">let</span> s := (Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">      (0 ≤ s ∧ s ≤ 1) ∧</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">      twoLayerCopyRelu (v + dv) z₁ - twoLayerCopyRelu v z₀ =</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">        (∑ j : Fin k, v j) * s * (z₁ - z₀) + (∑ j : Fin k, dv j) * Paper.Shared.relu z₁ ∧</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">      |twoLayerCopyRelu (v + dv) z₁ - twoLayerCopyRelu v z₀| ≤</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">        |∑ j : Fin k, v j| * |z₁ - z₀| + |∑ j : Fin k, dv j| * |Paper.Shared.relu z₁|) ∧</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    (<span class="lk">let</span> v : Fin 2 → ℝ := ![1 / 2, 1 / 2]</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">     <span class="lk">let</span> dv : Fin 2 → ℝ := ![1, -1]</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">     <span class="lk">let</span> z₀ : ℝ := -1 / 2</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">     <span class="lk">let</span> z₁ : ℝ := 1 / 2</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">     (∑ j : Fin 2, dv j) = 0 ∧</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">     (Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀) = 1 / 2 ∧</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">     Paper.Ch13EmergentLimitPurged.reluSecondDiff z₀ 1 = 1 / 2 ∧</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">     ((twoLayerCopyRelu v z₀ - 1) ^ 2 / 2 = 1 / 2) ∧</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">     ((twoLayerCopyRelu (v + dv) z₁ - 1) ^ 2 / 2 = 1 / 8)) := <span class="lk">by</span></td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">  <span class="lk">have</span> hfiber : ∀ (k : ℕ) (v dv_par : Fin k → ℝ) (z : ℝ),</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">      (∑ j : Fin k, dv_par j) = 0 →</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">      twoLayerCopyRelu (v + dv_par) z = twoLayerCopyRelu v z := <span class="lk">by</span></td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">    intro k v dv_par z hsum</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">    unfold twoLayerCopyRelu</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    <span class="lk">have</span> hsplit : (∑ j : Fin k, (v + dv_par) j * Paper.Shared.relu z) =</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">        (∑ j : Fin k, v j * Paper.Shared.relu z) + (∑ j : Fin k, dv_par j * Paper.Shared.relu z) := <span class="lk">by</span></td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">      rw [← Finset.sum_add_distrib]</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">      simp [Pi.add_apply, add_mul]</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">    <span class="lk">have</span> hdv : (∑ j : Fin k, dv_par j * Paper.Shared.relu z) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">      rw [← Finset.sum_mul, hsum, zero_mul]</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">    rw [hsplit, hdv, add_zero]</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">  refine ⟨hfiber, ?_, ?_⟩</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">  · intro k v dv z₀ z₁ hne</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">    <span class="lk">have</span> hlip : ∀ a b : ℝ, 0 ≤ (Paper.Shared.relu b - Paper.Shared.relu a) / (b - a) ∧</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">        (Paper.Shared.relu b - Paper.Shared.relu a) / (b - a) ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">      intro a b</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">      by_cases hab : a = b</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">      · subst hab; simp</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">      · unfold Paper.Shared.relu</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">        rcases lt_or_gt_of_ne hab <span class="lk">with</span> hlt | hgt</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">        · <span class="lk">have</span> hpos : 0 &lt; b - a := sub_pos.mpr hlt</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">          rw [le_div_iff₀ hpos, div_le_iff₀ hpos]</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">          constructor</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">          · simp only [zero_mul, sub_nonneg]</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">            exact max_le_max (le_of_lt hlt) (le_refl 0)</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">          · rw [one_mul, sub_le_iff_le_add]</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">            rcases le_or_gt 0 a <span class="lk">with</span> ha | ha &lt;;&gt; rcases le_or_gt 0 b <span class="lk">with</span> hb | hb</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">            · simp [max_eq_left ha, max_eq_left hb]</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">            · linarith</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">            · simp [max_eq_right (le_of_lt ha), max_eq_left hb]; linarith</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">            · simp [max_eq_right (le_of_lt ha), max_eq_right (le_of_lt hb)]; linarith</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">        · <span class="lk">have</span> hneg : b - a &lt; 0 := sub_neg.mpr hgt</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">          rw [le_div_iff_of_neg hneg, div_le_iff_of_neg hneg]</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">          constructor</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">          · simp only [zero_mul, sub_nonpos]</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">            exact max_le_max (le_of_lt hgt) (le_refl 0)</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">          · rw [one_mul, sub_le_iff_le_add]</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">            rcases le_or_gt 0 a <span class="lk">with</span> ha | ha &lt;;&gt; rcases le_or_gt 0 b <span class="lk">with</span> hb | hb</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">            · simp [max_eq_left ha, max_eq_left hb]</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">            · simp [max_eq_left ha, max_eq_right (le_of_lt hb)]; linarith</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">            · linarith</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">            · simp [max_eq_right (le_of_lt ha), max_eq_right (le_of_lt hb)]; linarith</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">    <span class="lk">have</span> hs := hlip z₀ z₁</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">    <span class="lk">have</span> hdiff_ne : z₁ - z₀ ≠ 0 := sub_ne_zero.mpr (Ne.symm hne)</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    <span class="lk">have</span> hexact : twoLayerCopyRelu (v + dv) z₁ - twoLayerCopyRelu v z₀ =</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">        (∑ j : Fin k, v j) * ((Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)) * (z₁ - z₀) +</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">        (∑ j : Fin k, dv j) * Paper.Shared.relu z₁ := <span class="lk">by</span></td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">      unfold twoLayerCopyRelu</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">      <span class="lk">have</span> hsplit : (∑ j : Fin k, (v + dv) j * Paper.Shared.relu z₁) =</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">          (∑ j : Fin k, v j * Paper.Shared.relu z₁) + (∑ j : Fin k, dv j * Paper.Shared.relu z₁) := <span class="lk">by</span></td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">        rw [← Finset.sum_add_distrib]</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">        refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">        simp [Pi.add_apply, add_mul]</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">      rw [hsplit]</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">      <span class="lk">have</span> h1 : (∑ j : Fin k, v j * Paper.Shared.relu z₁) -</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">          (∑ j : Fin k, v j * Paper.Shared.relu z₀) =</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">          (∑ j : Fin k, v j) * (Paper.Shared.relu z₁ - Paper.Shared.relu z₀) := <span class="lk">by</span></td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">        rw [← Finset.sum_mul, ← Finset.sum_mul, ← mul_sub]</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">      <span class="lk">have</span> h2 : (∑ j : Fin k, dv j * Paper.Shared.relu z₁) =</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">          (∑ j : Fin k, dv j) * Paper.Shared.relu z₁ := <span class="lk">by</span></td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">        rw [← Finset.sum_mul]</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">      <span class="lk">calc</span> (∑ j : Fin k, v j * Paper.Shared.relu z₁) + (∑ j : Fin k, dv j * Paper.Shared.relu z₁) -</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">            (∑ j : Fin k, v j * Paper.Shared.relu z₀)</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">          = ((∑ j : Fin k, v j * Paper.Shared.relu z₁) - (∑ j : Fin k, v j * Paper.Shared.relu z₀)) +</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">            (∑ j : Fin k, dv j * Paper.Shared.relu z₁) := <span class="lk">by</span> ring</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">        _ = (∑ j : Fin k, v j) * (Paper.Shared.relu z₁ - Paper.Shared.relu z₀) +</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">            (∑ j : Fin k, dv j) * Paper.Shared.relu z₁ := <span class="lk">by</span> rw [h1, h2]</td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">        _ = (∑ j : Fin k, v j) *</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">            ((Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)) * (z₁ - z₀) +</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">            (∑ j : Fin k, dv j) * Paper.Shared.relu z₁ := <span class="lk">by</span> field_simp [hdiff_ne]</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">    refine ⟨hs, hexact, ?_⟩</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">    rw [hexact]</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    <span class="lk">have</span> habs_s : |(Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)| ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">      rw [abs_of_nonneg hs.1]; exact hs.2</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">    <span class="lk">have</span> htri := abs_add_le</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">      ((∑ j : Fin k, v j) * ((Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)) * (z₁ - z₀))</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">      ((∑ j : Fin k, dv j) * Paper.Shared.relu z₁)</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    <span class="lk">have</span> hterm1 : |(∑ j : Fin k, v j) * ((Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)) * (z₁ - z₀)| ≤</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">        |∑ j : Fin k, v j| * |z₁ - z₀| := <span class="lk">by</span></td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">      rw [abs_mul, abs_mul]</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">      <span class="lk">calc</span> |∑ j : Fin k, v j| * |(Paper.Shared.relu z₁ - Paper.Shared.relu z₀) / (z₁ - z₀)| * |z₁ - z₀|</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">          ≤ |∑ j : Fin k, v j| * 1 * |z₁ - z₀| := <span class="lk">by</span> gcongr</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">        _ = |∑ j : Fin k, v j| * |z₁ - z₀| := <span class="lk">by</span> ring</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">    <span class="lk">have</span> hterm2 : |(∑ j : Fin k, dv j) * Paper.Shared.relu z₁| =</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">        |∑ j : Fin k, dv j| * |Paper.Shared.relu z₁| := abs_mul _ _</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">    linarith</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">  · refine ⟨?_, ?_, ?_, ?_, ?_⟩</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">    · simp [Fin.sum_univ_two]</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">    · unfold Paper.Shared.relu</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">      norm_num</td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">    · unfold Paper.Ch13EmergentLimitPurged.reluSecondDiff Paper.Shared.relu</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">      norm_num</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">    · unfold twoLayerCopyRelu Paper.Shared.relu</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">      simp [Fin.sum_univ_two]</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">      norm_num</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">    · unfold twoLayerCopyRelu Paper.Shared.relu</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">      simp [Fin.sum_univ_two]</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">      norm_num</td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code"> </td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code"><span class="lk">end</span> Paper.Ch14StructuralResolutions</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/AntiLazy/NonGronwallLOO.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/AntiLazy/NonGronwallLOO.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a class="active" href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/AntiLazy/NonGronwallLOO.lean</span>
+          <div class="code-meta">
+            <span>138 lines</span>
+            <span>2 decls</span>
+            <a href="../raw/Paper/AntiLazy/NonGronwallLOO.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.InnerProductSpace.Basic</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.ExpDeriv</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"> </td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"># Paper.AntiLazy.NonGronwallLOO — Gauss–Newton Contraction &amp; Horizon-Free Leave-One-Out Stability</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">Spectral-theorem-free Hilbert-space formalization of the Leave-One-Out non-Gronwall mechanism</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">(0 `sorry`, 0 `admit`, 0 MVT, standard 3 axioms only):</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">1. **Self-Adjoint Gauss–Newton Contraction (`gauss_newton_self_adjoint_contraction`)**:</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">   For any symmetric positive-semidefinite linear operator `A : E →ₗ[ℝ] E` on a real inner product</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   space `E` satisfying `0 ≤ ⟨A u, u⟩ ≤ 2 ‖u‖²`, evaluating `0 ≤ ⟨A(u - (1/2) A u), u - (1/2) A u⟩`</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   yields `‖A u‖² ≤ 2 ⟨A u, u⟩` and `‖u - A u‖ ≤ ‖u‖` without invoking any spectral decomposition.</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">2. **Horizon-Free Non-Gronwall Leave-One-Out Perturbation Stability</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">   (`prop_P7_gauss_newton_contraction_and_nongronwall_loo`)**:</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">   Splitting each step difference Jacobian into a contractive Gauss–Newton component</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">   `0 ⪯ η G_t^GN ⪯ 2 I` and a residual Cross-Hessian `‖H_t^res v‖ ≤ h_t ‖v‖` eliminates naive</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">   `e^{c N}` coordinate Gronwall blowup whenever `∑_{t &lt; N} η h_t ≤ C_res`.</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"> </td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">namespace</span> Paper.AntiLazy.NonGronwallLOO</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"> </td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"> </td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lc">/-- Spectral-theorem-free Hilbert-space Gauss–Newton contraction: any symmetric PSD linear map</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lc">`A : E →ₗ[ℝ] E` satisfying `0 ≤ ⟨A u, u⟩ ≤ 2 ‖u‖²` obeys `‖A u‖² ≤ 2 ⟨A u, u⟩` and</span></td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lc">`‖u - A u‖ ≤ ‖u‖` unconditionally. -/</span></td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lk">theorem</span> gauss_newton_self_adjoint_contraction</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code">    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">    (A : E →ₗ[ℝ] E)</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">    (hsym : ∀ x y : E, inner ℝ (A x) y = inner ℝ x (A y))</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">    (hpsd : ∀ x : E, 0 ≤ inner ℝ (A x) x)</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">    (hub : ∀ x : E, inner ℝ (A x) x ≤ 2 * ‖x‖ ^ 2) (u : E) :</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">    ‖A u‖ ^ 2 ≤ 2 * inner ℝ (A u) u ∧ ‖u - A u‖ ≤ ‖u‖ := <span class="lk">by</span></td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">  <span class="lk">have</span> htest := hpsd (u - (1 / 2 : ℝ) • A u)</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">  <span class="lk">have</span> hexp : inner ℝ (A (u - (1 / 2 : ℝ) • A u)) (u - (1 / 2 : ℝ) • A u) =</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">      inner ℝ (A u) u - ‖A u‖ ^ 2 + (1 / 4 : ℝ) * inner ℝ (A (A u)) (A u) := <span class="lk">by</span></td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">    rw [map_sub, map_smul, inner_sub_left, inner_sub_right, inner_sub_right,</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">      inner_smul_left, inner_smul_left, inner_smul_right, inner_smul_right]</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">    simp only [conj_trivial]</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    <span class="lk">have</span> h1 : inner ℝ (A u) (A u) = ‖A u‖ ^ 2 := real_inner_self_eq_norm_sq (A u)</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">    <span class="lk">have</span> h2 : inner ℝ (A (A u)) u = ‖A u‖ ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">      rw [hsym (A u) u, real_inner_self_eq_norm_sq (A u)]</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">    rw [h1, h2]; ring</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">  rw [hexp] at htest</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  <span class="lk">have</span> hubA := hub (A u)</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">  <span class="lk">have</span> hAu_sq : ‖A u‖ ^ 2 ≤ 2 * inner ℝ (A u) u := <span class="lk">by</span> linarith</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">  refine ⟨hAu_sq, ?_⟩</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">  <span class="lk">have</span> hnorm_sq : ‖u - A u‖ ^ 2 ≤ ‖u‖ ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">    <span class="lk">have</span> hcomm : inner ℝ u (A u) = inner ℝ (A u) u := real_inner_comm (A u) u</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">    rw [← real_inner_self_eq_norm_sq (u - A u), inner_sub_left, inner_sub_right, inner_sub_right,</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">      real_inner_self_eq_norm_sq u, real_inner_self_eq_norm_sq (A u), hcomm]</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">    linarith</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">  <span class="lk">have</span> hsq_abs : |‖u - A u‖| ≤ |‖u‖| := sq_le_sq.mp hnorm_sq</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  rwa [abs_of_nonneg (norm_nonneg _), abs_of_nonneg (norm_nonneg _)] at hsq_abs</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code"> </td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code"><span class="lc">/-- **Horizon-Free Non-Gronwall Leave-One-Out Perturbation Stability**:</span></td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code"><span class="lc">Splitting each step difference operator into a contractive Gauss–Newton component</span></td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code"><span class="lc">`0 ⪯ η G_t^GN ⪯ 2 I` and a Cross-Hessian residual `‖H_t^res v‖ ≤ h_t ‖v‖` bounds the finite-step</span></td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code"><span class="lc">perturbation across any horizon `N` by `exp(C_res) (‖Δ 0‖ + ∑_{t &lt; N} ‖ξ t‖)` whenever</span></td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code"><span class="lc">`∑_{t &lt; N} η h_t ≤ C_res`. -/</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code"><span class="lk">theorem</span> prop_P7_gauss_newton_contraction_and_nongronwall_loo</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">    (G_GN H_res : ℕ → (E →ₗ[ℝ] E)) (ξ Δ : ℕ → E) (η : ℝ) (h : ℕ → ℝ)</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">    (hη : 0 ≤ η)</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    (hsym : ∀ t x y, inner ℝ (G_GN t x) y = inner ℝ x (G_GN t y))</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">    (hpsd : ∀ t x, 0 ≤ inner ℝ (G_GN t x) x)</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">    (hub : ∀ t x, η * inner ℝ (G_GN t x) x ≤ 2 * ‖x‖ ^ 2)</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    (hres : ∀ t x, ‖H_res t x‖ ≤ h t * ‖x‖)</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">    (hh_nn : ∀ t, 0 ≤ h t)</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">    (hstep : ∀ t, Δ (t + 1) = (Δ t - η • G_GN t (Δ t)) - η • H_res t (Δ t) + ξ t) :</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">    (∀ t, ‖Δ (t + 1)‖ ≤ Real.exp (η * h t) * ‖Δ t‖ + ‖ξ t‖) ∧</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    (∀ (N : ℕ) (C_res : ℝ),</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">      ∑ t ∈ Finset.range N, η * h t ≤ C_res →</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">      ‖Δ N‖ ≤ Real.exp C_res * (‖Δ 0‖ + ∑ t ∈ Finset.range N, ‖ξ t‖)) := <span class="lk">by</span></td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">  <span class="lk">have</span> hone : ∀ t : ℕ, ‖Δ (t + 1)‖ ≤ Real.exp (η * h t) * ‖Δ t‖ + ‖ξ t‖ := <span class="lk">by</span></td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    intro t</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">    <span class="lk">have</span> hgn : ‖Δ t - η • G_GN t (Δ t)‖ ≤ ‖Δ t‖ := <span class="lk">by</span></td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">      <span class="lk">have</span> hgn&#x27; : ‖Δ t - (η • G_GN t) (Δ t)‖ ≤ ‖Δ t‖ := <span class="lk">by</span></td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">        refine (gauss_newton_self_adjoint_contraction (η • G_GN t) ?_ ?_ ?_ (Δ t)).2</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">        · intro x y; simp only [LinearMap.smul_apply, inner_smul_left, inner_smul_right,</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">            conj_trivial, hsym t x y]</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">        · intro x; simp only [LinearMap.smul_apply, inner_smul_left, conj_trivial]</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">          exact mul_nonneg hη (hpsd t x)</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">        · intro x; simp only [LinearMap.smul_apply, inner_smul_left, conj_trivial]</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">          exact hub t x</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">      simpa only [LinearMap.smul_apply] using hgn&#x27;</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    <span class="lk">have</span> hsmul : ‖η • H_res t (Δ t)‖ ≤ η * (h t * ‖Δ t‖) := <span class="lk">by</span></td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">      rw [norm_smul, Real.norm_of_nonneg hη]</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">      exact mul_le_mul_of_nonneg_left (hres t (Δ t)) hη</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    <span class="lk">have</span> h1 : ‖(Δ t - η • G_GN t (Δ t)) - η • H_res t (Δ t)‖ ≤ (η * h t + 1) * ‖Δ t‖ := <span class="lk">by</span></td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">      <span class="lk">have</span> hsub := norm_sub_le (Δ t - η • G_GN t (Δ t)) (η • H_res t (Δ t))</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">      linarith</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">    <span class="lk">have</span> hexp : (η * h t + 1) * ‖Δ t‖ ≤ Real.exp (η * h t) * ‖Δ t‖ :=</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">      mul_le_mul_of_nonneg_right (Real.add_one_le_exp (η * h t)) (norm_nonneg _)</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">    rw [hstep t]</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">    <span class="lk">have</span> hadd := norm_add_le ((Δ t - η • G_GN t (Δ t)) - η • H_res t (Δ t)) (ξ t)</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">    linarith</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  refine ⟨hone, ?_⟩</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">  <span class="lk">have</span> hind : ∀ N : ℕ,</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">      ‖Δ N‖ ≤ Real.exp (∑ t ∈ Finset.range N, η * h t) *</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">        (‖Δ 0‖ + ∑ t ∈ Finset.range N, ‖ξ t‖) := <span class="lk">by</span></td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    intro N</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">    induction N <span class="lk">with</span></td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">    | zero =&gt; simp</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    | succ k ih =&gt;</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">      rw [Finset.sum_range_succ, Finset.sum_range_succ, Real.exp_add]</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">      <span class="lk">have</span> h_et_ge1 : 1 ≤ Real.exp (η * h k) :=</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">        Real.one_le_exp (mul_nonneg hη (hh_nn k))</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">      <span class="lk">have</span> hsum_nn : 0 ≤ ∑ t ∈ Finset.range k, η * h t :=</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">        Finset.sum_nonneg <span class="lk">fun</span> t _ =&gt; mul_nonneg hη (hh_nn t)</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">      <span class="lk">have</span> h_esum_ge1 : 1 ≤ Real.exp (∑ t ∈ Finset.range k, η * h t) :=</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">        Real.one_le_exp hsum_nn</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">      <span class="lk">have</span> hprod_ge1 : 1 ≤ Real.exp (∑ t ∈ Finset.range k, η * h t) * Real.exp (η * h k) :=</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">        one_le_mul_of_one_le_of_one_le h_esum_ge1 h_et_ge1</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">      <span class="lk">have</span> hmul_ih : Real.exp (η * h k) * ‖Δ k‖ ≤</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">          Real.exp (η * h k) *</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">            (Real.exp (∑ t ∈ Finset.range k, η * h t) *</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">              (‖Δ 0‖ + ∑ t ∈ Finset.range k, ‖ξ t‖)) :=</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">        mul_le_mul_of_nonneg_left ih (le_of_lt (Real.exp_pos _))</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">      <span class="lk">have</span> hmul_xi : ‖ξ k‖ ≤</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">          (Real.exp (∑ t ∈ Finset.range k, η * h t) * Real.exp (η * h k)) * ‖ξ k‖ := <span class="lk">by</span></td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">        simpa only [one_mul] using mul_le_mul_of_nonneg_right hprod_ge1 (norm_nonneg (ξ k))</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">      <span class="lk">have</span> hstep_k := hone k</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">      linarith</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">  intro N C_res hCres</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">  exact le_trans (hind N) (mul_le_mul_of_nonneg_right (Real.exp_le_exp.mpr hCres)</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    (add_nonneg (norm_nonneg _) (Finset.sum_nonneg <span class="lk">fun</span> _ _ =&gt; norm_nonneg _)))</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code"> </td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code"><span class="lk">end</span> Paper.AntiLazy.NonGronwallLOO</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

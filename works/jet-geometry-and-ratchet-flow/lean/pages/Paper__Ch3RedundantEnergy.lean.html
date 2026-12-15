@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Ch3RedundantEnergy.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Ch3RedundantEnergy.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Ch3RedundantEnergy.lean</span>
+          <div class="code-meta">
+            <span>333 lines</span>
+            <span>9 decls</span>
+            <a href="../raw/Paper/Ch3RedundantEnergy.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"> </td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"># Paper.Ch3RedundantEnergy — Mean–Variance Redundant-Energy Decomposition &amp; Exact Dilution</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Proves the exact orthogonal mean–variance decomposition of readout energy for a `k`-copy</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">expansion block (`v_1, ..., v_k ∈ E`, net readout `v := ∑_j v_j`, mean `v̄ := k⁻¹ • v`,</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">redundant variance energy `D := ∑_j ‖v_j - v̄‖²`):</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">1. `∑_j ‖v_j‖² = ‖v‖² / k + D` (exact Pythagorean mean–variance split, `0 ≤ D`).</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">2. `D = 0 ↔ ∀ j, v_j = v̄` (unique Kronecker minimizer of readout energy at fixed function `v`).</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">3. One-step SGD invariance on an aligned fiber (`v_j⁺ = v_j - η • g_v` for all `j`):</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   `D⁺ = D` identically (for any `η : ℝ`, any `g_v : E`, any loss, any activation `σ`),</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">   while the net readout updates as `v⁺ = v - (k * η) • g_v`.</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">4. Exact excess-tension dilution: with `Δτ(V) := D(V) / ‖v‖²`,</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">   `Δτ(V⁺) = Δτ(V) * (‖v‖² / ‖v - (k * η) • g_v‖²)`.</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"> </td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lk">namespace</span> Paper.Ch3RedundantEnergy</td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"> </td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"> </td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">variable</span> {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"> </td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lc">/-- Net readout vector `v := ∑ j, V j` of a `k`-copy block. -/</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">def</span> blockNet {k : ℕ} (V : Fin k → E) : E :=</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">  ∑ j : Fin k, V j</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"> </td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lc">/-- Block mean readout `v̄ := (k : ℝ)⁻¹ • ∑ j, V j`. -/</span></td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"><span class="lk">def</span> blockMean {k : ℕ} (V : Fin k → E) : E :=</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">  ((k : ℝ)⁻¹) • blockNet V</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"> </td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lc">/-- Redundant (function-preserving) variance energy `D(V) := ∑ j, ‖V j - v̄‖²`. -/</span></td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"><span class="lk">def</span> redundantEnergy {k : ℕ} (V : Fin k → E) : ℝ :=</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">  ∑ j : Fin k, ‖V j - blockMean V‖ ^ 2</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"> </td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code"><span class="lc">/-- Excess tension `Δτ(V) := D(V) / ‖blockNet V‖²`. -/</span></td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code"><span class="lk">def</span> excessTension {k : ℕ} (V : Fin k → E) : ℝ :=</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">  redundantEnergy V / ‖blockNet V‖ ^ 2</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"> </td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"><span class="lk">lemma</span> sum_sub_blockMean {k : ℕ} (hk : 1 ≤ k) (V : Fin k → E) :</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">    ∑ j : Fin k, (V j - blockMean V) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  <span class="lk">have</span> hk0 : (k : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr (<span class="lk">by</span> omega)</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">  rw [Finset.sum_sub_distrib, Finset.sum_const, Finset.card_univ, Fintype.card_fin]</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">  rw [← Nat.cast_smul_eq_nsmul ℝ]</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  simp only [blockMean, blockNet, smul_smul, mul_inv_cancel₀ hk0, one_smul, sub_self]</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"> </td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code"><span class="lc">/-- **Theorem 3.5 (Mean–Variance Redundant-Energy Decomposition, Fiber Invariance &amp; Dilution)**:</span></td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code"><span class="lc">For any `k`-copy block `V : Fin k → E` (`1 ≤ k`), any step size `η : ℝ`, and any shared</span></td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"><span class="lc">readout gradient `g_v : E` on an aligned fiber (`V⁺ j := V j - η • g_v`):</span></td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"><span class="lc">1. `∑ j, ‖V j‖² = ‖blockNet V‖² / k + redundantEnergy V` and `0 ≤ redundantEnergy V`.</span></td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"><span class="lc">2. `redundantEnergy V = 0 ↔ ∀ j, V j = blockMean V`.</span></td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"><span class="lc">3. `blockNet V⁺ = blockNet V - (k * η) • g_v` and `redundantEnergy V⁺ = redundantEnergy V`.</span></td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lc">4. Whenever `blockNet V ≠ 0` and `blockNet V⁺ ≠ 0`,</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code"><span class="lc">   `excessTension V⁺ = excessTension V * (‖blockNet V‖² / ‖blockNet V⁺‖²)`. -/</span></td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code"><span class="lk">theorem</span> theorem_3_5_redundant_energy_mean_variance_and_dilution</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">    {k : ℕ} (hk : 1 ≤ k) (V : Fin k → E) (η : ℝ) (g_v : E) :</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">    <span class="lk">let</span> V&#x27; : Fin k → E := <span class="lk">fun</span> j =&gt; V j - η • g_v</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">    (∑ j : Fin k, ‖V j‖ ^ 2 = ‖blockNet V‖ ^ 2 / (k : ℝ) + redundantEnergy V ∧</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">      0 ≤ redundantEnergy V) ∧</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    (redundantEnergy V = 0 ↔ ∀ j : Fin k, V j = blockMean V) ∧</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">    (blockNet V&#x27; = blockNet V - ((k : ℝ) * η) • g_v ∧</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">      redundantEnergy V&#x27; = redundantEnergy V) ∧</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">    (blockNet V ≠ 0 → blockNet V&#x27; ≠ 0 →</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">      excessTension V&#x27; = excessTension V * (‖blockNet V‖ ^ 2 / ‖blockNet V&#x27;‖ ^ 2)) := <span class="lk">by</span></td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">  intro V&#x27;</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">  <span class="lk">have</span> hk_pos : (0 : ℝ) &lt; (k : ℝ) := Nat.cast_pos.mpr (<span class="lk">by</span> omega)</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">  <span class="lk">have</span> hk0 : (k : ℝ) ≠ 0 := ne_of_gt hk_pos</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">  <span class="lk">have</span> hD_nn : 0 ≤ redundantEnergy V :=</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">    Finset.sum_nonneg <span class="lk">fun</span> j _ =&gt; sq_nonneg _</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">  <span class="lk">have</span> hsplit : ∑ j : Fin k, ‖V j‖ ^ 2 = ‖blockNet V‖ ^ 2 / (k : ℝ) + redundantEnergy V := <span class="lk">by</span></td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">    <span class="lk">have</span> h1 : ∀ j : Fin k,</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">        ‖V j‖ ^ 2 = ‖V j - blockMean V‖ ^ 2 +</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">          2 * inner ℝ (V j - blockMean V) (blockMean V) + ‖blockMean V‖ ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">      intro j</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">      <span class="lk">have</span> hdecomp : V j = (V j - blockMean V) + blockMean V := (sub_add_cancel _ _).symm</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">      conv_lhs =&gt; rw [hdecomp]</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">      rw [norm_add_sq_real]</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">    simp_rw [h1, Finset.sum_add_distrib]</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">    <span class="lk">have</span> hcross : ∑ j : Fin k, 2 * inner ℝ (V j - blockMean V) (blockMean V) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">      rw [← Finset.mul_sum, ← sum_inner, sum_sub_blockMean hk V, inner_zero_left, mul_zero]</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">    <span class="lk">have</span> hmean_sum : ∑ _j : Fin k, ‖blockMean V‖ ^ 2 = ‖blockNet V‖ ^ 2 / (k : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">      rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">      simp only [blockMean, norm_smul, Real.norm_eq_abs, abs_of_pos (inv_pos.mpr hk_pos)]</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">      field_simp</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">    rw [hcross, hmean_sum]</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">    dsimp [redundantEnergy]</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    ring</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">  <span class="lk">have</span> hzero : redundantEnergy V = 0 ↔ ∀ j : Fin k, V j = blockMean V := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">    constructor</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    · intro h j</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">      <span class="lk">have</span> hsq : ‖V j - blockMean V‖ ^ 2 = 0 := <span class="lk">by</span></td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">        <span class="lk">have</span> hle := (Finset.sum_eq_zero_iff_of_nonneg (s := Finset.univ)</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">          (<span class="lk">fun</span> i _ =&gt; sq_nonneg ‖V i - blockMean V‖)).mp h</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">        exact hle j (Finset.mem_univ j)</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">      exact sub_eq_zero.mp (norm_eq_zero.mp (sq_eq_zero_iff.mp hsq))</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">    · intro h</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">      dsimp [redundantEnergy]</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">      refine Finset.sum_eq_zero <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">      rw [h j, sub_self, norm_zero, sq, zero_mul]</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">  <span class="lk">have</span> hnet&#x27; : blockNet V&#x27; = blockNet V - ((k : ℝ) * η) • g_v := <span class="lk">by</span></td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">    dsimp [blockNet, V&#x27;]</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    rw [Finset.sum_sub_distrib, Finset.sum_const, Finset.card_univ, Fintype.card_fin,</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">      ← Nat.cast_smul_eq_nsmul ℝ, smul_smul]</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">  <span class="lk">have</span> hmean&#x27; : blockMean V&#x27; = blockMean V - η • g_v := <span class="lk">by</span></td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    dsimp [blockMean]</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">    rw [hnet&#x27;, smul_sub, smul_smul, ← mul_assoc, inv_mul_cancel₀ hk0, one_mul]</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">  <span class="lk">have</span> hD&#x27; : redundantEnergy V&#x27; = redundantEnergy V := <span class="lk">by</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">    dsimp [redundantEnergy]</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">    <span class="lk">have</span> hsub : V&#x27; j - blockMean V&#x27; = V j - blockMean V := <span class="lk">by</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">      dsimp [V&#x27;]</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">      rw [hmean&#x27;]</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">      abel</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    rw [hsub]</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">  refine ⟨⟨hsplit, hD_nn⟩, hzero, ⟨hnet&#x27;, hD&#x27;⟩, ?_⟩</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">  intro hv hv&#x27;</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">  <span class="lk">have</span> hnv : ‖blockNet V‖ ^ 2 ≠ 0 := pow_ne_zero 2 (norm_ne_zero_iff.mpr hv)</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">  <span class="lk">have</span> hnv&#x27; : ‖blockNet V&#x27;‖ ^ 2 ≠ 0 := pow_ne_zero 2 (norm_ne_zero_iff.mpr hv&#x27;)</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">  dsimp [excessTension]</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">  rw [hD&#x27;]</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">  field_simp</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code"> </td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code"><span class="lc">/-! ## 3. Theorem 15.16 — Momentum Temporal SNR Filter &amp; Adam Permeability Gate -/</span></td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code"> </td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code"><span class="lc">/-- Exact finite-horizon geometric sum `(∑_{k &lt; T} r^k) * (1 - r) = 1 - r^T`. -/</span></td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code"><span class="lk">lemma</span> geom_sum_mul_one_sub (r : ℝ) (T : ℕ) :</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    (∑ k ∈ Finset.range T, r ^ k) * (1 - r) = 1 - r ^ T := <span class="lk">by</span></td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">  induction T <span class="lk">with</span></td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">  | zero =&gt; simp</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">  | succ T ih =&gt;</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">    rw [Finset.sum_range_succ, add_mul, ih, pow_succ]</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">    ring</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code"> </td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code"><span class="lc">/-- **Theorem 15.16 (Momentum Temporal SNR Boost &amp; Adam Coordinate Permeability Gate)**:</span></td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code"><span class="lc">Unifies Momentum and Adam directly inside the mean–variance permeability framework</span></td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"><span class="lc">(zero `sorry`, zero Taylor remainders, zero P10):</span></td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"><span class="lc">1. **Momentum Temporal Low-Pass SNR Boost**:</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lc">   For `μ ∈ [0, 1)` and horizon `T ≥ 1`, let `S₁ := ∑_{k &lt; T} μ^k` (coherent signal gain) and</span></td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lc">   `S₂ := ∑_{k &lt; T} μ^(2k)` (uncorrelated variance gain). Then</span></td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"><span class="lc">   - `S₁² / S₂ = ((1 + μ) / (1 - μ)) * ((1 - μ^T) / (1 + μ^T))`,</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lc">   - `1 ≤ S₁² / S₂` and `S₁² / S₂ ≤ (1 + μ) / (1 - μ)`.</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"><span class="lc">2. **Adam Coordinate Permeability Gate &amp; Gradient-Side Dinh Quotient**:</span></td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code"><span class="lc">   For any coordinate with EMA mean `m_hat` and EMA variance `var_g ≥ 0`, setting</span></td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code"><span class="lc">   `v_hat := m_hat² + var_g &gt; 0` and `ε ≥ 0`:</span></td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code"><span class="lc">   - `(m_hat / √v_hat)² = m_hat² / (m_hat² + var_g)` (and `= (1 + var_g / m_hat²)⁻¹` when</span></td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code"><span class="lc">     `m_hat ≠ 0`, i.e. the exact coordinate permeability `p_j`),</span></td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code"><span class="lc">   - `0 ≤ (m_hat / (√v_hat + ε))² ≤ 1`,</span></td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code"><span class="lc">   - Positive gradient rescaling `λ &gt; 0` (`m_hat ↦ λ m_hat`, `var_g ↦ λ² var_g`) leaves</span></td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code"><span class="lc">     `m_hat / √v_hat` strictly invariant.</span></td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code"><span class="lc">3. **Adam&#x27;s Stage-Ordering Side Effect (Flattening Coarse-vs-Fine Amplitude Separation)**:</span></td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code"><span class="lc">   For consistent signals `0 &lt; A_f &lt; A_c` (`var = 0`, `η &gt; 0`), unmodified SGD preserves the</span></td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code"><span class="lc">   strict separation ratio `(η * A_f) / (η * A_c) = A_f / A_c &lt; 1`, whereas Adam (`ε = 0`)</span></td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code"><span class="lc">   flattens the step-size ratio to `(η * (A_f / √(A_f²))) / (η * (A_c / √(A_c²))) = 1`. -/</span></td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code"><span class="lk">theorem</span> theorem_15_16_momentum_snr_and_adam_permeability_gate</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">    {μ : ℝ} (hμ_nn : 0 ≤ μ) (hμ_lt : μ &lt; 1) {T : ℕ} (hT : 1 ≤ T)</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">    {m_hat var_g ε lam η A_f A_c : ℝ}</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">    (hvar_nn : 0 ≤ var_g) (hv_pos : 0 &lt; m_hat ^ 2 + var_g) (hε_nn : 0 ≤ ε)</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    (hlam_pos : 0 &lt; lam) (hη_pos : 0 &lt; η) (hAf_pos : 0 &lt; A_f) (hAf_lt : A_f &lt; A_c) :</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">    <span class="lk">let</span> S₁ : ℝ := ∑ k ∈ Finset.range T, μ ^ k</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">    <span class="lk">let</span> S₂ : ℝ := ∑ k ∈ Finset.range T, (μ ^ 2) ^ k</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">    <span class="lk">let</span> v_hat : ℝ := m_hat ^ 2 + var_g</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">    <span class="lc">-- (1) Momentum finite-horizon SNR boost</span></td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">    (S₁ ^ 2 / S₂ = ((1 + μ) / (1 - μ)) * ((1 - μ ^ T) / (1 + μ ^ T)) ∧</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">      1 ≤ S₁ ^ 2 / S₂ ∧ S₁ ^ 2 / S₂ ≤ (1 + μ) / (1 - μ)) ∧</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">    <span class="lc">-- (2) Adam permeability gate &amp; scale invariance</span></td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    ((m_hat / Real.sqrt v_hat) ^ 2 = m_hat ^ 2 / (m_hat ^ 2 + var_g) ∧</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">      (m_hat ≠ 0 → (m_hat / Real.sqrt v_hat) ^ 2 = (1 + var_g / m_hat ^ 2)⁻¹) ∧</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">      0 ≤ (m_hat / (Real.sqrt v_hat + ε)) ^ 2 ∧</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">      (m_hat / (Real.sqrt v_hat + ε)) ^ 2 ≤ 1 ∧</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">      (lam * m_hat) / Real.sqrt ((lam * m_hat) ^ 2 + lam ^ 2 * var_g) =</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">        m_hat / Real.sqrt v_hat) ∧</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    <span class="lc">-- (3) Unmodified SGD vs Adam coarse-to-fine step ratio</span></td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    ((η * A_f) / (η * A_c) = A_f / A_c ∧ (η * A_f) / (η * A_c) &lt; 1 ∧</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">      (η * (A_f / Real.sqrt (A_f ^ 2))) / (η * (A_c / Real.sqrt (A_c ^ 2))) = 1) := <span class="lk">by</span></td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">  intro S₁ S₂ v_hat</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">  <span class="lc">-- (1) Momentum SNR boost</span></td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">  <span class="lk">have</span> h1mμ : 0 &lt; 1 - μ := <span class="lk">by</span> linarith</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">  <span class="lk">have</span> h1pμ : 0 &lt; 1 + μ := <span class="lk">by</span> linarith</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">  <span class="lk">have</span> h1mμ2 : 0 &lt; 1 - μ ^ 2 := <span class="lk">by</span> nlinarith</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">  <span class="lk">have</span> hμT_lt : μ ^ T &lt; 1 := pow_lt_one₀ hμ_nn hμ_lt (<span class="lk">by</span> omega)</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">  <span class="lk">have</span> hμT_nn : 0 ≤ μ ^ T := pow_nonneg hμ_nn T</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  <span class="lk">have</span> h1mμT : 0 &lt; 1 - μ ^ T := <span class="lk">by</span> linarith</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  <span class="lk">have</span> h1pμT : 0 &lt; 1 + μ ^ T := <span class="lk">by</span> linarith</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">  <span class="lk">have</span> hS1 : S₁ = (1 - μ ^ T) / (1 - μ) := <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    rw [eq_div_iff h1mμ.ne&#x27;]</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">    exact geom_sum_mul_one_sub μ T</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">  <span class="lk">have</span> hS2 : S₂ = (1 - (μ ^ 2) ^ T) / (1 - μ ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">    rw [eq_div_iff h1mμ2.ne&#x27;]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">    exact geom_sum_mul_one_sub (μ ^ 2) T</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">  <span class="lk">have</span> hS2_pos : 0 &lt; S₂ := <span class="lk">by</span></td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">    rw [hS2]</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">    <span class="lk">have</span> hpow2 : (μ ^ 2) ^ T = (μ ^ T) ^ 2 := <span class="lk">by</span> rw [← pow_mul, mul_comm, pow_mul]</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">    rw [hpow2]</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">    exact div_pos (<span class="lk">by</span> nlinarith) h1mμ2</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">  <span class="lk">have</span> hsnr_eq : S₁ ^ 2 / S₂ = ((1 + μ) / (1 - μ)) * ((1 - μ ^ T) / (1 + μ ^ T)) := <span class="lk">by</span></td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">    rw [hS1, hS2]</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    <span class="lk">have</span> hpow2 : (μ ^ 2) ^ T = (μ ^ T) ^ 2 := <span class="lk">by</span> rw [← pow_mul, mul_comm, pow_mul]</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    rw [hpow2]</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">    <span class="lk">have</span> h1mμ2_eq : 1 - μ ^ 2 = (1 - μ) * (1 + μ) := <span class="lk">by</span> ring</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">    <span class="lk">have</span> h1mμT2_eq : 1 - (μ ^ T) ^ 2 = (1 - μ ^ T) * (1 + μ ^ T) := <span class="lk">by</span> ring</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">    rw [h1mμ2_eq, h1mμT2_eq]</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">    field_simp [h1mμ.ne&#x27;, h1pμ.ne&#x27;, h1mμT.ne&#x27;, h1pμT.ne&#x27;]</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">  <span class="lk">have</span> hsnr_ge1 : 1 ≤ S₁ ^ 2 / S₂ := <span class="lk">by</span></td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">    rw [hsnr_eq]</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    <span class="lk">have</span> hμT_le : μ ^ T ≤ μ := <span class="lk">by</span></td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">      <span class="lk">calc</span> μ ^ T ≤ μ ^ 1 := pow_le_pow_of_le_one hμ_nn hμ_lt.le hT</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">        _ = μ := pow_one μ</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    <span class="lk">have</span> hnum : (1 - μ) * (1 + μ ^ T) ≤ (1 + μ) * (1 - μ ^ T) := <span class="lk">by</span> nlinarith</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">    <span class="lk">have</span> hden : 0 &lt; (1 - μ) * (1 + μ ^ T) := mul_pos h1mμ h1pμT</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">    <span class="lk">have</span> hrew : ((1 + μ) / (1 - μ)) * ((1 - μ ^ T) / (1 + μ ^ T)) =</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">        ((1 + μ) * (1 - μ ^ T)) / ((1 - μ) * (1 + μ ^ T)) := div_mul_div_comm _ _ _ _</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">    rw [hrew, one_le_div hden]</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    exact hnum</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">  <span class="lk">have</span> hsnr_le : S₁ ^ 2 / S₂ ≤ (1 + μ) / (1 - μ) := <span class="lk">by</span></td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">    rw [hsnr_eq]</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">    <span class="lk">have</span> hfrac : (1 - μ ^ T) / (1 + μ ^ T) ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">      rw [div_le_one h1pμT]; linarith</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">    <span class="lk">have</span> h1 : ((1 + μ) / (1 - μ)) * ((1 - μ ^ T) / (1 + μ ^ T)) ≤ ((1 + μ) / (1 - μ)) * 1 :=</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      mul_le_mul_of_nonneg_left hfrac (div_nonneg h1pμ.le h1mμ.le)</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">    linarith</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">  <span class="lc">-- (2) Adam permeability gate &amp; scale invariance</span></td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">  <span class="lk">have</span> hsqv : Real.sqrt v_hat ^ 2 = v_hat := Real.sq_sqrt hv_pos.le</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">  <span class="lk">have</span> hsqv_pos : 0 &lt; Real.sqrt v_hat := Real.sqrt_pos.mpr hv_pos</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">  <span class="lk">have</span> hadam_sq : (m_hat / Real.sqrt v_hat) ^ 2 = m_hat ^ 2 / (m_hat ^ 2 + var_g) := <span class="lk">by</span></td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">    rw [div_pow, hsqv]</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">  <span class="lk">have</span> hadam_perm : m_hat ≠ 0 → (m_hat / Real.sqrt v_hat) ^ 2 = (1 + var_g / m_hat ^ 2)⁻¹ := <span class="lk">by</span></td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">    intro hm</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    <span class="lk">have</span> hm2 : m_hat ^ 2 ≠ 0 := pow_ne_zero 2 hm</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">    rw [hadam_sq]</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">    <span class="lk">have</span> hden : m_hat ^ 2 + var_g ≠ 0 := hv_pos.ne&#x27;</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    field_simp [hm2, hden]</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">  <span class="lk">have</span> hadam_le1 : (m_hat / (Real.sqrt v_hat + ε)) ^ 2 ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">    <span class="lk">have</span> hden_pos : 0 &lt; Real.sqrt v_hat + ε := <span class="lk">by</span> linarith</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    rw [div_pow, div_le_one (sq_pos_of_pos hden_pos)]</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">    <span class="lk">have</span> h1 : m_hat ^ 2 ≤ v_hat := <span class="lk">by</span> dsimp [v_hat]; linarith</td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">    <span class="lk">have</span> h2 : v_hat ≤ (Real.sqrt v_hat + ε) ^ 2 := <span class="lk">by</span> nlinarith [hsqv]</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">    linarith</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">  <span class="lk">have</span> hadam_inv :</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">      (lam * m_hat) / Real.sqrt ((lam * m_hat) ^ 2 + lam ^ 2 * var_g) =</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">        m_hat / Real.sqrt v_hat := <span class="lk">by</span></td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    <span class="lk">have</span> hfac : (lam * m_hat) ^ 2 + lam ^ 2 * var_g = lam ^ 2 * v_hat := <span class="lk">by</span> dsimp [v_hat]; ring</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">    rw [hfac, Real.sqrt_mul (sq_nonneg lam), Real.sqrt_sq hlam_pos.le,</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">      mul_div_mul_left _ _ hlam_pos.ne&#x27;]</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">  <span class="lc">-- (3) Unmodified SGD vs Adam coarse-to-fine step ratio</span></td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">  <span class="lk">have</span> hAc_pos : 0 &lt; A_c := lt_trans hAf_pos hAf_lt</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">  <span class="lk">have</span> hsgd_eq : (η * A_f) / (η * A_c) = A_f / A_c := mul_div_mul_left _ _ hη_pos.ne&#x27;</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">  <span class="lk">have</span> hsgd_lt : (η * A_f) / (η * A_c) &lt; 1 := <span class="lk">by</span></td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">    rw [hsgd_eq, div_lt_one hAc_pos]; exact hAf_lt</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">  <span class="lk">have</span> hadam_flat :</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">      (η * (A_f / Real.sqrt (A_f ^ 2))) / (η * (A_c / Real.sqrt (A_c ^ 2))) = 1 := <span class="lk">by</span></td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">    rw [Real.sqrt_sq hAf_pos.le, Real.sqrt_sq hAc_pos.le,</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">      div_self hAf_pos.ne&#x27;, div_self hAc_pos.ne&#x27;, mul_one, div_self hη_pos.ne&#x27;]</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">  exact ⟨⟨hsnr_eq, hsnr_ge1, hsnr_le⟩,</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">    ⟨hadam_sq, hadam_perm, sq_nonneg _, hadam_le1, hadam_inv⟩,</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">    ⟨hsgd_eq, hsgd_lt, hadam_flat⟩⟩</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code"> </td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code"><span class="lc">/-! ## 4. Theorem 15.17 — Two-Class Dual Schur Coordinates &amp; Discrete Hyperbolic Boost -/</span></td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code"> </td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code"><span class="lc">/-- **Theorem 15.17 (Two-Class Natural Pair, Dual Schur Coordinates, Discrete Hyperbolic Boost &amp; Additive CE Clock)**:</span></td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code"><span class="lc">Pure exact finite-step algebra (0 `sorry`, 0 Taylor, 0 `η → 0`, 0 P10):</span></td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code"><span class="lc">1. **Natural 2-Class Pair Channel Split**:</span></td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code"><span class="lc">   For class kernels `K_pp, K_mm, K_pm` with `K_contrast := K_pp + K_mm - 2 K_pm`,</span></td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code"><span class="lc">   `K_common := K_pp + K_mm + 2 K_pm`, and `r_bar := 2 K_pm / (K_pp + K_mm)` (`K_pp + K_mm ≠ 0`):</span></td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code"><span class="lc">   `K_contrast = (1 - r_bar) * (K_pp + K_mm)` and `K_common = (1 + r_bar) * (K_pp + K_mm)`.</span></td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code"><span class="lc">2. **Biorthogonal Dual Ray Coordinates &amp; Schur-Complement Decoupling**:</span></td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code"><span class="lc">   For `r_p := K_pm / K_mm` (`K_mm ≠ 0`), the dual coordinate `ψ_+ = M_+ + r_p M_-` cancels the</span></td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code"><span class="lc">   opposite-ray update identically (`(-c_m K_pm) + r_p (c_m K_mm) = 0`) and advances under its own</span></td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code"><span class="lc">   ray solely by the Schur complement `(c_p K_pp) + r_p (-c_p K_pm) = c_p ((K_pp K_mm - K_pm²) / K_mm)`.</span></td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code"><span class="lc">3. **Discrete 2D &amp; 3D Hyperbolic Boost (1st-Order Invariant, 2nd-Order `(1 - s²)` Contraction)**:</span></td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code"><span class="lc">   - One-sided unit `(v, w) ↦ (v + s w, s v + w)`: light-cone diagonalization</span></td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code"><span class="lc">     `P⁺ = (1 + s) P`, `Q⁺ = (1 - s) Q`, and `(v⁺)² - (w⁺)² = (1 - s²) (v² - w²)`.</span></td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code"><span class="lc">   - Two-sided unit `(a, m, d) ↦ (a + 2 s_m m + 2 s_d d, m + s_m a, d + s_d a)`:</span></td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code"><span class="lc">     `(a⁺)² - 2(m⁺)² - 2(d⁺)² = (a² - 2 m² - 2 d²) + ((2 s_m m + 2 s_d d)² - (2 s_m² + 2 s_d²) a²)`</span></td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code"><span class="lc">     (zero first-order drift; exact `(1 - 2 s_m²)` / `(1 - 2 s_d²)` contraction along pure channels).</span></td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code"><span class="lc">4. **Additive CE Clock Cancellation**:</span></td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code"><span class="lc">   `(1 + Real.exp (Φ / 2)) * (1 / (1 + Real.exp (Φ / 2))) = 1` identically for every `Φ : ℝ`. -/</span></td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code"><span class="lk">theorem</span> theorem_15_17_dual_schur_coordinates_and_discrete_hyperbolic_boost</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    {K_pp K_mm K_pm c_p c_m v w s a m_val d_val s_m s_d Φ : ℝ}</td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">    (hKsum : K_pp + K_mm ≠ 0) (hKmm : K_mm ≠ 0) :</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">    <span class="lk">let</span> r_bar : ℝ := 2 * K_pm / (K_pp + K_mm)</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">    <span class="lk">let</span> r_p : ℝ := K_pm / K_mm</td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">    <span class="lk">let</span> v_plus : ℝ := v + s * w</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">    <span class="lk">let</span> w_plus : ℝ := s * v + w</td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">    <span class="lk">let</span> a_plus : ℝ := a + 2 * s_m * m_val + 2 * s_d * d_val</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">    <span class="lk">let</span> m_plus : ℝ := m_val + s_m * a</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">    <span class="lk">let</span> d_plus : ℝ := d_val + s_d * a</td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">    <span class="lc">-- (1) Natural 2-class contrast/common split</span></td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">    (K_pp + K_mm - 2 * K_pm = (1 - r_bar) * (K_pp + K_mm) ∧</td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">      K_pp + K_mm + 2 * K_pm = (1 + r_bar) * (K_pp + K_mm)) ∧</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">    <span class="lc">-- (2) Biorthogonal dual ray cancellation &amp; Schur complement self-drive</span></td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">    ((-c_m * K_pm) + r_p * (c_m * K_mm) = 0 ∧</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">      (c_p * K_pp) + r_p * (-c_p * K_pm) = c_p * ((K_pp * K_mm - K_pm ^ 2) / K_mm)) ∧</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">    <span class="lc">-- (3) Discrete 2D hyperbolic boost &amp; (1 - s²) contraction</span></td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">    (v_plus + w_plus = (1 + s) * (v + w) ∧</td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">      v_plus - w_plus = (1 - s) * (v - w) ∧</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">      v_plus ^ 2 - w_plus ^ 2 = (1 - s ^ 2) * (v ^ 2 - w ^ 2)) ∧</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">    <span class="lc">-- (4) Discrete 3D two-sided hyperbolic boost (zero 1st-order drift) &amp; additive CE clock</span></td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">    (a_plus ^ 2 - 2 * m_plus ^ 2 - 2 * d_plus ^ 2 =</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">        (a ^ 2 - 2 * m_val ^ 2 - 2 * d_val ^ 2) +</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">        ((2 * s_m * m_val + 2 * s_d * d_val) ^ 2 - (2 * s_m ^ 2 + 2 * s_d ^ 2) * a ^ 2) ∧</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">      (1 + Real.exp (Φ / 2)) * (1 / (1 + Real.exp (Φ / 2))) = 1) := <span class="lk">by</span></td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">  intro r_bar r_p v_plus w_plus a_plus m_plus d_plus</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">  <span class="lk">have</span> h1a : K_pp + K_mm - 2 * K_pm = (1 - r_bar) * (K_pp + K_mm) := <span class="lk">by</span></td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">    dsimp [r_bar]; field_simp [hKsum]</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">  <span class="lk">have</span> h1b : K_pp + K_mm + 2 * K_pm = (1 + r_bar) * (K_pp + K_mm) := <span class="lk">by</span></td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">    dsimp [r_bar]; field_simp [hKsum]</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">  <span class="lk">have</span> h2a : (-c_m * K_pm) + r_p * (c_m * K_mm) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">    dsimp [r_p]; field_simp [hKmm]; ring</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">  <span class="lk">have</span> h2b : (c_p * K_pp) + r_p * (-c_p * K_pm) = c_p * ((K_pp * K_mm - K_pm ^ 2) / K_mm) := <span class="lk">by</span></td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">    dsimp [r_p]; field_simp [hKmm]; ring</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">  <span class="lk">have</span> h3a : v_plus + w_plus = (1 + s) * (v + w) := <span class="lk">by</span> dsimp [v_plus, w_plus]; ring</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">  <span class="lk">have</span> h3b : v_plus - w_plus = (1 - s) * (v - w) := <span class="lk">by</span> dsimp [v_plus, w_plus]; ring</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">  <span class="lk">have</span> h3c : v_plus ^ 2 - w_plus ^ 2 = (1 - s ^ 2) * (v ^ 2 - w ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">    dsimp [v_plus, w_plus]; ring</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">  <span class="lk">have</span> h4a : a_plus ^ 2 - 2 * m_plus ^ 2 - 2 * d_plus ^ 2 =</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">      (a ^ 2 - 2 * m_val ^ 2 - 2 * d_val ^ 2) +</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">      ((2 * s_m * m_val + 2 * s_d * d_val) ^ 2 - (2 * s_m ^ 2 + 2 * s_d ^ 2) * a ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">    dsimp [a_plus, m_plus, d_plus]; ring</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">  <span class="lk">have</span> h4b : (1 + Real.exp (Φ / 2)) * (1 / (1 + Real.exp (Φ / 2))) = 1 := <span class="lk">by</span></td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">    <span class="lk">have</span> hpos : 0 &lt; 1 + Real.exp (Φ / 2) := <span class="lk">by</span> linarith [Real.exp_pos (Φ / 2)]</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">    field_simp [hpos.ne&#x27;]</td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">  exact ⟨⟨h1a, h1b⟩, ⟨h2a, h2b⟩, ⟨h3a, h3b, h3c⟩, ⟨h4a, h4b⟩⟩</td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code"> </td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code"><span class="lk">end</span> Paper.Ch3RedundantEnergy</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

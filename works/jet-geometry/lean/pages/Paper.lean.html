@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper.lean — Jet Geometry (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry</h1>
+        <div class="paper-authors" style="margin:0;">8 Lean files &middot; 2,647 lines &middot; 127 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (14)</div>
+        <ul class="tree-list">
+          <li><a class="active" href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__FlatMinima.lean.html">Paper/FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__InfoGeo.lean.html">Paper/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__MetricBirth.lean.html">Paper/MetricBirth.lean</a></li>
+          <li><a href="../pages/Paper__PitchforkNormalForm.lean.html">Paper/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/Paper__SingularFiltration.lean.html">Paper/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__ThirdJetCascade.lean.html">Paper/ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__README.md.html">Paper/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper.lean</span>
+          <div class="code-meta">
+            <span>99 lines</span>
+            <span>22 decls</span>
+            <a href="../raw/Paper.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Paper.SingularFiltration</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">public <span class="lk">import</span> Paper.ThirdJetCascade</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">public <span class="lk">import</span> Paper.MetricBirth</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code">public <span class="lk">import</span> Paper.PitchforkNormalForm</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code">public <span class="lk">import</span> Paper.InfoGeo</td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code">public <span class="lk">import</span> Paper.FlatMinima</td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"> </td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc"># Jet Geometry — Standalone Lean 4 Formalization</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">Entrypoint umbrella for **Series Paper 11 (`11-jet`)**:</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">*Jet Geometry: Where Manifold Theory Goes Blind and Neural Networks Live*.</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">All modules compile with zero `sorry`, zero warnings, and standard Lean axioms only</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">(`propext`, `Classical.choice`, `Quot.sound`), verified via</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">`./hammer/code/hammer check --strict publish/11-jet`.</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"> </td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">namespace</span> Paper</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"> </td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"> </td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lc">-- Paper-aligned public aliases (1:1 with Appendix A, Table 3; Sections 3–6)</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"> </td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lc">-- Section 3: Intrinsic Singular Jets and Filtration (Theorem 3.1, Proposition 3.2)</span></td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">abbrev</span> theorem_3_1_intrinsic_filtration_gauge_invariance :=</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code">  @Paper.SingularFiltration.theorem_2_1_intrinsic_filtration_gauge_invariance</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"> </td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">abbrev</span> theorem_transversality_forces_K2_str_eq_bot :=</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">  @Paper.SingularFiltration.theorem_transversality_forces_K2_str_eq_bot</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"> </td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">abbrev</span> proposition_3_2_third_jet_group_and_selection :=</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">  @Paper.ThirdJetCascade.theorem_3_3_third_jet_associativity_cascade_and_selection</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"> </td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lk">abbrev</span> proposition_3_2_unconditional_discrete_third_order_fdb :=</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">  @Paper.ThirdJetCascade.theorem_3_4b_unconditional_discrete_third_order_faa_di_bruno</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"> </td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lc">-- Section 4: Metric Birth and Curvature–Birth Coupling (Theorem 4.1, Proposition 4.2)</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"><span class="lk">abbrev</span> theorem_4_1_cokernel_schur_metric_birth :=</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">  @Paper.MetricBirth.theorem_3_1b_cokernel_schur_metric_birth</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code"> </td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"><span class="lk">abbrev</span> theorem_4_1_multidim_finite_t_rank_birth :=</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">  @Paper.SingularFiltration.theorem_3_1_multidim_finite_t_rank_birth</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"> </td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"><span class="lk">abbrev</span> theorem_4_1_saddle_birth_and_K2_inert :=</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  @Paper.SingularFiltration.theorem_3_1_saddle_birth_and_K2_inert</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"> </td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lk">abbrev</span> proposition_4_2_pitchfork_normal_form_gd :=</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">  @Paper.PitchforkNormalForm.theorem_2_2b_pitchfork_normal_form_gd</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"> </td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code"><span class="lk">abbrev</span> proposition_4_2_full_hessian_directional_derivative :=</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">  @Paper.MetricBirth.theorem_3_2c_full_hessian_directional_derivative</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"> </td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"><span class="lk">abbrev</span> proposition_4_2_bilinear_family_metric_evolution :=</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">  @Paper.MetricBirth.theorem_3_2b_bilinear_family_metric_evolution</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"> </td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lc">-- Section 5: Corollary — Singular Information Geometry (Corollary 5.1)</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code"><span class="lk">abbrev</span> corollary_5_1_amari_info_geo_pullback :=</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  @Paper.InfoGeo.theorem_4_1_amari_info_geo_pullback</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code"> </td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code"><span class="lk">abbrev</span> corollary_5_1_polarized_dual_connection_identity :=</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">  @Paper.InfoGeo.theorem_4_1c_polarized_dual_connection_identity</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code"> </td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code"><span class="lk">abbrev</span> corollary_5_1_radical_christoffel_equals_schur_shift :=</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">  @Paper.InfoGeo.theorem_4_1d_radical_christoffel_equals_schur_shift</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code"> </td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code"><span class="lk">abbrev</span> corollary_5_1_connection_invariance_and_exact_boundary :=</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">  @Paper.InfoGeo.theorem_4_1b_connection_invariance_and_exact_boundary</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code"> </td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code"><span class="lc">-- Section 6: Corollary — Deconstructing Flat Minima (Corollary 6.1, Propositions 6.2–6.3)</span></td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code"><span class="lk">abbrev</span> corollary_6_1_unfired_kernel_nullity :=</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">  @Paper.FlatMinima.theorem_6_3_unfired_kernel_nullity_and_carry_trace_jump</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code"> </td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code"><span class="lk">abbrev</span> corollary_6_1_psd_local_min_kernel_inclusion :=</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">  @Paper.FlatMinima.theorem_5_1b_psd_local_min_kernel_inclusion</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code"> </td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code"><span class="lk">abbrev</span> proposition_6_2_continuous_gauge_symmetry_mem_K2_str :=</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">  @Paper.SingularFiltration.theorem_continuous_gauge_symmetry_mem_K2_str</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code"> </td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code"><span class="lk">abbrev</span> proposition_6_2_scale_gauge_pullback :=</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">  @Paper.FlatMinima.theorem_5_2b_scale_pullback_hessian</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code"> </td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code"><span class="lk">abbrev</span> proposition_6_2_scale_gauge_amgm_divergence :=</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">  @Paper.FlatMinima.theorem_6_4_dinh_gauge_trace_amgm_and_divergence</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code"> </td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code"><span class="lk">abbrev</span> proposition_6_3_minibatch_singular_freezing :=</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">  @Paper.FlatMinima.theorem_5_3b_minibatch_singular_freezing</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code"> </td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code"><span class="lk">abbrev</span> proposition_6_3_K_batch_amgm_suppression :=</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">  @Paper.FlatMinima.theorem_5_3c_K_batch_amgm_suppression</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code"> </td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code"><span class="lk">abbrev</span> proposition_6_3_multidim_effective_rank_threshold :=</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">  @Paper.FlatMinima.theorem_5_3d_multidim_effective_rank_threshold</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code"> </td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code"><span class="lk">end</span> Paper</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/MultilayerSGD/RatioDischarge.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/MultilayerSGD/RatioDischarge.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a class="active" href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/MultilayerSGD/RatioDischarge.lean</span>
+          <div class="code-meta">
+            <span>547 lines</span>
+            <span>18 decls</span>
+            <a href="../raw/Paper/MultilayerSGD/RatioDischarge.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.MultilayerRatioLaw</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"> </td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"># Paper.MultilayerSGD.RatioDischarge — Complete Discharge of the Three Trajectory Premises</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Discharges `hdisp`, `halign`, and `hdraw` of `Theorem 15.7` on an arbitrary-depth `L`-hidden-layer</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">vanilla ReLU MLP under binary CE and Random Reshuffling (RR) mini-batch SGD (`0 sorry`):</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">`valley_relative_dispersion_le`, `rr_epoch_draw_ratio_le`, `theorem_15_8_discharged_multilayer_rr_ratio`</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">(clean valley), and `theorem_15_8b_mislabeled_private_rr_ratio` (clean or mislabeled `s_*`).</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"> </td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lk">namespace</span> Paper.MultilayerSGD.RatioDischarge</td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"> </td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lk">open</span> scoped BigOperators</td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lk">open</span> Paper.MultilayerSGD.VanillaModel</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lk">open</span> Paper.MultilayerSGD.MultilayerRatioLaw</td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"> </td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lc">/-- Binary softmax cross-entropy residual `ω(f, y) = 1 - p_y(f)`. -/</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">def</span> binResid {C : ℕ} (f : Fin C → ℝ) (y : Fin C) : ℝ :=</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code">  1 - Real.exp (f y) / (∑ o : Fin C, Real.exp (f o))</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"> </td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lc">/-- Binary label contrast vector `e_y - e_o` (`+1` at `y`, `-1` at `o ≠ y`). -/</span></td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lk">def</span> binContrastDir {C : ℕ} (y : Fin C) (c : Fin C) : ℝ :=</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code">  <span class="lk">if</span> c = y <span class="lk">then</span> 1 <span class="lk">else</span> -1</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"> </td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lc">/-- Shared backward trunk vector `P_{&gt;0}(e_y - e_o)` evaluated using a fixed gate mask</span></td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">`gateMask k r = arch.act.deriv (preAct arch θ x_ref k.castSucc r)`. -/</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">def</span> maskedTrunkBackprop (arch : MLPArch) (θ : MLPParams arch)</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">    (gateMask : (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">    (y : Fin (arch.widths (Fin.last (arch.depth + 1)))) :</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">    (k : Fin (arch.depth + 1)) → Fin (arch.widths k.succ) → ℝ :=</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">  Fin.reverseInduction</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">    (binContrastDir y)</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">    (<span class="lk">fun</span> k v_next r =&gt;</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">      gateMask k r * ∑ o : Fin (arch.widths k.succ.succ), (θ k.succ).W o r * v_next o)</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code"> </td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code"><span class="lc">/-- First-layer shared backward trunk vector in `EuclideanSpace ℝ (Fin (arch.widths 1))`. -/</span></td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"><span class="lk">def</span> firstLayerTrunkVec (arch : MLPArch) (θ : MLPParams arch)</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">    (gateMask : (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    (y : Fin (arch.widths (Fin.last (arch.depth + 1)))) :</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">    EuclideanSpace ℝ (Fin (arch.widths 1)) :=</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  WithLp.equiv 2 (Fin (arch.widths 1) → ℝ) |&gt;.symm (maskedTrunkBackprop arch θ gateMask y 0)</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"> </td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lc">/-- Binary CE logit residual factors as `-ω(f, y) * binContrastDir y` whenever `C = 2`. -/</span></td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"><span class="lk">lemma</span> ceLogitResidual_eq_neg_binResid_mul {C : ℕ} (hC : C = 2) (f : Fin C → ℝ) (y c : Fin C) :</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    ceLogitResidual f y c = -binResid f y * binContrastDir y c := <span class="lk">by</span></td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">  subst hC; dsimp [ceLogitResidual, binResid, binContrastDir]</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">  <span class="lk">have</span> hden : ∑ o : Fin 2, Real.exp (f o) = Real.exp (f 0) + Real.exp (f 1) := Fin.sum_univ_two _</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">  <span class="lk">have</span> hden0 : Real.exp (f 0) + Real.exp (f 1) ≠ 0 := ne_of_gt (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">  fin_cases y &lt;;&gt; fin_cases c &lt;;&gt; simp [hden] &lt;;&gt; field_simp &lt;;&gt; ring</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"> </td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"><span class="lc">/-- Exact collinearity of arbitrary-depth backprop sensitivities on a valley-constant gate cone. -/</span></td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lk">lemma</span> backpropSens_eq_neg_binResid_mul_trunk (arch : MLPArch)</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">    (hC : arch.widths (Fin.last (arch.depth + 1)) = 2) (θ : MLPParams arch)</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">    (gateMask : (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">    (x : Fin (arch.widths 0) → ℝ) (y : Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">    (hmask : ∀ (k : Fin arch.depth) (r : Fin (arch.widths k.castSucc.succ)),</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">      arch.act.deriv (preAct arch θ x k.castSucc r) = gateMask k r) :</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    ∀ (k : Fin (arch.depth + 1)) (r : Fin (arch.widths k.succ)),</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">      backpropSens arch θ x y k r =</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">        -binResid (forwardActs arch θ x (Fin.last (arch.depth + 1))) y *</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">          maskedTrunkBackprop arch θ gateMask y k r := <span class="lk">by</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">  intro k; refine Fin.reverseInduction (<span class="lk">fun</span> r =&gt; ?_) (<span class="lk">fun</span> j ih r =&gt; ?_) k</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">  · dsimp [backpropSens, maskedTrunkBackprop]</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    rw [Fin.reverseInduction_last, Fin.reverseInduction_last]</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">    exact ceLogitResidual_eq_neg_binResid_mul hC _ y r</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">  · dsimp [backpropSens, maskedTrunkBackprop]</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    rw [Fin.reverseInduction_castSucc, Fin.reverseInduction_castSucc, hmask j r]</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">    <span class="lk">have</span> hsum_eq : ∑ o : Fin (arch.widths j.succ.succ), (θ j.succ).W o r * backpropSens arch θ x y j.succ o =</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">        -binResid (forwardActs arch θ x (Fin.last (arch.depth + 1))) y *</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">          ∑ o : Fin (arch.widths j.succ.succ), (θ j.succ).W o r * maskedTrunkBackprop arch θ gateMask y j.succ o := <span class="lk">by</span></td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">      rw [Finset.mul_sum]; refine Finset.sum_congr rfl <span class="lk">fun</span> o _ =&gt; <span class="lk">by</span> rw [ih o]; ring</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">    change gateMask j r * ∑ o, (θ j.succ).W o r * backpropSens arch θ x y j.succ o =</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">      -binResid (forwardActs arch θ x (Fin.last (arch.depth + 1))) y *</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">        (gateMask j r * ∑ o, (θ j.succ).W o r * maskedTrunkBackprop arch θ gateMask y j.succ o)</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    rw [hsum_eq]; ring</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code"> </td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code"><span class="lc">/-- Vector form at layer 0: `firstLayerSens arch θ x y = (-ω) • firstLayerTrunkVec arch θ gateMask y`. -/</span></td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code"><span class="lk">lemma</span> firstLayerSens_eq_neg_binResid_smul_trunk (arch : MLPArch)</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    (hC : arch.widths (Fin.last (arch.depth + 1)) = 2) (θ : MLPParams arch)</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">    (gateMask : (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">    (x : Fin (arch.widths 0) → ℝ) (y : Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">    (hmask : ∀ (k : Fin arch.depth) (r : Fin (arch.widths k.castSucc.succ)),</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">      arch.act.deriv (preAct arch θ x k.castSucc r) = gateMask k r) :</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">    firstLayerSens arch θ x y =</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">      (-binResid (forwardActs arch θ x (Fin.last (arch.depth + 1))) y) •</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">        firstLayerTrunkVec arch θ gateMask y := <span class="lk">by</span></td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">  ext r</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">  simp only [firstLayerSens, firstLayerTrunkVec, WithLp.equiv_symm_apply, PiLp.smul_apply, smul_eq_mul]</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">  exact backpropSens_eq_neg_binResid_mul_trunk arch hC θ gateMask x y hmask 0 r</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code"> </td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code"><span class="lc">/-- Binary CE residual equals `(1 + exp(f y - f o))⁻¹` for `o ≠ y`. -/</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code"><span class="lk">lemma</span> binResid_eq_inv_one_add_exp {C : ℕ} (hC : C = 2) (f : Fin C → ℝ) (y o : Fin C) (hyo : o ≠ y) :</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">    binResid f y = (1 + Real.exp (f y - f o))⁻¹ := <span class="lk">by</span></td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">  subst hC; dsimp [binResid]; rw [Fin.sum_univ_two _, Real.exp_sub]</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">  <span class="lk">have</span> h0 : Real.exp (f 0) ≠ 0 := (Real.exp_pos _).ne&#x27;</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">  <span class="lk">have</span> h1 : Real.exp (f 1) ≠ 0 := (Real.exp_pos _).ne&#x27;</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  <span class="lk">have</span> hs : Real.exp (f 0) + Real.exp (f 1) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">  fin_cases y &lt;;&gt; fin_cases o &lt;;&gt; simp only [Fin.zero_eta, Fin.mk_one, Fin.isValue] at hyo ⊢</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">  · exact absurd rfl hyo</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">  · <span class="lk">have</span> : 1 + Real.exp (f 0) / Real.exp (f 1) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    field_simp; ring</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">  · <span class="lk">have</span> : 1 + Real.exp (f 1) / Real.exp (f 0) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">    field_simp; ring</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">  · exact absurd rfl hyo</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code"> </td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code"><span class="lc">/-- Positivity of binary CE residual `0 &lt; binResid f y`. -/</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code"><span class="lk">lemma</span> binResid_pos {C : ℕ} (hC : C = 2) (f : Fin C → ℝ) (y : Fin C) :</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    0 &lt; binResid f y := <span class="lk">by</span></td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">  subst hC; dsimp [binResid]</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">  rw [Fin.sum_univ_two _]</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">  <span class="lk">have</span> h0 : 0 &lt; Real.exp (f 0) := Real.exp_pos _</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">  <span class="lk">have</span> h1 : 0 &lt; Real.exp (f 1) := Real.exp_pos _</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">  fin_cases y &lt;;&gt; simp only [Fin.zero_eta, Fin.mk_one, Fin.isValue] &lt;;&gt;</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">    · rw [sub_pos, div_lt_one (<span class="lk">by</span> linarith)]; linarith</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code"> </td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code"><span class="lc">/-- Upper bound `binResid f y ≤ 1` for binary CE residuals (`C = 2`). -/</span></td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code"><span class="lk">lemma</span> binResid_le_one {C : ℕ} (hC : C = 2) (f : Fin C → ℝ) (y : Fin C) :</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">    binResid f y ≤ 1 := <span class="lk">by</span></td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">  <span class="lk">have</span> _ := hC; unfold binResid</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">  <span class="lk">have</span> hnn : 0 ≤ Real.exp (f y) / ∑ o : Fin C, Real.exp (f o) :=</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">    div_nonneg (Real.exp_nonneg (f y)) (Finset.sum_nonneg <span class="lk">fun</span> o _ =&gt; Real.exp_nonneg (f o))</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">  linarith</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code"> </td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code"><span class="lc">/-- Softmax residual ratio bound: `|(f₁ y - f₁ o) - (f₂ y - f₂ o)| ≤ Δ` implies</span></td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code"><span class="lc">`ω(f₁, y) ≤ exp(Δ) * ω(f₂, y)`. -/</span></td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code"><span class="lk">lemma</span> binResid_le_exp_mul {C : ℕ} (hC : C = 2) (f₁ f₂ : Fin C → ℝ) (y o : Fin C) (hyo : o ≠ y)</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">    {Δ : ℝ} (hΔ : 0 ≤ Δ) (hspread : |(f₁ y - f₁ o) - (f₂ y - f₂ o)| ≤ Δ) :</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">    binResid f₁ y ≤ Real.exp Δ * binResid f₂ y := <span class="lk">by</span></td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">  rw [binResid_eq_inv_one_add_exp hC f₁ y o hyo, binResid_eq_inv_one_add_exp hC f₂ y o hyo]</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">  <span class="lk">have</span> hm1 : 0 &lt; 1 + Real.exp (f₁ y - f₁ o) := <span class="lk">by</span> positivity</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">  <span class="lk">have</span> hm2 : 0 &lt; 1 + Real.exp (f₂ y - f₂ o) := <span class="lk">by</span> positivity</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">  <span class="lk">have</span> hle_exp : Real.exp (f₂ y - f₂ o) ≤ Real.exp Δ * Real.exp (f₁ y - f₁ o) := <span class="lk">by</span></td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">    rw [← Real.exp_add]; exact Real.exp_le_exp.mpr (<span class="lk">by</span> linarith [abs_le.mp hspread])</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">  <span class="lk">have</span> h1_le : (1 : ℝ) ≤ Real.exp Δ := Real.one_le_exp hΔ</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">  rw [← div_eq_mul_inv, le_div_iff₀ hm2, inv_mul_le_iff₀ hm1]; nlinarith</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"> </td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lc">/-- **Discharge of Premise (1) (`hdisp`)**: On any nonempty valley `U` with binary CE, constant ReLU</span></td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lc">gates, and margin spread `≤ Δ`, `0 &lt; ω_bar` and `‖δ_0(s) - δ̄_0‖ ≤ (exp Δ - 1) * ‖δ̄_0‖` on `U`. -/</span></td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"><span class="lk">lemma</span> valley_relative_dispersion_le (arch : MLPArch)</td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">    (hC : arch.widths (Fin.last (arch.depth + 1)) = 2)</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">    {n : ℕ} (X : Fin n → Fin (arch.widths 0) → ℝ)</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">    (y o : Fin (arch.widths (Fin.last (arch.depth + 1)))) (hyo : o ≠ y)</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    (θ : MLPParams arch) (gateMask : (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    (U : Finset (Fin n)) (hU_ne : U.Nonempty)</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    (hmask : ∀ s ∈ U, ∀ (k : Fin arch.depth) (r : Fin (arch.widths k.castSucc.succ)),</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">      arch.act.deriv (preAct arch θ (X s) k.castSucc r) = gateMask k r)</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">    {Δ : ℝ} (hΔ : 0 ≤ Δ)</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    (hspread : ∀ s ∈ U, ∀ s&#x27; ∈ U,</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">      |(forwardActs arch θ (X s) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">          forwardActs arch θ (X s) (Fin.last (arch.depth + 1)) o) -</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">       (forwardActs arch θ (X s&#x27;) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">          forwardActs arch θ (X s&#x27;) (Fin.last (arch.depth + 1)) o)| ≤ Δ) :</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">    <span class="lk">let</span> ω : Fin n → ℝ := <span class="lk">fun</span> s =&gt; binResid (forwardActs arch θ (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">    <span class="lk">let</span> ω_bar : ℝ := (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω s</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">    <span class="lk">let</span> δ_bar := (-ω_bar) • firstLayerTrunkVec arch θ gateMask y</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">    0 &lt; ω_bar ∧</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    ∀ s ∈ U, ‖firstLayerSens arch θ (X s) y - δ_bar‖ ≤ (Real.exp Δ - 1) * ‖δ_bar‖ := <span class="lk">by</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  intro ω ω_bar δ_bar</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">  <span class="lk">have</span> hcard_pos : (0 : ℝ) &lt; (U.card : ℝ) := Nat.cast_pos.mpr hU_ne.card_pos</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">  <span class="lk">have</span> hcard0 : (U.card : ℝ) ≠ 0 := hcard_pos.ne&#x27;</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">  <span class="lk">have</span> hω_pos : ∀ s ∈ U, 0 &lt; ω s := <span class="lk">fun</span> s _ =&gt; binResid_pos hC _ y</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">  <span class="lk">have</span> hωbar_pos : 0 &lt; ω_bar := mul_pos (inv_pos.mpr hcard_pos) (Finset.sum_pos hω_pos hU_ne)</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">  refine ⟨hωbar_pos, <span class="lk">fun</span> s hsU =&gt; ?_⟩</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  rw [firstLayerSens_eq_neg_binResid_smul_trunk arch hC θ gateMask (X s) y (hmask s hsU)]</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">  <span class="lk">have</span> hsub : (-ω s) • firstLayerTrunkVec arch θ gateMask y - δ_bar =</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">      (-(ω s - ω_bar)) • firstLayerTrunkVec arch θ gateMask y := <span class="lk">by</span></td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    dsimp [δ_bar]; rw [← sub_smul]; congr 1; ring</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">  <span class="lk">have</span> hδnorm : ‖δ_bar‖ = ω_bar * ‖firstLayerTrunkVec arch θ gateMask y‖ := <span class="lk">by</span></td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">    dsimp [δ_bar]; rw [norm_smul, Real.norm_eq_abs, abs_neg, abs_of_pos hωbar_pos]</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">  rw [hsub, norm_smul, Real.norm_eq_abs, abs_neg, hδnorm]</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">  <span class="lk">have</span> h_upper : ω s ≤ Real.exp Δ * ω_bar := <span class="lk">by</span></td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    <span class="lk">have</span> hsum : (U.card : ℝ) * ω s ≤ Real.exp Δ * ∑ s&#x27; ∈ U, ω s&#x27; := <span class="lk">by</span></td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">      <span class="lk">calc</span> (U.card : ℝ) * ω s = ∑ _s&#x27; ∈ U, ω s := <span class="lk">by</span> rw [Finset.sum_const, nsmul_eq_mul]</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">        _ ≤ ∑ s&#x27; ∈ U, Real.exp Δ * ω s&#x27; :=</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">            Finset.sum_le_sum <span class="lk">fun</span> s&#x27; hs&#x27; =&gt; binResid_le_exp_mul hC _ _ y o hyo hΔ (hspread s hsU s&#x27; hs&#x27;)</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">        _ = Real.exp Δ * ∑ s&#x27; ∈ U, ω s&#x27; := <span class="lk">by</span> rw [Finset.mul_sum]</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">    dsimp [ω_bar]</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">    <span class="lk">calc</span> ω s = (U.card : ℝ)⁻¹ * ((U.card : ℝ) * ω s) := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">      _ ≤ (U.card : ℝ)⁻¹ * (Real.exp Δ * ∑ s&#x27; ∈ U, ω s&#x27;) :=</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">          mul_le_mul_of_nonneg_left hsum (inv_pos.mpr hcard_pos).le</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">      _ = Real.exp Δ * ((U.card : ℝ)⁻¹ * ∑ s&#x27; ∈ U, ω s&#x27;) := <span class="lk">by</span> ring</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  <span class="lk">have</span> h_lower : ω_bar ≤ Real.exp Δ * ω s := <span class="lk">by</span></td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">    <span class="lk">have</span> hsum : ∑ s&#x27; ∈ U, ω s&#x27; ≤ (U.card : ℝ) * (Real.exp Δ * ω s) := <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">      <span class="lk">calc</span> ∑ s&#x27; ∈ U, ω s&#x27; ≤ ∑ _s&#x27; ∈ U, (Real.exp Δ * ω s) :=</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">            Finset.sum_le_sum <span class="lk">fun</span> s&#x27; hs&#x27; =&gt; binResid_le_exp_mul hC _ _ y o hyo hΔ (hspread s&#x27; hs&#x27; s hsU)</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">        _ = (U.card : ℝ) * (Real.exp Δ * ω s) := <span class="lk">by</span> rw [Finset.sum_const, nsmul_eq_mul]</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">    dsimp [ω_bar]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">    <span class="lk">calc</span> (U.card : ℝ)⁻¹ * ∑ s&#x27; ∈ U, ω s&#x27;</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">        ≤ (U.card : ℝ)⁻¹ * ((U.card : ℝ) * (Real.exp Δ * ω s)) :=</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">          mul_le_mul_of_nonneg_left hsum (inv_pos.mpr hcard_pos).le</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">      _ = Real.exp Δ * ω s := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">  <span class="lk">have</span> habs_le : |ω s - ω_bar| ≤ (Real.exp Δ - 1) * ω_bar := <span class="lk">by</span></td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">    rw [abs_le]; refine ⟨?_, <span class="lk">by</span> linarith⟩</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">    by_cases hle : ω s ≤ ω_bar &lt;;&gt; [nlinarith [Real.one_le_exp hΔ, hω_pos s hsU]; linarith]</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">  <span class="lk">calc</span> |ω s - ω_bar| * ‖firstLayerTrunkVec arch θ gateMask y‖</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">      ≤ ((Real.exp Δ - 1) * ω_bar) * ‖firstLayerTrunkVec arch θ gateMask y‖ :=</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">        mul_le_mul_of_nonneg_right habs_le (norm_nonneg _)</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">    _ = (Real.exp Δ - 1) * (ω_bar * ‖firstLayerTrunkVec arch θ gateMask y‖) := <span class="lk">by</span> ring</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code"> </td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code"><span class="lc">/-- **Discharge of Premise (3) (`hdraw`) under Random Reshuffling (RR)**:</span></td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code"><span class="lc">Once-per-epoch hits (`∑ b, hits_star b ≤ 1`) and epoch trunk variation `κ_ep` deterministically yield</span></td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code"><span class="lc">`∑ b, hits_star b * a b ≤ (κ_ep / (K * m_b)) * ∑ b, m_b * a b`. -/</span></td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code"><span class="lk">lemma</span> rr_epoch_draw_ratio_le {K m_b : ℕ} (hK : 0 &lt; K) (hm_b : 0 &lt; m_b)</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    (hits_star : Fin K → ℕ) (a : Fin K → ℝ) {κ_ep : ℝ}</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">    (ha_nn : ∀ b, 0 ≤ a b) (honce : ∑ b : Fin K, hits_star b ≤ 1)</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">    (hvar : ∀ b₁ b₂ : Fin K, a b₁ ≤ κ_ep * a b₂) :</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    ∑ b : Fin K, (hits_star b : ℝ) * a b ≤</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">      (κ_ep / ((K : ℝ) * (m_b : ℝ))) * ∑ b : Fin K, (m_b : ℝ) * a b := <span class="lk">by</span></td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">  <span class="lk">have</span> hK_pos : (0 : ℝ) &lt; (K : ℝ) := Nat.cast_pos.mpr hK</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">  <span class="lk">have</span> hm_pos : (0 : ℝ) &lt; (m_b : ℝ) := Nat.cast_pos.mpr hm_b</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">  <span class="lk">have</span> hK0 : (K : ℝ) ≠ 0 := hK_pos.ne&#x27;</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">  <span class="lk">have</span> hm0 : (m_b : ℝ) ≠ 0 := hm_pos.ne&#x27;</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">  <span class="lk">have</span> h_avg : ∀ b₀ : Fin K, a b₀ ≤ (κ_ep / (K : ℝ)) * ∑ b : Fin K, a b := <span class="lk">fun</span> b₀ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">    <span class="lk">have</span> hsum : (K : ℝ) * a b₀ ≤ κ_ep * ∑ b : Fin K, a b := <span class="lk">by</span></td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">      <span class="lk">calc</span> (K : ℝ) * a b₀ = ∑ _b : Fin K, a b₀ := <span class="lk">by</span></td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">            rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">        _ ≤ ∑ b : Fin K, κ_ep * a b := Finset.sum_le_sum <span class="lk">fun</span> b _ =&gt; hvar b₀ b</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">        _ = κ_ep * ∑ b : Fin K, a b := <span class="lk">by</span> rw [Finset.mul_sum]</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">    <span class="lk">calc</span> a b₀ = (K : ℝ)⁻¹ * ((K : ℝ) * a b₀) := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">      _ ≤ (K : ℝ)⁻¹ * (κ_ep * ∑ b : Fin K, a b) := mul_le_mul_of_nonneg_left hsum (inv_pos.mpr hK_pos).le</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">      _ = (κ_ep / (K : ℝ)) * ∑ b : Fin K, a b := <span class="lk">by</span> ring</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">  <span class="lk">have</span> hsum_cast : (∑ b : Fin K, (hits_star b : ℝ)) ≤ 1 := <span class="lk">by</span> rw [← Nat.cast_sum]; exact_mod_cast honce</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">  <span class="lk">have</span> hsum_a_nn : 0 ≤ ∑ b : Fin K, a b := Finset.sum_nonneg <span class="lk">fun</span> b _ =&gt; ha_nn b</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">  by_cases hzero : ∀ b : Fin K, a b = 0</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">  · simp [hzero]</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">  <span class="lk">have</span> hκ_nn : 0 ≤ κ_ep := <span class="lk">by</span></td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    push Not at hzero; rcases hzero <span class="lk">with</span> ⟨b₀, hb₀⟩</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">    nlinarith [lt_of_le_of_ne (ha_nn b₀) (Ne.symm hb₀), hvar b₀ b₀]</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">  <span class="lk">have</span> hbound : ∑ b : Fin K, (hits_star b : ℝ) * a b ≤ (κ_ep / (K : ℝ)) * ∑ b : Fin K, a b := <span class="lk">by</span></td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    <span class="lk">calc</span> ∑ b : Fin K, (hits_star b : ℝ) * a b</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">        ≤ ∑ b : Fin K, (hits_star b : ℝ) * ((κ_ep / (K : ℝ)) * ∑ b&#x27; : Fin K, a b&#x27;) :=</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">          Finset.sum_le_sum <span class="lk">fun</span> b _ =&gt; mul_le_mul_of_nonneg_left (h_avg b) (Nat.cast_nonneg _)</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">      _ = (∑ b : Fin K, (hits_star b : ℝ)) * ((κ_ep / (K : ℝ)) * ∑ b&#x27; : Fin K, a b&#x27;) := <span class="lk">by</span> rw [← Finset.sum_mul]</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">      _ ≤ 1 * ((κ_ep / (K : ℝ)) * ∑ b&#x27; : Fin K, a b&#x27;) := mul_le_mul_of_nonneg_right hsum_cast (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">      _ = (κ_ep / (K : ℝ)) * ∑ b&#x27; : Fin K, a b&#x27; := one_mul _</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">  refine le_trans hbound (le_of_eq ?_); rw [← Finset.mul_sum]; field_simp</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code"> </td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> discharged_rr_ratio_core</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">    (arch : MLPArch) (hC : arch.widths (Fin.last (arch.depth + 1)) = 2)</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    {n m_b m_clean K E : ℕ} (hm_b : 0 &lt; m_b) (hm_clean : 0 &lt; m_clean) (hK : 0 &lt; K) (hE : 0 &lt; E)</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">    (X : Fin n → Fin (arch.widths 0) → ℝ) (y o : Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">    (hyo : o ≠ y) (Y : Fin n → Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">    (U : Finset (Fin n)) (hY_pure : ∀ s ∈ U, Y s = y)</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">    {η r_star β_c Δ c_priv κ_ep : ℝ} (hη : 0 &lt; η) (hr : 0 &lt; r_star) (hβ : 0 &lt; β_c)</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    (hΔ_nn : 0 ≤ Δ) (hΔ_lt : Real.exp Δ &lt; 2) (hc_priv_nn : 0 ≤ c_priv)</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">    (B : Fin E → Fin K → Fin m_b → Fin n) (θ : Fin E → Fin K → MLPParams arch)</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">    (hU_ne : U.Nonempty) (hB_clean : ∀ e b, m_clean ≤ batchHits (B e b) U)</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">    (s_star : Fin n) (hRR_once : ∀ e : Fin E, ∑ b : Fin K, batchHits (B e b) {s_star} ≤ 1)</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">    (e_star e_coh : Fin (arch.widths 0) → ℝ)</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">    (hpriv : ∀ s : Fin n, inputDot (X s) e_star = <span class="lk">if</span> s = s_star <span class="lk">then</span> r_star <span class="lk">else</span> 0)</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">    (hcoh : ∀ s ∈ U, β_c ≤ inputDot (X s) e_coh)</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">    (hcoh_out : ∀ e b slot, B e b slot ∉ U → inputDot (X (B e b slot)) e_coh = 0)</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">    (gateMask : Fin E → Fin K → (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">    (hmask_U : ∀ e b, ∀ s ∈ U, ∀ (k : Fin arch.depth) (r : Fin (arch.widths k.castSucc.succ)),</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">      arch.act.deriv (preAct arch (θ e b) (X s) k.castSucc r) = gateMask e b k r)</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">    (htrunk_ne : ∀ e b, firstLayerTrunkVec arch (θ e b) (gateMask e b) y ≠ 0)</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">    (hspread : ∀ e b, ∀ s ∈ U, ∀ s&#x27; ∈ U,</td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">      |(forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">          forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1)) o) -</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">       (forwardActs arch (θ e b) (X s&#x27;) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">          forwardActs arch (θ e b) (X s&#x27;) (Fin.last (arch.depth + 1)) o)| ≤ Δ)</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">    (hsens_star : ∀ e b,</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">      <span class="lk">let</span> ω_bar := (U.card : ℝ)⁻¹ * ∑ s ∈ U,</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">        binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">      ‖firstLayerSens arch (θ e b) (X s_star) (Y s_star)‖ ≤</td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">        c_priv * ‖(-ω_bar) • firstLayerTrunkVec arch (θ e b) (gateMask e b) y‖)</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">    (hκ_ep : ∀ e b₁ b₂,</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">      <span class="lk">let</span> ω := <span class="lk">fun</span> b s =&gt; binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">      <span class="lk">let</span> ω_bar := <span class="lk">fun</span> b =&gt; (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω b s</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">      ‖(-ω_bar b₁) • firstLayerTrunkVec arch (θ e b₁) (gateMask e b₁) y‖ ≤</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">        κ_ep * ‖(-ω_bar b₂) • firstLayerTrunkVec arch (θ e b₂) (gateMask e b₂) y‖) :</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">    <span class="lk">let</span> ω := <span class="lk">fun</span> e b s =&gt; binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">    <span class="lk">let</span> ω_bar := <span class="lk">fun</span> e b =&gt; (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω e b s</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">    <span class="lk">let</span> δ_bar := <span class="lk">fun</span> e b =&gt; (-ω_bar e b) • firstLayerTrunkVec arch (θ e b) (gateMask e b) y</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">    <span class="lk">let</span> u_hat := <span class="lk">fun</span> e b =&gt; (‖δ_bar e b‖⁻¹) • (-δ_bar e b)</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code">    <span class="lk">let</span> Δ_priv := ∑ e : Fin E, ∑ b : Fin K, firstLayerStepAction arch X Y η (B e b) (θ e b) e_star</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    <span class="lk">let</span> W_coh  := ∑ e : Fin E, ∑ b : Fin K,</td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">      inner ℝ (u_hat e b) (firstLayerStepAction arch X Y η (B e b) (θ e b) e_coh)</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">    0 &lt; W_coh ∧</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">    ‖Δ_priv‖ / W_coh ≤</td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">      (κ_ep / ((K : ℝ) * (m_clean : ℝ))) * (r_star / β_c) * (c_priv / (2 - Real.exp Δ)) := <span class="lk">by</span></td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">  intro ω ω_bar δ_bar u_hat Δ_priv W_coh</td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">  <span class="lk">have</span> hm_pos : (0 : ℝ) &lt; (m_b : ℝ) := Nat.cast_pos.mpr hm_b</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">  <span class="lk">have</span> hmc_pos : (0 : ℝ) &lt; (m_clean : ℝ) := Nat.cast_pos.mpr hm_clean</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">  <span class="lk">have</span> hK_pos : (0 : ℝ) &lt; (K : ℝ) := Nat.cast_pos.mpr hK</td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">  <span class="lk">have</span> hstep_disp : ∀ e b, 0 &lt; ω_bar e b ∧ 0 &lt; ‖δ_bar e b‖ ∧</td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">      ∀ s ∈ U, ‖firstLayerSens arch (θ e b) (X s) (Y s) - δ_bar e b‖ ≤</td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">        (Real.exp Δ - 1) * ‖δ_bar e b‖ := <span class="lk">fun</span> e b =&gt; <span class="lk">by</span></td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">    <span class="lk">have</span> hD := valley_relative_dispersion_le arch hC X y o hyo (θ e b) (gateMask e b) U hU_ne</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">      (hmask_U e b) hΔ_nn (hspread e b)</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">    <span class="lk">have</span> hδp : 0 &lt; ‖δ_bar e b‖ := <span class="lk">by</span></td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">      dsimp [δ_bar]; rw [norm_smul, Real.norm_eq_abs, abs_neg, abs_of_pos hD.1]</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">      exact mul_pos hD.1 (norm_pos_iff.mpr (htrunk_ne e b))</td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">    exact ⟨hD.1, hδp, <span class="lk">fun</span> s hs =&gt; <span class="lk">by</span> rw [hY_pure s hs]; exact hD.2 s hs⟩</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">  set C_U := ∑ e : Fin E, ∑ b : Fin K, (η / (m_b : ℝ)) * ((m_clean : ℝ) * ‖δ_bar e b‖)</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">  set C_p := ∑ e : Fin E, ∑ b : Fin K,</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">    (η / (m_b : ℝ)) * ((batchHits (B e b) {s_star} : ℝ) * ‖δ_bar e b‖)</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">  <span class="lk">have</span> hCU_pos : 0 &lt; C_U := Finset.sum_pos (<span class="lk">fun</span> e _ =&gt; Finset.sum_pos (<span class="lk">fun</span> b _ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">    <span class="lk">have</span> := (hstep_disp e b).2.1; positivity) ⟨⟨0, hK⟩, Finset.mem_univ _⟩) ⟨⟨0, hE⟩, Finset.mem_univ _⟩</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">  <span class="lk">have</span> hdraw_all : C_p ≤ (κ_ep / ((K : ℝ) * (m_clean : ℝ))) * C_U := <span class="lk">by</span></td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">    dsimp [C_p, C_U]; rw [Finset.mul_sum]; refine Finset.sum_le_sum <span class="lk">fun</span> e _ =&gt; ?_</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">    <span class="lk">have</span> hep := rr_epoch_draw_ratio_le hK hm_clean (<span class="lk">fun</span> b =&gt; batchHits (B e b) {s_star})</td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">      (<span class="lk">fun</span> b =&gt; ‖δ_bar e b‖) (<span class="lk">fun</span> _ =&gt; norm_nonneg _) (hRR_once e) (<span class="lk">fun</span> b₁ b₂ =&gt; hκ_ep e b₁ b₂)</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">    <span class="lk">calc</span> ∑ b : Fin K, (η / (m_b : ℝ)) * ((batchHits (B e b) {s_star} : ℝ) * ‖δ_bar e b‖)</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">        = (η / (m_b : ℝ)) * ∑ b : Fin K, (batchHits (B e b) {s_star} : ℝ) * ‖δ_bar e b‖ := <span class="lk">by</span> rw [← Finset.mul_sum]</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">      _ ≤ (η / (m_b : ℝ)) * ((κ_ep / ((K : ℝ) * (m_clean : ℝ))) * ∑ b : Fin K, (m_clean : ℝ) * ‖δ_bar e b‖) :=</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">          mul_le_mul_of_nonneg_left hep (div_nonneg hη.le hm_pos.le)</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">      _ = _ := <span class="lk">by</span> rw [← mul_assoc, Finset.mul_sum, Finset.mul_sum]; refine Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">  <span class="lk">have</span> hpriv_le : ‖Δ_priv‖ ≤ (κ_ep / ((K : ℝ) * (m_clean : ℝ))) * r_star * c_priv * C_U := <span class="lk">by</span></td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">    <span class="lk">have</span> hp1 : ‖Δ_priv‖ ≤ r_star * c_priv * C_p := <span class="lk">by</span></td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">      <span class="lk">calc</span> ‖Δ_priv‖ ≤ ∑ e : Fin E, ∑ b : Fin K, ‖firstLayerStepAction arch X Y η (B e b) (θ e b) e_star‖ :=</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">            le_trans (norm_sum_le _ _) (Finset.sum_le_sum <span class="lk">fun</span> _ _ =&gt; norm_sum_le _ _)</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">        _ ≤ ∑ e : Fin E, ∑ b : Fin K,</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">              (η / (m_b : ℝ)) * (batchHits (B e b) {s_star} : ℝ) * r_star * (c_priv * ‖δ_bar e b‖) :=</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">            Finset.sum_le_sum <span class="lk">fun</span> e _ =&gt; Finset.sum_le_sum <span class="lk">fun</span> b _ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">              <span class="lk">have</span> h0 := private_step_norm_le (ε := 0) arch X Y hη hm_b hr (B e b) (θ e b) s_star e_star hpriv</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">                (firstLayerSens arch (θ e b) (X s_star) (Y s_star)) (<span class="lk">by</span> simp)</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">              <span class="lk">have</span> hfac : 0 ≤ (η / (m_b : ℝ)) * (batchHits (B e b) {s_star} : ℝ) * r_star := <span class="lk">by</span> positivity</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">              linarith [mul_le_mul_of_nonneg_left (hsens_star e b) hfac]</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">        _ = r_star * c_priv * C_p := <span class="lk">by</span></td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">            dsimp [C_p]; rw [Finset.mul_sum]; refine Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; ?_</td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">            rw [Finset.mul_sum]; refine Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> ring</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">    <span class="lk">calc</span> ‖Δ_priv‖ ≤ r_star * c_priv * C_p := hp1</td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">      _ ≤ r_star * c_priv * ((κ_ep / ((K : ℝ) * (m_clean : ℝ))) * C_U) :=</td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code">          mul_le_mul_of_nonneg_left hdraw_all (mul_nonneg hr.le hc_priv_nn)</td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code">      _ = _ := <span class="lk">by</span> ring</td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code">  <span class="lk">have</span> hcoh_ge : β_c * (2 - Real.exp Δ) * C_U ≤ W_coh := <span class="lk">by</span></td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">    dsimp [W_coh, C_U]; rw [Finset.mul_sum]; refine Finset.sum_le_sum <span class="lk">fun</span> e _ =&gt; ?_</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">    rw [Finset.mul_sum]; refine Finset.sum_le_sum <span class="lk">fun</span> b _ =&gt; ?_</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">    <span class="lk">have</span> hδp : 0 &lt; ‖δ_bar e b‖ := (hstep_disp e b).2.1</td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">    <span class="lk">have</span> hu_norm : ‖u_hat e b‖ = 1 := <span class="lk">by</span></td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">      dsimp [u_hat]; rw [norm_smul, norm_neg, Real.norm_eq_abs, abs_of_pos (inv_pos.mpr hδp), inv_mul_cancel₀ hδp.ne&#x27;]</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">    <span class="lk">have</span> halign : inner ℝ (u_hat e b) (-δ_bar e b) = ‖δ_bar e b‖ := <span class="lk">by</span></td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">      dsimp [u_hat]; rw [inner_smul_left, real_inner_self_eq_norm_sq, norm_neg]; simp only [conj_trivial]; field_simp [hδp.ne&#x27;]</td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">    rw [firstLayerStepAction_eq_neg_smul_sum, inner_smul_right, inner_sum,</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">      ← Finset.sum_filter_add_sum_filter_not Finset.univ (<span class="lk">fun</span> slot : Fin m_b =&gt; B e b slot ∈ U),</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">      Finset.sum_eq_zero (s := Finset.univ.filter (<span class="lk">fun</span> slot : Fin m_b =&gt; ¬ B e b slot ∈ U))</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">        (<span class="lk">fun</span> slot hslot =&gt; <span class="lk">by</span> rw [hcoh_out e b slot (Finset.mem_filter.mp hslot).2, zero_smul, inner_zero_right]),</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">      add_zero]</td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">    <span class="lk">have</span> hin : (m_clean : ℝ) * (β_c * (2 - Real.exp Δ) * ‖δ_bar e b‖) ≤</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">        ∑ slot ∈ Finset.univ.filter (<span class="lk">fun</span> slot : Fin m_b =&gt; B e b slot ∈ U),</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">          -(inner ℝ (u_hat e b) (inputDot (X (B e b slot)) e_coh •</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">            firstLayerSens arch (θ e b) (X (B e b slot)) (Y (B e b slot)))) := <span class="lk">by</span></td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">      <span class="lk">have</span> hslot : ∀ slot ∈ Finset.univ.filter (<span class="lk">fun</span> slot : Fin m_b =&gt; B e b slot ∈ U),</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">          β_c * (2 - Real.exp Δ) * ‖δ_bar e b‖ ≤</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">            -(inner ℝ (u_hat e b) (inputDot (X (B e b slot)) e_coh •</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">              firstLayerSens arch (θ e b) (X (B e b slot)) (Y (B e b slot)))) := <span class="lk">fun</span> slot hslot =&gt; <span class="lk">by</span></td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">        <span class="lk">have</span> hsU : B e b slot ∈ U := (Finset.mem_filter.mp hslot).2</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">        rw [inner_smul_right]</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">        set d := firstLayerSens arch (θ e b) (X (B e b slot)) (Y (B e b slot)) - δ_bar e b</td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">        <span class="lk">have</span> hcs : inner ℝ (u_hat e b) d ≤ (Real.exp Δ - 1) * ‖δ_bar e b‖ := <span class="lk">by</span></td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code">          <span class="lk">have</span> h1 := abs_real_inner_le_norm (u_hat e b) d; rw [hu_norm, one_mul] at h1</td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code">          exact le_trans (le_abs_self _) (le_trans h1 ((hstep_disp e b).2.2 _ hsU))</td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code">        <span class="lk">have</span> hlb : (2 - Real.exp Δ) * ‖δ_bar e b‖ ≤</td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code">            -(inner ℝ (u_hat e b) (firstLayerSens arch (θ e b) (X (B e b slot)) (Y (B e b slot)))) := <span class="lk">by</span></td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">          rw [<span class="lk">show</span> firstLayerSens arch (θ e b) (X (B e b slot)) (Y (B e b slot)) = δ_bar e b + d from</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">            (add_sub_cancel _ _).symm, inner_add_right]</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">          linarith [inner_neg_right (𝕜 := ℝ) (u_hat e b) (δ_bar e b)]</td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">        <span class="lk">have</span> h1 : β_c * ((2 - Real.exp Δ) * ‖δ_bar e b‖) ≤</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">            inputDot (X (B e b slot)) e_coh * ((2 - Real.exp Δ) * ‖δ_bar e b‖) :=</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">          mul_le_mul_of_nonneg_right (hcoh _ hsU) (mul_nonneg (<span class="lk">by</span> linarith) hδp.le)</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">        <span class="lk">have</span> h2 : inputDot (X (B e b slot)) e_coh * ((2 - Real.exp Δ) * ‖δ_bar e b‖) ≤</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">            inputDot (X (B e b slot)) e_coh *</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">              (-(inner ℝ (u_hat e b) (firstLayerSens arch (θ e b) (X (B e b slot)) (Y (B e b slot))))) :=</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">          mul_le_mul_of_nonneg_left hlb (le_trans hβ.le (hcoh _ hsU))</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">        linarith</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">      <span class="lk">calc</span> (m_clean : ℝ) * (β_c * (2 - Real.exp Δ) * ‖δ_bar e b‖)</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">          ≤ (batchHits (B e b) U : ℝ) * (β_c * (2 - Real.exp Δ) * ‖δ_bar e b‖) :=</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">            mul_le_mul_of_nonneg_right (Nat.cast_le.mpr (hB_clean e b))</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">              (mul_nonneg (mul_nonneg hβ.le (<span class="lk">by</span> linarith)) hδp.le)</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">        _ = ∑ _slot ∈ Finset.univ.filter (<span class="lk">fun</span> slot : Fin m_b =&gt; B e b slot ∈ U),</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">              (β_c * (2 - Real.exp Δ) * ‖δ_bar e b‖) := <span class="lk">by</span></td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">            dsimp [batchHits]; rw [Finset.sum_const, nsmul_eq_mul]</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">        _ ≤ _ := Finset.sum_le_sum hslot</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">    rw [Finset.sum_neg_distrib] at hin</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">    linarith [mul_le_mul_of_nonneg_left hin (div_nonneg hη.le hm_pos.le)]</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">  <span class="lk">have</span> hden_lb_pos : 0 &lt; β_c * (2 - Real.exp Δ) * C_U := mul_pos (mul_pos hβ (sub_pos.mpr hΔ_lt)) hCU_pos</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">  <span class="lk">have</span> hden_pos : 0 &lt; W_coh := lt_of_lt_of_le hden_lb_pos hcoh_ge</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">  refine ⟨hden_pos, le_trans (le_trans (div_le_div_of_nonneg_right hpriv_le hden_pos.le)</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code">    (div_le_div_of_nonneg_left (le_trans (norm_nonneg _) hpriv_le) hden_lb_pos hcoh_ge)) (le_of_eq ?_)⟩</td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">  <span class="lk">have</span> hCU0 : C_U ≠ 0 := hCU_pos.ne&#x27;; <span class="lk">have</span> hβ0 : β_c ≠ 0 := hβ.ne&#x27;</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code">  <span class="lk">have</span> h20 : 2 - Real.exp Δ ≠ 0 := (sub_pos.mpr hΔ_lt).ne&#x27;; field_simp</td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code"> </td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code"><span class="lc">/-- **Master Theorem 15.8 (Fully Discharged Arbitrary-Depth Vanilla ReLU RR CE-SGD Ratio Law)** -/</span></td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code"><span class="lk">theorem</span> theorem_15_8_discharged_multilayer_rr_ratio</td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code">    (arch : MLPArch) (hC : arch.widths (Fin.last (arch.depth + 1)) = 2)</td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">    {n m_b K E : ℕ} (hm_b : 0 &lt; m_b) (hK : 0 &lt; K) (hE : 0 &lt; E)</td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">    (X : Fin n → Fin (arch.widths 0) → ℝ) (y o : Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code">    (hyo : o ≠ y) (Y : Fin n → Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code">    (U : Finset (Fin n)) (hY_pure : ∀ s ∈ U, Y s = y)</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">    {η r_star β_c Δ κ_ep : ℝ} (hη : 0 &lt; η) (hr : 0 &lt; r_star) (hβ : 0 &lt; β_c)</td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code">    (hΔ_nn : 0 ≤ Δ) (hΔ_lt : Real.exp Δ &lt; 2)</td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code">    (B : Fin E → Fin K → Fin m_b → Fin n) (θ : Fin E → Fin K → MLPParams arch)</td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code">    (hU_ne : U.Nonempty) (hB_in_U : ∀ e b slot, B e b slot ∈ U)</td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code">    (s_star : Fin n) (hs_in_U : s_star ∈ U)</td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">    (hRR_once : ∀ e : Fin E, ∑ b : Fin K, batchHits (B e b) {s_star} ≤ 1)</td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code">    (e_star e_coh : Fin (arch.widths 0) → ℝ)</td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code">    (hpriv : ∀ s : Fin n, inputDot (X s) e_star = <span class="lk">if</span> s = s_star <span class="lk">then</span> r_star <span class="lk">else</span> 0)</td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code">    (hcoh : ∀ s ∈ U, β_c ≤ inputDot (X s) e_coh)</td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code">    (gateMask : Fin E → Fin K → (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code">    (hmask : ∀ e b, ∀ s ∈ U, ∀ (k : Fin arch.depth) (r : Fin (arch.widths k.castSucc.succ)),</td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code">      arch.act.deriv (preAct arch (θ e b) (X s) k.castSucc r) = gateMask e b k r)</td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code">    (htrunk_ne : ∀ e b, firstLayerTrunkVec arch (θ e b) (gateMask e b) y ≠ 0)</td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code">    (hspread : ∀ e b, ∀ s ∈ U, ∀ s&#x27; ∈ U,</td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code">      |(forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code">          forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1)) o) -</td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code">       (forwardActs arch (θ e b) (X s&#x27;) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code">          forwardActs arch (θ e b) (X s&#x27;) (Fin.last (arch.depth + 1)) o)| ≤ Δ)</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">    (hκ_ep : ∀ e b₁ b₂,</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code">      <span class="lk">let</span> ω := <span class="lk">fun</span> b s =&gt; binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code">      <span class="lk">let</span> ω_bar := <span class="lk">fun</span> b =&gt; (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω b s</td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code">      ‖(-ω_bar b₁) • firstLayerTrunkVec arch (θ e b₁) (gateMask e b₁) y‖ ≤</td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">        κ_ep * ‖(-ω_bar b₂) • firstLayerTrunkVec arch (θ e b₂) (gateMask e b₂) y‖) :</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">    <span class="lk">let</span> ω := <span class="lk">fun</span> e b s =&gt; binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">    <span class="lk">let</span> ω_bar := <span class="lk">fun</span> e b =&gt; (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω e b s</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code">    <span class="lk">let</span> δ_bar := <span class="lk">fun</span> e b =&gt; (-ω_bar e b) • firstLayerTrunkVec arch (θ e b) (gateMask e b) y</td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code">    <span class="lk">let</span> u_hat := <span class="lk">fun</span> e b =&gt; (‖δ_bar e b‖⁻¹) • (-δ_bar e b)</td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code">    <span class="lk">let</span> Δ_priv := ∑ e : Fin E, ∑ b : Fin K, firstLayerStepAction arch X Y η (B e b) (θ e b) e_star</td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code">    <span class="lk">let</span> W_coh  := ∑ e : Fin E, ∑ b : Fin K,</td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code">      inner ℝ (u_hat e b) (firstLayerStepAction arch X Y η (B e b) (θ e b) e_coh)</td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code">    0 &lt; W_coh ∧ ‖Δ_priv‖ / W_coh ≤</td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code">      (κ_ep / ((K : ℝ) * (m_b : ℝ))) * (r_star / β_c) * (Real.exp Δ / (2 - Real.exp Δ)) := <span class="lk">by</span></td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code">  refine discharged_rr_ratio_core arch hC hm_b hm_b hK hE X y o hyo Y U hY_pure hη hr hβ hΔ_nn</td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code">    hΔ_lt (Real.exp_nonneg Δ) B θ hU_ne</td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code">    (<span class="lk">fun</span> e b =&gt; <span class="lk">by</span> dsimp [batchHits]; rw [Finset.filter_true_of_mem (<span class="lk">fun</span> slot _ =&gt; hB_in_U e b slot),</td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">      Finset.card_univ, Fintype.card_fin])</td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">    s_star hRR_once e_star e_coh hpriv hcoh</td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">    (<span class="lk">fun</span> e b slot hnot =&gt; absurd (hB_in_U e b slot) hnot) gateMask hmask htrunk_ne hspread</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">    (<span class="lk">fun</span> e b =&gt; <span class="lk">by</span></td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">      dsimp only; rw [hY_pure s_star hs_in_U]</td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">      <span class="lk">have</span> hD := (valley_relative_dispersion_le arch hC X y o hyo (θ e b) (gateMask e b) U hU_ne</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">        (hmask e b) hΔ_nn (hspread e b)).2 s_star hs_in_U</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code">      set δ := (-((U.card : ℝ)⁻¹ * ∑ s ∈ U,</td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code">        binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y)) •</td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code">        firstLayerTrunkVec arch (θ e b) (gateMask e b) y</td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code">      <span class="lk">have</span> htri := norm_add_le δ (firstLayerSens arch (θ e b) (X s_star) y - δ)</td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code">      rw [add_sub_cancel] at htri; linarith) hκ_ep</td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code"> </td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code"><span class="lk">lemma</span> binContrastDir_eq_neg_of_ne {C : ℕ} (hC : C = 2) {y₁ y₂ : Fin C} (hne : y₁ ≠ y₂) (c : Fin C) :</td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code">    binContrastDir y₁ c = -binContrastDir y₂ c := <span class="lk">by</span></td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code">  subst hC; fin_cases y₁ &lt;;&gt; fin_cases y₂ &lt;;&gt; fin_cases c &lt;;&gt; simp_all [binContrastDir]</td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code"> </td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code"><span class="lc">/-- Opposite binary labels negate the shared trunk vector, preserving `‖firstLayerTrunkVec‖`. -/</span></td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code"><span class="lk">lemma</span> norm_firstLayerTrunkVec_eq (arch : MLPArch)</td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code">    (hC : arch.widths (Fin.last (arch.depth + 1)) = 2) (θ : MLPParams arch)</td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code">    (gateMask : (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code">    (y₁ y₂ : Fin (arch.widths (Fin.last (arch.depth + 1)))) :</td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code">    ‖firstLayerTrunkVec arch θ gateMask y₁‖ = ‖firstLayerTrunkVec arch θ gateMask y₂‖ := <span class="lk">by</span></td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code">  by_cases heq : y₁ = y₂</td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code">  · rw [heq]</td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code">  · <span class="lk">have</span> hneg : ∀ (k : Fin (arch.depth + 1)) (r : Fin (arch.widths k.succ)),</td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code">        maskedTrunkBackprop arch θ gateMask y₁ k r = -maskedTrunkBackprop arch θ gateMask y₂ k r := <span class="lk">by</span></td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code">      intro k; refine Fin.reverseInduction (<span class="lk">fun</span> r =&gt; ?_) (<span class="lk">fun</span> j ih r =&gt; ?_) k</td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">      · dsimp [maskedTrunkBackprop]; rw [Fin.reverseInduction_last, Fin.reverseInduction_last]</td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">        exact binContrastDir_eq_neg_of_ne hC heq r</td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">      · dsimp [maskedTrunkBackprop]; rw [Fin.reverseInduction_castSucc, Fin.reverseInduction_castSucc]</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code">        <span class="lk">have</span> hs : ∑ o : Fin (arch.widths j.succ.succ), (θ j.succ).W o r * maskedTrunkBackprop arch θ gateMask y₁ j.succ o =</td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code">            -∑ o : Fin (arch.widths j.succ.succ), (θ j.succ).W o r * maskedTrunkBackprop arch θ gateMask y₂ j.succ o := <span class="lk">by</span></td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code">          rw [← Finset.sum_neg_distrib]; refine Finset.sum_congr rfl <span class="lk">fun</span> o _ =&gt; <span class="lk">by</span> rw [ih o]; ring</td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code">        change gateMask j r * ∑ o, (θ j.succ).W o r * maskedTrunkBackprop arch θ gateMask y₁ j.succ o =</td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code">          -(gateMask j r * ∑ o, (θ j.succ).W o r * maskedTrunkBackprop arch θ gateMask y₂ j.succ o)</td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code">        rw [hs]; ring</td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code">    <span class="lk">have</span> hv : firstLayerTrunkVec arch θ gateMask y₁ = -firstLayerTrunkVec arch θ gateMask y₂ := <span class="lk">by</span></td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">      ext r; simp only [firstLayerTrunkVec, WithLp.equiv_symm_apply, PiLp.neg_apply]; exact hneg 0 r</td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">    rw [hv, norm_neg]</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code"> </td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code"><span class="lc">/-- **Theorem 15.8b (Mislabeled / Arbitrary-Label Private Sample RR Ratio Law)**:</span></td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code"><span class="lc">Regardless of whether `Y s_star = y` or `Y s_star = o ≠ y` (mislabeled), `0 &lt; W_coh` and</span></td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code"><span class="lc">`‖Δ_priv‖ / W_coh ≤ (κ_ep / (ω_min * K * m_clean)) * (r_star / β_c) * (1 / (2 - exp Δ))`. -/</span></td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code"><span class="lk">theorem</span> theorem_15_8b_mislabeled_private_rr_ratio</td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">    (arch : MLPArch) (hC : arch.widths (Fin.last (arch.depth + 1)) = 2)</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">    {n m_b m_clean K E : ℕ} (hm_b : 0 &lt; m_b) (hm_clean : 0 &lt; m_clean) (hK : 0 &lt; K) (hE : 0 &lt; E)</td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">    (X : Fin n → Fin (arch.widths 0) → ℝ) (y o : Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">    (hyo : o ≠ y) (Y : Fin n → Fin (arch.widths (Fin.last (arch.depth + 1))))</td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">    (U : Finset (Fin n)) (hY_pure : ∀ s ∈ U, Y s = y)</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">    {η r_star β_c Δ ω_min κ_ep : ℝ} (hη : 0 &lt; η) (hr : 0 &lt; r_star) (hβ : 0 &lt; β_c)</td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">    (hΔ_nn : 0 ≤ Δ) (hΔ_lt : Real.exp Δ &lt; 2) (hω_min_pos : 0 &lt; ω_min)</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">    (B : Fin E → Fin K → Fin m_b → Fin n) (θ : Fin E → Fin K → MLPParams arch)</td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">    (hU_ne : U.Nonempty) (hB_clean : ∀ e b, m_clean ≤ batchHits (B e b) U)</td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">    (s_star : Fin n) (hRR_once : ∀ e : Fin E, ∑ b : Fin K, batchHits (B e b) {s_star} ≤ 1)</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">    (e_star e_coh : Fin (arch.widths 0) → ℝ)</td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">    (hpriv : ∀ s : Fin n, inputDot (X s) e_star = <span class="lk">if</span> s = s_star <span class="lk">then</span> r_star <span class="lk">else</span> 0)</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">    (hcoh : ∀ s ∈ U, β_c ≤ inputDot (X s) e_coh)</td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code">    (hcoh_out : ∀ s : Fin n, s ∉ U → inputDot (X s) e_coh = 0)</td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code">    (gateMask : Fin E → Fin K → (k : Fin arch.depth) → Fin (arch.widths k.castSucc.succ) → ℝ)</td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code">    (hmask : ∀ e b s, (s ∈ U ∨ s = s_star) →</td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code">      ∀ (k : Fin arch.depth) (r : Fin (arch.widths k.castSucc.succ)),</td></tr>
+<tr id="L496"><td class="ln"><a href="#L496">496</a></td><td class="code">        arch.act.deriv (preAct arch (θ e b) (X s) k.castSucc r) = gateMask e b k r)</td></tr>
+<tr id="L497"><td class="ln"><a href="#L497">497</a></td><td class="code">    (htrunk_ne : ∀ e b, firstLayerTrunkVec arch (θ e b) (gateMask e b) y ≠ 0)</td></tr>
+<tr id="L498"><td class="ln"><a href="#L498">498</a></td><td class="code">    (hspread : ∀ e b, ∀ s ∈ U, ∀ s&#x27; ∈ U,</td></tr>
+<tr id="L499"><td class="ln"><a href="#L499">499</a></td><td class="code">      |(forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L500"><td class="ln"><a href="#L500">500</a></td><td class="code">          forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1)) o) -</td></tr>
+<tr id="L501"><td class="ln"><a href="#L501">501</a></td><td class="code">       (forwardActs arch (θ e b) (X s&#x27;) (Fin.last (arch.depth + 1)) y -</td></tr>
+<tr id="L502"><td class="ln"><a href="#L502">502</a></td><td class="code">          forwardActs arch (θ e b) (X s&#x27;) (Fin.last (arch.depth + 1)) o)| ≤ Δ)</td></tr>
+<tr id="L503"><td class="ln"><a href="#L503">503</a></td><td class="code">    (hω_floor : ∀ e b, ω_min ≤ (U.card : ℝ)⁻¹ * ∑ s ∈ U,</td></tr>
+<tr id="L504"><td class="ln"><a href="#L504">504</a></td><td class="code">      binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y)</td></tr>
+<tr id="L505"><td class="ln"><a href="#L505">505</a></td><td class="code">    (hκ_ep : ∀ e b₁ b₂,</td></tr>
+<tr id="L506"><td class="ln"><a href="#L506">506</a></td><td class="code">      <span class="lk">let</span> ω := <span class="lk">fun</span> b s =&gt; binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L507"><td class="ln"><a href="#L507">507</a></td><td class="code">      <span class="lk">let</span> ω_bar := <span class="lk">fun</span> b =&gt; (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω b s</td></tr>
+<tr id="L508"><td class="ln"><a href="#L508">508</a></td><td class="code">      ‖(-ω_bar b₁) • firstLayerTrunkVec arch (θ e b₁) (gateMask e b₁) y‖ ≤</td></tr>
+<tr id="L509"><td class="ln"><a href="#L509">509</a></td><td class="code">        κ_ep * ‖(-ω_bar b₂) • firstLayerTrunkVec arch (θ e b₂) (gateMask e b₂) y‖) :</td></tr>
+<tr id="L510"><td class="ln"><a href="#L510">510</a></td><td class="code">    <span class="lk">let</span> ω := <span class="lk">fun</span> e b s =&gt; binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L511"><td class="ln"><a href="#L511">511</a></td><td class="code">    <span class="lk">let</span> ω_bar := <span class="lk">fun</span> e b =&gt; (U.card : ℝ)⁻¹ * ∑ s ∈ U, ω e b s</td></tr>
+<tr id="L512"><td class="ln"><a href="#L512">512</a></td><td class="code">    <span class="lk">let</span> δ_bar := <span class="lk">fun</span> e b =&gt; (-ω_bar e b) • firstLayerTrunkVec arch (θ e b) (gateMask e b) y</td></tr>
+<tr id="L513"><td class="ln"><a href="#L513">513</a></td><td class="code">    <span class="lk">let</span> u_hat := <span class="lk">fun</span> e b =&gt; (‖δ_bar e b‖⁻¹) • (-δ_bar e b)</td></tr>
+<tr id="L514"><td class="ln"><a href="#L514">514</a></td><td class="code">    <span class="lk">let</span> Δ_priv := ∑ e : Fin E, ∑ b : Fin K, firstLayerStepAction arch X Y η (B e b) (θ e b) e_star</td></tr>
+<tr id="L515"><td class="ln"><a href="#L515">515</a></td><td class="code">    <span class="lk">let</span> W_coh  := ∑ e : Fin E, ∑ b : Fin K,</td></tr>
+<tr id="L516"><td class="ln"><a href="#L516">516</a></td><td class="code">      inner ℝ (u_hat e b) (firstLayerStepAction arch X Y η (B e b) (θ e b) e_coh)</td></tr>
+<tr id="L517"><td class="ln"><a href="#L517">517</a></td><td class="code">    0 &lt; W_coh ∧ ‖Δ_priv‖ / W_coh ≤</td></tr>
+<tr id="L518"><td class="ln"><a href="#L518">518</a></td><td class="code">      (κ_ep / (ω_min * (K : ℝ) * (m_clean : ℝ))) * (r_star / β_c) * (1 / (2 - Real.exp Δ)) := <span class="lk">by</span></td></tr>
+<tr id="L519"><td class="ln"><a href="#L519">519</a></td><td class="code">  <span class="lk">have</span> hcore := discharged_rr_ratio_core arch hC hm_b hm_clean hK hE X y o hyo Y U hY_pure hη hr</td></tr>
+<tr id="L520"><td class="ln"><a href="#L520">520</a></td><td class="code">    hβ hΔ_nn hΔ_lt (inv_pos.mpr hω_min_pos).le B θ hU_ne hB_clean s_star hRR_once e_star e_coh</td></tr>
+<tr id="L521"><td class="ln"><a href="#L521">521</a></td><td class="code">    hpriv hcoh (<span class="lk">fun</span> e b slot hnot =&gt; hcoh_out (B e b slot) hnot) gateMask</td></tr>
+<tr id="L522"><td class="ln"><a href="#L522">522</a></td><td class="code">    (<span class="lk">fun</span> e b s hs =&gt; hmask e b s (Or.inl hs)) htrunk_ne hspread</td></tr>
+<tr id="L523"><td class="ln"><a href="#L523">523</a></td><td class="code">    (<span class="lk">fun</span> e b =&gt; <span class="lk">by</span></td></tr>
+<tr id="L524"><td class="ln"><a href="#L524">524</a></td><td class="code">      dsimp only</td></tr>
+<tr id="L525"><td class="ln"><a href="#L525">525</a></td><td class="code">      set ωb := (U.card : ℝ)⁻¹ * ∑ s ∈ U,</td></tr>
+<tr id="L526"><td class="ln"><a href="#L526">526</a></td><td class="code">        binResid (forwardActs arch (θ e b) (X s) (Fin.last (arch.depth + 1))) y</td></tr>
+<tr id="L527"><td class="ln"><a href="#L527">527</a></td><td class="code">      <span class="lk">have</span> hω_pos : 0 &lt; ωb := lt_of_lt_of_le hω_min_pos (hω_floor e b)</td></tr>
+<tr id="L528"><td class="ln"><a href="#L528">528</a></td><td class="code">      rw [firstLayerSens_eq_neg_binResid_smul_trunk arch hC (θ e b) (gateMask e b) (X s_star)</td></tr>
+<tr id="L529"><td class="ln"><a href="#L529">529</a></td><td class="code">        (Y s_star) (hmask e b s_star (Or.inr rfl)), norm_smul, Real.norm_eq_abs, abs_neg,</td></tr>
+<tr id="L530"><td class="ln"><a href="#L530">530</a></td><td class="code">        abs_of_pos (binResid_pos hC _ _),</td></tr>
+<tr id="L531"><td class="ln"><a href="#L531">531</a></td><td class="code">        norm_firstLayerTrunkVec_eq arch hC (θ e b) (gateMask e b) (Y s_star) y,</td></tr>
+<tr id="L532"><td class="ln"><a href="#L532">532</a></td><td class="code">        norm_smul, Real.norm_eq_abs, abs_neg, abs_of_pos hω_pos]</td></tr>
+<tr id="L533"><td class="ln"><a href="#L533">533</a></td><td class="code">      <span class="lk">calc</span> binResid (forwardActs arch (θ e b) (X s_star) (Fin.last (arch.depth + 1))) (Y s_star) *</td></tr>
+<tr id="L534"><td class="ln"><a href="#L534">534</a></td><td class="code">            ‖firstLayerTrunkVec arch (θ e b) (gateMask e b) y‖</td></tr>
+<tr id="L535"><td class="ln"><a href="#L535">535</a></td><td class="code">          ≤ 1 * ‖firstLayerTrunkVec arch (θ e b) (gateMask e b) y‖ :=</td></tr>
+<tr id="L536"><td class="ln"><a href="#L536">536</a></td><td class="code">            mul_le_mul_of_nonneg_right (binResid_le_one hC _ _) (norm_nonneg _)</td></tr>
+<tr id="L537"><td class="ln"><a href="#L537">537</a></td><td class="code">        _ = ωb⁻¹ * (ωb * ‖firstLayerTrunkVec arch (θ e b) (gateMask e b) y‖) := <span class="lk">by</span></td></tr>
+<tr id="L538"><td class="ln"><a href="#L538">538</a></td><td class="code">            rw [one_mul, inv_mul_cancel_left₀ hω_pos.ne&#x27;]</td></tr>
+<tr id="L539"><td class="ln"><a href="#L539">539</a></td><td class="code">        _ ≤ _ := mul_le_mul_of_nonneg_right (inv_anti₀ hω_min_pos (hω_floor e b)) (<span class="lk">by</span> positivity))</td></tr>
+<tr id="L540"><td class="ln"><a href="#L540">540</a></td><td class="code">    hκ_ep</td></tr>
+<tr id="L541"><td class="ln"><a href="#L541">541</a></td><td class="code">  refine ⟨hcore.1, le_trans hcore.2 (le_of_eq ?_)⟩</td></tr>
+<tr id="L542"><td class="ln"><a href="#L542">542</a></td><td class="code">  <span class="lk">have</span> hω0 : ω_min ≠ 0 := hω_min_pos.ne&#x27;; <span class="lk">have</span> h20 : 2 - Real.exp Δ ≠ 0 := (sub_pos.mpr hΔ_lt).ne&#x27;</td></tr>
+<tr id="L543"><td class="ln"><a href="#L543">543</a></td><td class="code">  field_simp</td></tr>
+<tr id="L544"><td class="ln"><a href="#L544">544</a></td><td class="code"> </td></tr>
+<tr id="L545"><td class="ln"><a href="#L545">545</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L546"><td class="ln"><a href="#L546">546</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L547"><td class="ln"><a href="#L547">547</a></td><td class="code"><span class="lk">end</span> Paper.MultilayerSGD.RatioDischarge</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

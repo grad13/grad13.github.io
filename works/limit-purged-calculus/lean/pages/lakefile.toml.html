@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lakefile.toml — Limit-Purged Calculus (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Limit-Purged Calculus</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Limit-Purged Calculus</h1>
+        <div class="paper-authors" style="margin:0;">6 Lean files &middot; 1,687 lines &middot; 72 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/limit-purged-calculus-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/lakefile.toml">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (12)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__ContagionAndSeparation.lean.html">Paper/ContagionAndSeparation.lean</a></li>
+          <li><a href="../pages/Paper__EmergentPhenomena.lean.html">Paper/EmergentPhenomena.lean</a></li>
+          <li><a href="../pages/Paper__HalfAdderHolonomy.lean.html">Paper/HalfAdderHolonomy.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/Paper__StructuralResolutions.lean.html">Paper/StructuralResolutions.lean</a></li>
+          <li><a class="active" href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__README.md.html">Paper/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">lakefile.toml</span>
+          <div class="code-meta">
+            <span>13 lines</span>
+            
+            <a href="../raw/lakefile.toml">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">name = &quot;Paper&quot;</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code">version = &quot;0.1.0&quot;</td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">defaultTargets = [&quot;Paper&quot;]</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"># Reuse the shared local Orbit package store Mathlib v4.35.0 checkout and builds.</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">packagesDir = &quot;/Users/takuo-h/.local/share/orbit/store/258e547bdcfef2775051ba1d1a21e0f2ae0440700139edbde902e4afe2980d0d/.lake/packages&quot;</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"> </td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code">[[require]]</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code">name = &quot;mathlib&quot;</td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code">scope = &quot;leanprover-community&quot;</td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code">rev = &quot;v4.35.0&quot;</td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"> </td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code">[[lean_lib]]</td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code">name = &quot;Paper&quot;</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

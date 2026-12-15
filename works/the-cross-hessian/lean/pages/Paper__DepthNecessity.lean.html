@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/DepthNecessity.lean — The Cross-Hessian (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to The Cross-Hessian</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>The Cross-Hessian</h1>
+        <div class="paper-authors" style="margin:0;">5 Lean files &middot; 883 lines &middot; 27 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/the-cross-hessian-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/DepthNecessity.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (11)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a class="active" href="../pages/Paper__DepthNecessity.lean.html">Paper/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__FeatureAndOrbitNoGo.lean.html">Paper/FeatureAndOrbitNoGo.lean</a></li>
+          <li><a href="../pages/Paper__HingePoincare.lean.html">Paper/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__README.md.html">Paper/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/DepthNecessity.lean</span>
+          <div class="code-meta">
+            <span>211 lines</span>
+            <span>2 decls</span>
+            <a href="../raw/Paper/DepthNecessity.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Pow.Deriv</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"> </td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"># Paper.DepthNecessity — Multiscale Hierarchies Demand Depth `L ≥ 3` (Section 4)</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">Formalizes Theorems 4.1 and 4.2:</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">1. **Shallow `L = 2` Leakage vs. Deep `L ≥ 3` Uniform `O(u_init)` Clamp</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">   (`theorem_4_1_shallow_leakage_vs_deep_clamp`)**:</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">   Mathlib `HasDerivAt` verification of `u&#x27; = c u` (`L = 2`) and `u&#x27; = c u^{p+1}` (`L = p + 2 ≥ 3`),</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   exact `L = 2` power-law leakage `Γ^ρ u_init^{1-ρ}`, and uniform `L ≥ 3` clamp</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   `u₁(t) ≤ u_init (1 - ρ)^{-1/p}`.</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">2. **Head-Block Compact-Support Spatial Gating &amp; Low-Rank Trunk Compression</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">   (`theorem_4_2_head_block_gating_compression`)**:</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">   Operator-norm contraction and strict joint compression factor `p_U (d_U / d) &lt; 1`</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">   on expected head-block Cross-Hessian Frobenius energy.</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"> </td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">namespace</span> Paper.DepthNecessity</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"> </td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lk">open</span> Real</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"> </td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">/-- **Theorem 4.1 (ODE-Verified Shallow `L=2` Leakage vs. Deep `L ≥ 3` Uniform `O(u_init)` Clamp)**:</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lc">Let `0 &lt; c₁ &lt; c₀`, `ρ := c₁ / c₀ ∈ (0, 1)`, `0 &lt; u_init &lt; Γ`, and `p := L - 2 ≥ 1`.</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lc">1. **Exact ODE verification (via Mathlib `HasDerivAt`)**:</span></td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lc">   - `u(t) = u_init * exp(c * t)` satisfies `u&#x27;(t) = c * u(t)` (`L = 2`).</span></td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">   - `u(t) = (u_init^(-p) - p * c * t)^(-1/p)` satisfies `u&#x27;(t) = c * u(t)^(p + 1)` (`L = p + 2 ≥ 3`).</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lc">2. **Shallow `L = 2` power-law leakage**: At `T₀ := (1/c₀) * log (Γ / u_init)`,</span></td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"><span class="lc">   `u_init * exp (c₀ * T₀) = Γ` and `u_init * exp (c₁ * T₀) = Γ ^ ρ * u_init ^ (1 - ρ)`.</span></td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"><span class="lc">3. **Deep `L ≥ 3` uniform `O(u_init)` clamp**: For all `t ≥ 0` with `p * c₀ * u_init ^ p * t &lt; 1`,</span></td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lc">   `0 &lt; (1 - ρ) * u_init ^ (-p) &lt; u_init ^ (-p) - p * c₁ * t` and</span></td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lc">   `(u_init ^ (-p) - p * c₁ * t) ^ (-(1 / p)) ≤ u_init * (1 - ρ) ^ (-(1 / p))`. -/</span></td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"><span class="lk">theorem</span> theorem_4_1_shallow_leakage_vs_deep_clamp</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">    (c0 c1 u_init Gamma p : ℝ)</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">    (hc1 : 0 &lt; c1) (hc01 : c1 &lt; c0) (hu : 0 &lt; u_init) (hG : u_init &lt; Gamma) (hp : 1 ≤ p) :</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    <span class="lk">let</span> rho := c1 / c0</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">    <span class="lk">let</span> T0 := (1 / c0) * Real.log (Gamma / u_init)</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">    (∀ c t : ℝ, HasDerivAt (<span class="lk">fun</span> s =&gt; u_init * Real.exp (c * s))</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">      (c * (u_init * Real.exp (c * t))) t) ∧</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    (∀ c t : ℝ, 0 &lt; u_init ^ (-p) - p * c * t →</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">      HasDerivAt (<span class="lk">fun</span> s =&gt; (u_init ^ (-p) - p * c * s) ^ (-(1 / p)))</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">        (c * ((u_init ^ (-p) - p * c * t) ^ (-(1 / p))) ^ (p + 1)) t) ∧</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">    (0 &lt; rho ∧ rho &lt; 1) ∧</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">    (u_init * Real.exp (c0 * T0) = Gamma ∧</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">      u_init * Real.exp (c1 * T0) = Gamma ^ rho * u_init ^ (1 - rho)) ∧</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    (∀ t : ℝ, 0 ≤ t → p * c0 * u_init ^ p * t &lt; 1 →</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">      0 &lt; (1 - rho) * u_init ^ (-p) ∧</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">      (1 - rho) * u_init ^ (-p) &lt; u_init ^ (-p) - p * c1 * t ∧</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">      (u_init ^ (-p) - p * c1 * t) ^ (-(1 / p)) ≤ u_init * (1 - rho) ^ (-(1 / p))) := <span class="lk">by</span></td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">  intro rho T0</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">  <span class="lk">have</span> hc0 : 0 &lt; c0 := lt_trans hc1 hc01</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">  <span class="lk">have</span> hGamma : 0 &lt; Gamma := lt_trans hu hG</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">  <span class="lk">have</span> hp_pos : 0 &lt; p := <span class="lk">by</span> linarith</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  <span class="lk">have</span> hp_ne : p ≠ 0 := ne_of_gt hp_pos</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  <span class="lk">have</span> hrho_pos : 0 &lt; rho := div_pos hc1 hc0</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">  <span class="lk">have</span> hrho_lt : rho &lt; 1 := (div_lt_one hc0).mpr hc01</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  <span class="lk">have</span> h1m_pos : 0 &lt; 1 - rho := <span class="lk">by</span> linarith</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">  refine ⟨?_, ?_, ⟨hrho_pos, hrho_lt⟩, ?_, ?_⟩</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">  · intro c t</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    <span class="lk">have</span> h1 : HasDerivAt (<span class="lk">fun</span> s =&gt; c * s) c t := <span class="lk">by</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">      simpa using (hasDerivAt_id t).const_mul c</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">    <span class="lk">have</span> h2 := (Real.hasDerivAt_exp (c * t)).comp t h1</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">    <span class="lk">have</span> h3 : HasDerivAt (<span class="lk">fun</span> s =&gt; u_init * Real.exp (c * s))</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">        (u_init * (Real.exp (c * t) * c)) t := h2.const_mul u_init</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    convert h3 using 1</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">    ring</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">  · intro c t hpos</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    <span class="lk">have</span> h1 : HasDerivAt (<span class="lk">fun</span> s =&gt; p * c * s) (p * c) t := <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">      simpa using (hasDerivAt_id t).const_mul (p * c)</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">    <span class="lk">have</span> hlin : HasDerivAt (<span class="lk">fun</span> s =&gt; u_init ^ (-p) - p * c * s) (0 - p * c) t :=</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">      (hasDerivAt_const t (u_init ^ (-p))).sub h1</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    <span class="lk">have</span> hpow := (Real.hasDerivAt_rpow_const (p := -(1 / p)) (Or.inl (ne_of_gt hpos))).comp t hlin</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">    <span class="lk">have</span> hpow&#x27; : HasDerivAt (<span class="lk">fun</span> s =&gt; (u_init ^ (-p) - p * c * s) ^ (-(1 / p)))</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">        (-(1 / p) * (u_init ^ (-p) - p * c * t) ^ (-(1 / p) - 1) * (0 - p * c)) t := hpow</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">    convert hpow&#x27; using 1</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    rw [← Real.rpow_mul (le_of_lt hpos)]</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">    <span class="lk">have</span> hexp : -(1 / p) * (p + 1) = -(1 / p) - 1 := <span class="lk">by</span> field_simp [hp_ne]; ring</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">    rw [hexp]</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">    field_simp [hp_ne]</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    ring</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">  · <span class="lk">have</span> hT0_c0 : c0 * T0 = Real.log (Gamma / u_init) := <span class="lk">by</span></td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">      dsimp [T0]; field_simp</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">    <span class="lk">have</span> hcoarse : u_init * Real.exp (c0 * T0) = Gamma := <span class="lk">by</span></td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">      rw [hT0_c0, Real.exp_log (div_pos hGamma hu)]</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">      field_simp</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">    <span class="lk">have</span> hT0_c1 : c1 * T0 = rho * Real.log (Gamma / u_init) := <span class="lk">by</span></td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">      dsimp [T0, rho]; field_simp</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    <span class="lk">have</span> hfine : u_init * Real.exp (c1 * T0) = Gamma ^ rho * u_init ^ (1 - rho) := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">      rw [hT0_c1, mul_comm rho _, ← Real.rpow_def_of_pos (div_pos hGamma hu)]</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">      rw [Real.div_rpow (le_of_lt hGamma) (le_of_lt hu)]</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">      <span class="lk">have</span> h1 : u_init * (Gamma ^ rho / u_init ^ rho) = Gamma ^ rho * (u_init / u_init ^ rho) := <span class="lk">by</span></td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">        ring</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">      rw [h1]</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">      congr 1</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">      rw [Real.rpow_sub hu, Real.rpow_one]</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">    exact ⟨hcoarse, hfine⟩</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">  · intro t ht hlt</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">    <span class="lk">have</span> hup : 0 &lt; u_init ^ p := Real.rpow_pos_of_pos hu p</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">    <span class="lk">have</span> huneg : 0 &lt; u_init ^ (-p) := Real.rpow_pos_of_pos hu (-p)</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">    <span class="lk">have</span> hprod : u_init ^ p * u_init ^ (-p) = 1 := <span class="lk">by</span></td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">      rw [← Real.rpow_add hu, add_neg_cancel, Real.rpow_zero]</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    <span class="lk">have</span> hpc0t : p * c0 * t &lt; u_init ^ (-p) := <span class="lk">by</span></td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">      <span class="lk">have</span> h1 : (p * c0 * u_init ^ p * t) * u_init ^ (-p) &lt; 1 * u_init ^ (-p) :=</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">        mul_lt_mul_of_pos_right hlt huneg</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">      <span class="lk">have</span> h2 : (p * c0 * u_init ^ p * t) * u_init ^ (-p) =</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">          p * c0 * t * (u_init ^ p * u_init ^ (-p)) := <span class="lk">by</span> ring</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">      rw [h2, hprod, mul_one, one_mul] at h1</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">      exact h1</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">    <span class="lk">have</span> hpc1t : p * c1 * t &lt; rho * u_init ^ (-p) := <span class="lk">by</span></td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">      <span class="lk">have</span> h1 : p * c1 * t = rho * (p * c0 * t) := <span class="lk">by</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">        dsimp [rho]; field_simp</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">      rw [h1]</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">      exact mul_lt_mul_of_pos_left hpc0t hrho_pos</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    <span class="lk">have</span> hpos_lhs : 0 &lt; (1 - rho) * u_init ^ (-p) := mul_pos h1m_pos huneg</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">    <span class="lk">have</span> hgt : (1 - rho) * u_init ^ (-p) &lt; u_init ^ (-p) - p * c1 * t := <span class="lk">by</span> linarith</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">    refine ⟨hpos_lhs, hgt, ?_⟩</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">    <span class="lk">have</span> hinv_le : (u_init ^ (-p) - p * c1 * t) ^ (-(1 / p)) ≤</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">        ((1 - rho) * u_init ^ (-p)) ^ (-(1 / p)) := <span class="lk">by</span></td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">      rw [Real.rpow_neg (<span class="lk">by</span> linarith), Real.rpow_neg (le_of_lt hpos_lhs)]</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">      <span class="lk">have</span> hpow_pos : 0 &lt; ((1 - rho) * u_init ^ (-p)) ^ (1 / p) :=</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">        Real.rpow_pos_of_pos hpos_lhs (1 / p)</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">      <span class="lk">have</span> hpow_le : ((1 - rho) * u_init ^ (-p)) ^ (1 / p) ≤</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">          (u_init ^ (-p) - p * c1 * t) ^ (1 / p) :=</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">        Real.rpow_le_rpow (le_of_lt hpos_lhs) (le_of_lt hgt) (<span class="lk">by</span> positivity)</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">      exact (inv_le_inv₀ (lt_of_lt_of_le hpow_pos hpow_le) hpow_pos).mpr hpow_le</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">    <span class="lk">have</span> hsimp : ((1 - rho) * u_init ^ (-p)) ^ (-(1 / p)) =</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">        u_init * (1 - rho) ^ (-(1 / p)) := <span class="lk">by</span></td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">      rw [Real.mul_rpow (le_of_lt h1m_pos) (le_of_lt huneg)]</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">      rw [← Real.rpow_mul (le_of_lt hu)]</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">      <span class="lk">have</span> hexp : (-p) * -(1 / p) = 1 := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">      rw [hexp, Real.rpow_one, mul_comm]</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">    linarith</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code"> </td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code"><span class="lc">/-- **Theorem 4.2 (Head-Block Compact-Support Spatial Gating &amp; Low-Rank Trunk Compression)**:</span></td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code"><span class="lc">For a composite network `Φ = g ∘ h` on ambient input space (`dim = d ≥ 2`) with rank-`d_U`</span></td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"><span class="lc">contractive spatially gated trunk (`1 ≤ d_U &lt; d`, `‖J_h i‖ ≤ 1` on `i ∈ U`, `J_h i = 0` on `i ∉ U`,</span></td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"><span class="lc">valley mass `p_U = ∑_{i ∈ U} p_i &lt; 1`) and head columns bounded by `M_head`:</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lc">expected head-block Frobenius energy obeys `≤ p_U (d_U / d) (d M_head²) &lt; d M_head²`. -/</span></td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lk">theorem</span> theorem_4_2_head_block_gating_compression</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">    {n : ℕ} {E_in E_out : Type*}</td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">    [NormedAddCommGroup E_in] [NormedSpace ℝ E_in]</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">    [NormedAddCommGroup E_out] [NormedSpace ℝ E_out]</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">    (d d_U : ℕ) (M_head : ℝ)</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    (U : Finset (Fin n)) (p : Fin n → ℝ)</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    (J_h : Fin n → E_in →L[ℝ] E_out)</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    (v : Fin n → Fin d_U → E_in)</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">    (hdU_pos : 1 ≤ d_U) (hdU_lt : d_U &lt; d) (hM : 0 &lt; M_head)</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">    (hp_nonneg : ∀ i, 0 ≤ p i)</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    (hJ_op : ∀ i ∈ U, ‖J_h i‖ ≤ 1)</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">    (hJ_supp : ∀ i ∉ U, J_h i = 0)</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">    (hv_bd : ∀ i k, ‖v i k‖ ≤ M_head)</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">    (hpU_lt : ∑ i ∈ U, p i &lt; 1) :</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">    <span class="lk">let</span> p_U := ∑ i ∈ U, p i</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">    <span class="lk">let</span> E_head_gated := ∑ i : Fin n, p i * ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">    <span class="lk">let</span> E_ambient := (d : ℝ) * M_head ^ 2</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">    (∀ i ∉ U, ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2 = 0) ∧</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">    (∀ i ∈ U, ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2 ≤ (d_U : ℝ) * M_head ^ 2) ∧</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    E_head_gated ≤ p_U * ((d_U : ℝ) / (d : ℝ)) * E_ambient ∧</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">    p_U * ((d_U : ℝ) / (d : ℝ)) * E_ambient &lt; E_ambient := <span class="lk">by</span></td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">  intro p_U E_head_gated E_ambient</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">  <span class="lk">have</span> hdU_r : (0 : ℝ) &lt; (d_U : ℝ) := <span class="lk">by</span> exact_mod_cast (<span class="lk">by</span> omega : 0 &lt; d_U)</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">  <span class="lk">have</span> hd_r : (d_U : ℝ) &lt; (d : ℝ) := <span class="lk">by</span> exact_mod_cast hdU_lt</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">  <span class="lk">have</span> hd_pos : (0 : ℝ) &lt; (d : ℝ) := lt_trans hdU_r hd_r</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">  <span class="lk">have</span> hM_sq : 0 &lt; M_head ^ 2 := sq_pos_of_pos hM</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">  <span class="lk">have</span> hpU_nonneg : 0 ≤ p_U := Finset.sum_nonneg <span class="lk">fun</span> i _ =&gt; hp_nonneg i</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">  <span class="lk">have</span> hzero : ∀ i ∉ U, ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2 = 0 := <span class="lk">by</span></td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">    intro i hi</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    refine Finset.sum_eq_zero <span class="lk">fun</span> k _ =&gt; ?_</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">    rw [hJ_supp i hi, zero_apply, norm_zero, sq, mul_zero]</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">  <span class="lk">have</span> hin : ∀ i ∈ U, ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2 ≤ (d_U : ℝ) * M_head ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">    intro i hi</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    <span class="lk">have</span> hle : ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2 ≤ ∑ _k : Fin d_U, M_head ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">      refine Finset.sum_le_sum <span class="lk">fun</span> k _ =&gt; ?_</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">      <span class="lk">have</span> h1 : ‖(J_h i) (v i k)‖ ≤ ‖J_h i‖ * ‖v i k‖ := (J_h i).le_opNorm (v i k)</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">      <span class="lk">have</span> h2 : ‖J_h i‖ * ‖v i k‖ ≤ 1 * M_head :=</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">        mul_le_mul (hJ_op i hi) (hv_bd i k) (norm_nonneg _) zero_le_one</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">      <span class="lk">have</span> h3 : ‖(J_h i) (v i k)‖ ≤ M_head := <span class="lk">by</span> linarith</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">      <span class="lk">have</span> h0 : 0 ≤ ‖(J_h i) (v i k)‖ := norm_nonneg _</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">      nlinarith</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul] at hle</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">    exact hle</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  <span class="lk">have</span> hgated_le : E_head_gated ≤ p_U * ((d_U : ℝ) * M_head ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">    dsimp [E_head_gated, p_U]</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">    rw [Finset.sum_mul]</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    <span class="lk">calc</span> ∑ i : Fin n, p i * ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">        = ∑ i ∈ U, p i * ∑ k : Fin d_U, ‖(J_h i) (v i k)‖ ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">          symm</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">          refine Finset.sum_subset (Finset.subset_univ U) <span class="lk">fun</span> i _ hi =&gt; ?_</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">          rw [hzero i hi, mul_zero]</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">      _ ≤ ∑ i ∈ U, p i * ((d_U : ℝ) * M_head ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">          refine Finset.sum_le_sum <span class="lk">fun</span> i hi =&gt; mul_le_mul_of_nonneg_left (hin i hi) (hp_nonneg i)</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">  <span class="lk">have</span> heq_fac : p_U * ((d_U : ℝ) * M_head ^ 2) = p_U * ((d_U : ℝ) / (d : ℝ)) * E_ambient := <span class="lk">by</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">    dsimp [E_ambient]; field_simp [ne_of_gt hd_pos]</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">  <span class="lk">have</span> hstrict : p_U * ((d_U : ℝ) / (d : ℝ)) * E_ambient &lt; E_ambient := <span class="lk">by</span></td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">    <span class="lk">have</span> hAmb_pos : 0 &lt; E_ambient := mul_pos hd_pos hM_sq</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">    <span class="lk">have</span> hrat_lt1 : (d_U : ℝ) / (d : ℝ) &lt; 1 := (div_lt_one hd_pos).mpr hd_r</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    <span class="lk">have</span> hrat_pos : 0 &lt; (d_U : ℝ) / (d : ℝ) := div_pos hdU_r hd_pos</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    <span class="lk">have</span> hprod_lt1 : p_U * ((d_U : ℝ) / (d : ℝ)) &lt; 1 := <span class="lk">by</span> nlinarith</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">    nlinarith</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">  exact ⟨hzero, hin, <span class="lk">by</span> linarith, hstrict⟩</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code"> </td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code"><span class="lk">end</span> Paper.DepthNecessity</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

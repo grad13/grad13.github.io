@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper.lean — The Cross-Hessian (Lean 4)</title>
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../">&larr; Back to The Cross-Hessian</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>The Cross-Hessian</h1>
+        <div class="paper-authors" style="margin:0;">5 Lean files &middot; 883 lines &middot; 27 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../lean/the-cross-hessian-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="raw/Paper.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (11)</div>
+        <ul class="tree-list">
+          <li><a class="active" href="pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="pages/Paper__DepthNecessity.lean.html">Paper/DepthNecessity.lean</a></li>
+          <li><a href="pages/Paper__FeatureAndOrbitNoGo.lean.html">Paper/FeatureAndOrbitNoGo.lean</a></li>
+          <li><a href="pages/Paper__HingePoincare.lean.html">Paper/HingePoincare.lean</a></li>
+          <li><a href="pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="pages/Paper__README.md.html">Paper/README.md</a></li>
+          <li><a href="pages/README.md.html">README.md</a></li>
+          <li><a href="pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper.lean</span>
+          <div class="code-meta">
+            <span>53 lines</span>
+            <span>9 decls</span>
+            <a href="raw/Paper.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Paper.HingePoincare</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">public <span class="lk">import</span> Paper.FeatureAndOrbitNoGo</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">public <span class="lk">import</span> Paper.DepthNecessity</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"> </td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"># The Cross-Hessian — Standalone Lean 4 Formalization</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">Entrypoint umbrella for *The Cross-Hessian: Data Laplacians and Diagonal Blindness*.</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">All modules compile with zero `sorry`, zero warnings, and standard Lean axioms only</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">(`propext`, `Classical.choice`, `Quot.sound`), matching Table 2 in Appendix A 1:1.</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"> </td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lk">namespace</span> Paper</td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"> </td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"> </td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc">-- Section 2: The Cross-Hessian Hinge</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">abbrev</span> theorem_2_1_poincare_cross_hessian_bound :=</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code">  @Paper.HingePoincare.theorem_2_1a_poincare_cross_hessian_bound</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">abbrev</span> theorem_2_1_psd_range_containment :=</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">  @Paper.HingePoincare.theorem_2_1b_psd_range_containment</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"> </td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">abbrev</span> theorem_2_1_block_kron_schur :=</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code">  @Paper.HingePoincare.theorem_2_1c_block_kron_schur</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"> </td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lc">-- Section 3: Filtering Models at a Single Scale</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">abbrev</span> theorem_3_1_linear_fixed_kernel_nogo :=</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">  @Paper.FeatureAndOrbitNoGo.theorem_3_1_linear_fixed_kernel_nogo</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"> </td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">abbrev</span> proposition_3_2_disjoint_partition_tradeoff :=</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">  @Paper.FeatureAndOrbitNoGo.proposition_3_2_disjoint_partition_tradeoff</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"> </td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lk">abbrev</span> theorem_3_3_macro_orbit_equivariance :=</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">  @Paper.FeatureAndOrbitNoGo.theorem_3_3_macro_orbit_equivariance</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"> </td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lc">-- Section 4: Multiscale Hierarchies Demand Depth L &gt;= 3</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"><span class="lk">abbrev</span> theorem_4_1_shallow_leakage_vs_deep_clamp :=</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">  @Paper.DepthNecessity.theorem_4_1_shallow_leakage_vs_deep_clamp</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code"> </td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"><span class="lk">abbrev</span> theorem_4_2_head_block_gating_compression :=</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">  @Paper.DepthNecessity.theorem_4_2_head_block_gating_compression</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"> </td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"><span class="lc">-- Section 5: Diagonal Blindness at Depth L &gt;= 3</span></td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code"><span class="lk">abbrev</span> theorem_5_1_diagonal_blindness_and_joint_schur :=</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">  @Paper.HingePoincare.theorem_5_1_diagonal_blindness_and_joint_schur</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"> </td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"><span class="lk">end</span> Paper</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

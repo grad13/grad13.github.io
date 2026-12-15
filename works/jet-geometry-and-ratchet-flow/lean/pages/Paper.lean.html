@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a class="active" href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper.lean</span>
+          <div class="code-meta">
+            <span>90 lines</span>
+            <span>0 decls</span>
+            <a href="../raw/Paper.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Paper.Ch0JetAlgebra</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">public <span class="lk">import</span> Paper.Ch0JetDynamics</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">public <span class="lk">import</span> Paper.Ch2MetricJetCoupling</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code">public <span class="lk">import</span> Paper.Ch2ThirdJetCascade</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code">public <span class="lk">import</span> Paper.Ch1DualPlancherel</td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code">public <span class="lk">import</span> Paper.Ch2JetWavelets</td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code">public <span class="lk">import</span> Paper.Ch3Uncertainty</td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code">public <span class="lk">import</span> Paper.Ch3RedundantEnergy</td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code">public <span class="lk">import</span> Paper.Ch4SpectralFilter</td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code">public <span class="lk">import</span> Paper.Ch5PeriodicElements</td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code">public <span class="lk">import</span> Paper.Ch6FlatMinima</td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code">public <span class="lk">import</span> Paper.Ch7HighDimPackets</td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code">public <span class="lk">import</span> Paper.Ch8FaberSchauderScaling</td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code">public <span class="lk">import</span> Paper.Ch10DataDAGBundling</td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code">public <span class="lk">import</span> Paper.Ch11DiscreteUpgrades</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code">public <span class="lk">import</span> Paper.Ch12DiscreteSeparation</td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code">public <span class="lk">import</span> Paper.Ch13EmergentLimitPurged</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code">public <span class="lk">import</span> Paper.Ch14StructuralResolutions</td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code">public <span class="lk">import</span> Paper.JetFiltration.SingularFiltration</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code">public <span class="lk">import</span> Paper.JetFiltration.PitchforkNormalForm</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code">public <span class="lk">import</span> Paper.JetFiltration.InfoGeo</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code">public <span class="lk">import</span> Paper.HingeOptimize.HingeShared</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">public <span class="lk">import</span> Paper.HingeOptimize.HingePoincare</td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code">public <span class="lk">import</span> Paper.HingeOptimize.OrbitEquivarianceNoGo</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code">public <span class="lk">import</span> Paper.HingeOptimize.DepthNecessity</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code">public <span class="lk">import</span> Paper.HingeOptimize.MultilayerDepthCeiling</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code">public <span class="lk">import</span> Paper.HingeOptimize.FeedbackAlignmentTransition</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.VanillaModel</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.MultilayerRatioLaw</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.RatioDischarge</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.MultilayerJetBundle</td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.MarginLockStep</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">public <span class="lk">import</span> Paper.MultilayerSGD.BatchNormGaugePinning</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.TanhNonlinearityFloor</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.TanhTwoJetOriginBonus</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.AntiLazyBoost</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.RatchetMetric</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.UniversalTwoJetSecant</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">public <span class="lk">import</span> Paper.AntiLazy.NonGronwallLOO</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">public <span class="lk">import</span> Paper.RatchetFlow.GeneralDimCocycle</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">public <span class="lk">import</span> Paper.RatchetFlow.MatrixAMGMFloor</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">public <span class="lk">import</span> Paper.RatchetFlow.LorentzBoostBalance</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">public <span class="lk">import</span> Paper.RatchetFlow.CocycleRankHandoff</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">public <span class="lk">import</span> Paper.RatchetFlow.TanhKurtosisPinching</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">public <span class="lk">import</span> Paper.JetRelativity.DiscreteADMFoliation</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">public <span class="lk">import</span> Paper.JetRelativity.DiscreteRaychaudhuri</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">public <span class="lk">import</span> Paper.JetRelativity.TrappedSurfaceHorizon</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">public <span class="lk">import</span> Paper.JetRelativity.MemorizationEventHorizon</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">public <span class="lk">import</span> Paper.JetRelativity.DiscreteRicciWeyl</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">public <span class="lk">import</span> Paper.JetRelativity.CoherentPrivateMetricSplit</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code"> </td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"><span class="lc"># Paper — Jet Geometry and Ratchet Flow (Standalone Lean 4 Package, 51 Modules)</span></td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"><span class="lc">Self-contained Lean 4 (`v4.35.0`) formalization depending solely on Mathlib `v4.35.0`</span></td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"><span class="lc">(`0` `sorry`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only):</span></td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lc">- `Paper.Shared`: activation derivatives (`relu`, `Real.tanh`), CE Fisher attenuation,</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code"><span class="lc">  plain SGD steps &amp; commutators, Cancellation-Copy tension (`ccTension`), and orthogonal</span></td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code"><span class="lc">  subspace band projections (`bandProj`, Parseval &amp; orthogonality).</span></td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code"><span class="lc">- `Paper.Ch1DualPlancherel`: Pillar 1 — Exact Dual Kronecker–Laplacian Plancherel Identity,</span></td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code"><span class="lc">  symmetry selection rules, and two-sided Littlewood–Paley tight-frame equivalences.</span></td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code"><span class="lc">- `Paper.Ch2JetWavelets`: Pillar 2 — First-Order Symmetric Vanishing Theorem, quartic</span></td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code"><span class="lc">  `O(‖Π_s θ‖⁴)` squared truncation accuracy (+ non-symmetric converse), `Real.tanh`</span></td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code"><span class="lc">  second-jet differential mother wavelets, and `relu` ramp &amp; hat wavelets.</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code"><span class="lc">- `Paper.Ch3Uncertainty`: Pillar 3 — Universal Lipschitz and smooth Heisenberg excess-tension</span></td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code"><span class="lc">  uncertainty principles, neural Bernstein–Dirichlet gate, and 2-unit dipole tightness witness.</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code"><span class="lc">- `Paper.Ch4SpectralFilter`: Pillar 4 — Four-Quadrant Dual-Frequency `(s, r)` Filter Law</span></td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code"><span class="lc">  and 2D Spectrogram Propagation Dichotomy (diagonal staircase vs. memorization corner).</span></td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code"><span class="lc">- `Paper.Ch10DataDAGBundling`: Chapter 10 — Tree-like Data DAGs, Continuous Laplacian</span></td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code"><span class="lc">  Representation, Near-Leaf Label Bundling Quotient Dirichlet Form, SSL vs. Supervised</span></td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code"><span class="lc">  Transfer Error, Augmentation Commutation, and Concrete 4-Leaf Binary Tree Witness.</span></td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code"><span class="lc">- `Paper.Ch11DiscreteUpgrades`: Chapter 5 — Finite-Step Discrete Metric Evolution &amp; 1-Step EoS,</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code"><span class="lc">  Finite-Step Discrete Bregman Part A/B Information Geometry, and Discrete Graph-DAG Uncertainty.</span></td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code"><span class="lc">- `Paper.Ch12DiscreteSeparation`: Chapter 5 — The Three Laws of Contagion of Infinity,</span></td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code"><span class="lc">  Signed-Polarity Cycle Holonomy, 1-Bit Dyadic Synthesis, and Discrete–Continuous Separation.</span></td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code"><span class="lc">- `Paper.Ch13EmergentLimitPurged`: Chapter 5 — Emergent Finite-Only Phenomena of Limit-Purged</span></td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code"><span class="lc">  Calculus: Discrete Lévy Area / Epoch Permutation Holonomy and Finite-Step ReLU Kink-Crossing</span></td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code"><span class="lc">  Secant Gate &amp; Hat Switching Carry.</span></td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code"><span class="lc">- `Paper.AntiLazy.*` (6 modules), `Paper.RatchetFlow.*` (5 modules), &amp; `Paper.JetRelativity.*`</span></td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code"><span class="lc">  (6 modules): Chapter 14 — Box-free `tanh` cubic-rational &amp; origin-bonus 2-jet floors, AM–GM</span></td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code"><span class="lc">  self-boosting, `2×2` and arbitrary-rank `r = C - 1` Ratchet Metric Flow cocycle, Grassmannian</span></td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code"><span class="lc">  alignment `ρ_align`, PSD Matrix AM–GM floor, signature-`(r,r)` boost balance, two-stage</span></td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code"><span class="lc">  rank-birth handoff, `tanh` `L^{2p}`/IPR pinching, horizon-free Gauss–Newton Leave-One-Out</span></td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code"><span class="lc">  stability, discrete ADM 3+1 Borel foliation, discrete Raychaudhuri kinematics &amp; Riccati/dyadic</span></td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code"><span class="lc">  arrival times, bilateral anti-trapped cones &amp; denominator-`C` memorization horizons, and</span></td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code"><span class="lc">  orthogonal coherent–private Ricci–Weyl curvature decomposition.</span></td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code"><span class="lc">-/</span></td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

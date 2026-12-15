@@ -4,180 +4,129 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Takuo Hamaguchi — Independent Researcher</title>
-  <meta name="description" content="Takuo Hamaguchi — Independent Researcher in Deep Learning Theory and Formal Verification (Lean 4). Author of Why Does Deep Learning Generalize? Coherent Fitting.">
-  <style>
-    :root {
-      --bg: #faf9f6;
-      --surface: #ffffff;
-      --text: #1c1b18;
-      --muted: #5c5850;
-      --border: #e6e2d8;
-      --accent: #1f4e79;
-      --accent-hover: #143656;
-      --pill-bg: #f1eee7;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.68;
-      -webkit-font-smoothing: antialiased;
-    }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 4.5rem 1.5rem 4rem;
-    }
-    header {
-      margin-bottom: 2.75rem;
-      padding-bottom: 1.75rem;
-      border-bottom: 1px solid var(--border);
-    }
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 2.1rem;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-      margin: 0 0 0.35rem;
-      line-height: 1.2;
-    }
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      margin: 0 0 1rem;
-    }
-    .meta-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.25rem;
-      font-size: 0.92rem;
-    }
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
-      color: var(--accent-hover);
-      text-decoration: underline;
-    }
-    section {
-      margin-bottom: 2.5rem;
-    }
-    h2 {
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin: 0 0 1rem;
-      font-weight: 600;
-    }
-    p {
-      margin: 0 0 0.9rem;
-    }
-    .paper {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.35rem 1.5rem;
-      margin-bottom: 1rem;
-    }
-    .paper.featured {
-      border-color: var(--accent);
-    }
-    .paper-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.15rem;
-      font-weight: 600;
-      margin: 0 0 0.35rem;
-      line-height: 1.35;
-    }
-    .paper-authors {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin: 0 0 0.65rem;
-    }
-    .paper-desc {
-      font-size: 0.95rem;
-      margin: 0 0 0.9rem;
-    }
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-    .pill {
-      display: inline-block;
-      font-size: 0.84rem;
-      font-weight: 500;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      background: var(--pill-bg);
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .pill:hover {
-      text-decoration: none;
-      filter: brightness(0.95);
-    }
-    footer {
-      margin-top: 3.5rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-  </style>
+  <meta name="description" content="Takuo Hamaguchi — Independent Researcher in Deep Learning Theory and Formal Verification (Lean 4). Author of Jet Geometry and Ratchet Flow, The Cross-Hessian, Jet Geometry, Limit-Purged Calculus, and Coherent Fitting.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header>
       <h1>Takuo Hamaguchi</h1>
-      <p class="subtitle">Independent Researcher · Deep Learning Theory &amp; Formal Verification</p>
+      <p class="subtitle">Independent Researcher &middot; Deep Learning Theory &amp; Formal Verification</p>
       <div class="meta-links">
         <a href="mailto:takuo-hamaguchi@proof-mining.ai">takuo-hamaguchi@proof-mining.ai</a>
         <a href="https://github.com/grad13">GitHub</a>
         <a href="https://arxiv.org/search/?searchtype=author&amp;query=Hamaguchi%2C+T">arXiv</a>
+        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hamaguchi%2C%20Takuo%22">Zenodo</a>
       </div>
     </header>
 
+    <div class="lead">
+      My research develops a finite-step, finite-width mathematical theory of deep learning—identifying <strong>where neural networks live</strong> (singular fibers and Jet Geometry) and <strong>how stochastic gradient descent acts on them</strong> (Ratchet Flow, Cross-Hessian coupling, and Coherent Fitting)—with every core theorem machine-checked in Lean&nbsp;4 (<code>0 sorry</code>).
+    </div>
+
     <section>
-      <h2>Preprints &amp; Publications</h2>
+      <h2>Monograph</h2>
+      <ul class="work-list">
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="works/jet-geometry-and-ratchet-flow/">Jet Geometry and Ratchet Flow: The Native Geometry and Generalized Lorentzian Dynamics of Neural Networks</a>
+            <span class="work-tag accent">Monograph &middot; 2026</span>
+          </div>
+          <p class="work-summary">Unified 18-chapter monograph combining Limit-Purged Calculus, Jet Geometry, The Cross-Hessian, and Ratchet Flow &middot; 58 Lean&nbsp;4 modules (1,268 decls, <code>0 sorry</code>).</p>
+          <div class="work-actions">
+            <a href="works/jet-geometry-and-ratchet-flow/">Details &rarr;</a>
+            <a href="papers/jet-geometry-and-ratchet-flow.pdf">Monograph PDF</a>
+            <a href="papers/jet-geometry-and-ratchet-flow-lean.pdf">Lean 4 Correspondence</a>
+            <a href="works/jet-geometry-and-ratchet-flow/lean/">Browse Lean 4</a>
+            <a href="lean/jet-geometry-and-ratchet-flow-lean4.zip">Lean 4 (ZIP)</a>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-      <article class="paper featured">
-        <div class="paper-title">Why Does Deep Learning Generalize? Coherent Fitting</div>
-        <div class="paper-authors"><strong>Takuo Hamaguchi</strong> · 2026 (arXiv:2612.13660, cs.LG)</div>
-        <p class="paper-desc">
-          A direct proof answering <em>"Understanding deep learning requires rethinking generalization"</em> in the practical setting, with the algebraic, variational, and discrete-dynamical core machine-checked in Lean&nbsp;4 (<code>0 sorry</code>).
-        </p>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2612.13660">arXiv:2612.13660</a>
-          <a class="pill" href="https://grad13.github.io/coherent-fitting/">Walkthrough Site</a>
-          <a class="pill" href="https://github.com/grad13/coherent-fitting/blob/main/paper/main.pdf">Paper PDF</a>
-          <a class="pill" href="https://github.com/grad13/coherent-fitting">GitHub &amp; Lean 4</a>
-          <a class="pill" href="https://github.com/grad13/coherent-fitting/tree/main/experiments">Reproducible Colab</a>
-        </div>
-      </article>
+    <section>
+      <h2>Foundational Preprints (2026)</h2>
+      <ul class="work-list">
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="works/the-cross-hessian/">The Cross-Hessian: Data Laplacians and Diagonal Blindness</a>
+            <span class="work-tag">Zenodo &middot; 2026</span>
+          </div>
+          <p class="work-summary">Poincar&eacute;&ndash;Cross-Hessian master bound on within-valley gradient variance and Diagonal Blindness across ReLU/tanh networks (Lean&nbsp;4, <code>0 sorry</code>).</p>
+          <div class="work-actions">
+            <a href="works/the-cross-hessian/">Details &rarr;</a>
+            <a href="papers/the-cross-hessian.pdf">PDF</a>
+            <a href="works/the-cross-hessian/lean/">Browse Lean 4</a>
+            <a href="lean/the-cross-hessian-lean4.zip">Lean 4 (ZIP)</a>
+            <a href="https://doi.org/10.5281/zenodo.25168730">DOI</a>
+          </div>
+        </li>
 
-      <article class="paper">
-        <div class="paper-title">Minimum Sharpness: Scale-Invariant Parameter-Robustness of Neural Networks</div>
-        <div class="paper-authors">Hikaru Ibayashi, <strong>Takuo Hamaguchi</strong>, Masaaki Imaizumi · ICML 2021 Workshop on Theoretic Foundation, Criticism, and Application Trend of Explainable AI</div>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2106.12612">arXiv:2106.12612</a>
-        </div>
-      </article>
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="works/jet-geometry/">Jet Geometry: Where Manifold Theory Goes Blind and Neural Networks Live</a>
+            <span class="work-tag">Zenodo &middot; 2026</span>
+          </div>
+          <p class="work-summary">Jet Geometry on singular fibers, the Metric Birth Theorem, and Amari's dualistic geometry without blow-ups (Lean&nbsp;4, <code>0 sorry</code>).</p>
+          <div class="work-actions">
+            <a href="works/jet-geometry/">Details &rarr;</a>
+            <a href="papers/jet-geometry.pdf">PDF</a>
+            <a href="works/jet-geometry/lean/">Browse Lean 4</a>
+            <a href="lean/jet-geometry-lean4.zip">Lean 4 (ZIP)</a>
+            <a href="https://doi.org/10.5281/zenodo.25168580">DOI</a>
+          </div>
+        </li>
 
-      <article class="paper">
-        <div class="paper-title">Knowledge Transfer for Out-of-Knowledge-Base Entities: A Graph Neural Network Approach</div>
-        <div class="paper-authors"><strong>Takuo Hamaguchi</strong>, Hidekazu Oiwa, Masashi Shimbo, Yuji Matsumoto · IJCAI 2017</div>
-        <div class="pills">
-          <a class="pill" href="https://doi.org/10.24963/ijcai.2017/250">IJCAI 2017</a>
-          <a class="pill" href="https://arxiv.org/abs/1706.05674">arXiv:1706.05674</a>
-          <a class="pill" href="https://github.com/takuo-h/GNN-for-OOKB">Code</a>
-        </div>
-      </article>
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="works/limit-purged-calculus/">Limit-Purged Calculus: Non-Vacuous Bounds and Discrete Holonomy</a>
+            <span class="work-tag">Zenodo &middot; Video</span>
+          </div>
+          <p class="work-summary">Contagion of Infinity, smoothness-free Discrete Holonomy, and non-vacuous <em>O</em>(1) finite-step bounds (Lean&nbsp;4, <code>0 sorry</code>) with 1080p overview video.</p>
+          <div class="work-actions">
+            <a href="works/limit-purged-calculus/">Details &amp; Video &rarr;</a>
+            <a href="papers/limit-purged-calculus.pdf">PDF</a>
+            <a href="works/limit-purged-calculus/lean/">Browse Lean 4</a>
+            <a href="lean/limit-purged-calculus-lean4.zip">Lean 4 (ZIP)</a>
+            <a href="https://doi.org/10.5281/zenodo.25168387">DOI</a>
+          </div>
+        </li>
+
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="https://grad13.github.io/coherent-fitting/">Why Does Deep Learning Generalize? Coherent Fitting</a>
+            <span class="work-tag">arXiv &middot; 2026</span>
+          </div>
+          <p class="work-summary">Direct proof of why finite-step SGD learns generalizable structure before memorizing noise, machine-checked in Lean&nbsp;4 (<code>0 sorry</code>).</p>
+          <div class="work-actions">
+            <a href="https://grad13.github.io/coherent-fitting/">Walkthrough Site &rarr;</a>
+            <a href="https://github.com/grad13/coherent-fitting/blob/main/paper/main.pdf">PDF</a>
+            <a href="https://arxiv.org/abs/2612.13660">arXiv:2612.13660</a>
+            <a href="https://github.com/grad13/coherent-fitting">GitHub</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Earlier Publications</h2>
+      <ul class="work-list">
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="https://arxiv.org/abs/2106.12612">Minimum Sharpness: Scale-Invariant Parameter-Robustness of Neural Networks</a>
+            <span class="work-tag">ICML 2021 W</span>
+          </div>
+          <p class="work-summary">Hikaru Ibayashi, <strong>Takuo Hamaguchi</strong>, Masaaki Imaizumi &middot; ICML 2021 Workshop on Explainable AI.</p>
+        </li>
+
+        <li class="work-item">
+          <div class="work-row">
+            <a class="work-link" href="https://doi.org/10.24963/ijcai.2017/250">Knowledge Transfer for Out-of-Knowledge-Base Entities: A Graph Neural Network Approach</a>
+            <span class="work-tag">IJCAI 2017</span>
+          </div>
+          <p class="work-summary"><strong>Takuo Hamaguchi</strong>, Hidekazu Oiwa, Masashi Shimbo, Yuji Matsumoto &middot; <a href="https://arxiv.org/abs/1706.05674">arXiv:1706.05674</a> &middot; <a href="https://github.com/takuo-h/GNN-for-OOKB">Code</a></p>
+        </li>
+      </ul>
     </section>
 
     <footer>

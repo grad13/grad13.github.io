@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/JetRelativity/DiscreteRaychaudhuri.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/JetRelativity/DiscreteRaychaudhuri.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a class="active" href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/JetRelativity/DiscreteRaychaudhuri.lean</span>
+          <div class="code-meta">
+            <span>529 lines</span>
+            <span>25 decls</span>
+            <a href="../raw/Paper/JetRelativity/DiscreteRaychaudhuri.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.Matrix.PosDef</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.Matrix.Spectrum</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.MeanInequalities</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code">public <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Log.Base</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code">public <span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"> </td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc"># Paper.JetRelativity.DiscreteRaychaudhuri — Discrete Raychaudhuri Kinematics &amp; Focusing Laws</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">Standalone pure-Mathlib Lean 4 (`v4.35.0`) formalization at full finite generality</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">(arbitrary rank `r`, width `m`, zero MVT / zero Taylor / `0-P10`, `0 sorry`, standard 3 axioms):</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">- `L1`–`L2`: `velocity_pythagoras_and_sq_trace`, `rank2_det_add_one_kinematic_split`</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">- `L3`–`L4`: `sym_posSemidef_det_rpow_le_sub_shear_sq`, `skew_add_one_det_sq_ge_one_add_frobSq`</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">- `L5a`–`L5c`: `discrete_riccati_focusing_arrival`, `discrete_riccati_multiplicative_arrival`,</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">  `discrete_superlinear_unlocking_time`</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">- `L6`–`L7`: `two_step_forward_backward_tidal_identity`, `volume_radius_second_diff_identity`</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"> </td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lk">namespace</span> Paper.JetRelativity.DiscreteRaychaudhuri</td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"> </td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">open</span> Matrix</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lk">open</span> scoped BigOperators Matrix</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"> </td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">/-- Symmetric part `(A + Aᵀ) / 2`. -/</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">def</span> symPart {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) : Matrix (Fin r) (Fin r) ℝ :=</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">  (1 / 2 : ℝ) • (A + Aᵀ)</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"> </td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">/-- Skew-symmetric vorticity part `(A - Aᵀ) / 2`. -/</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">def</span> skewPart {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) : Matrix (Fin r) (Fin r) ℝ :=</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">  (1 / 2 : ℝ) • (A - Aᵀ)</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"> </td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"><span class="lc">/-- Traceless symmetric shear tensor `symPart A - (Tr A / r) I`. -/</span></td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lk">def</span> symShear {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) : Matrix (Fin r) (Fin r) ℝ :=</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">  symPart A - (A.trace / (r : ℝ)) • (1 : Matrix (Fin r) (Fin r) ℝ)</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"> </td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"><span class="lc">/-- Frobenius norm squared `Tr(Aᵀ A)`. -/</span></td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code"><span class="lk">def</span> frobSq {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) : ℝ :=</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  (Aᵀ * A).trace</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"> </td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"><span class="lc">/-! ## Section 1 — Optical Kinematics &amp; Determinant Sign-Split (`L1`–`L4`) -/</span></td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code"> </td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> symPart_transpose {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">    (symPart A)ᵀ = symPart A := <span class="lk">by</span></td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">  simp [symPart, Matrix.transpose_smul, Matrix.transpose_add, add_comm]</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"> </td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> skewPart_transpose {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    (skewPart A)ᵀ = -skewPart A := <span class="lk">by</span></td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">  ext i j; simp [skewPart]; ring</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code"> </td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> trace_transpose_mul_self {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">    (Aᵀ * Aᵀ).trace = (A * A).trace ∧ (A * Aᵀ).trace = frobSq A :=</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">  ⟨<span class="lk">by</span> rw [← Matrix.transpose_mul, Matrix.trace_transpose], Matrix.trace_mul_comm A Aᵀ⟩</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"> </td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> frobSq_symPart {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">    frobSq (symPart A) = (1 / 2 : ℝ) * frobSq A + (1 / 2 : ℝ) * (A * A).trace := <span class="lk">by</span></td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  <span class="lk">have</span> hmul : (symPart A)ᵀ * symPart A =</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">      (1 / 4 : ℝ) • (A * A + A * Aᵀ + Aᵀ * A + Aᵀ * Aᵀ) := <span class="lk">by</span></td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">    rw [symPart_transpose]; dsimp [symPart]</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">    rw [Matrix.smul_mul, Matrix.mul_smul, smul_smul]</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    congr 1</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    · norm_num</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">    · rw [Matrix.add_mul, Matrix.mul_add, Matrix.mul_add]; abel</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">  obtain ⟨h1, h2⟩ := trace_transpose_mul_self A</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">  dsimp [frobSq] at h2 ⊢; rw [hmul]</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">  simp only [Matrix.trace_smul, Matrix.trace_add, smul_eq_mul, h1, h2]; ring</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code"> </td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> frobSq_skewPart {r : ℕ} (A : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">    frobSq (skewPart A) = (1 / 2 : ℝ) * frobSq A - (1 / 2 : ℝ) * (A * A).trace := <span class="lk">by</span></td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">  <span class="lk">have</span> hmul : (skewPart A)ᵀ * skewPart A =</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">      (-(1 / 4 : ℝ)) • (A * A - A * Aᵀ - Aᵀ * A + Aᵀ * Aᵀ) := <span class="lk">by</span></td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">    rw [skewPart_transpose, Matrix.neg_mul]; dsimp [skewPart]</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">    rw [Matrix.smul_mul, Matrix.mul_smul, smul_smul, ← neg_smul]</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">    congr 1</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">    · norm_num</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">    · rw [Matrix.sub_mul, Matrix.mul_sub, Matrix.mul_sub]; abel_nf</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">  obtain ⟨h1, h2⟩ := trace_transpose_mul_self A</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">  dsimp [frobSq] at h2 ⊢; rw [hmul]</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">  simp only [Matrix.trace_smul, Matrix.trace_add, Matrix.trace_sub, smul_eq_mul, h1, h2]; ring</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code"> </td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> frobSq_symShear {r : ℕ} (hr : 0 &lt; r) (A : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">    frobSq (symShear A) =</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">      (1 / 2 : ℝ) * frobSq A + (1 / 2 : ℝ) * (A * A).trace - A.trace ^ 2 / (r : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">  set α : ℝ := A.trace / (r : ℝ)</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">  <span class="lk">have</span> hshT : (symShear A)ᵀ = symShear A := <span class="lk">by</span></td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">    simp [symShear, symPart_transpose, Matrix.transpose_sub, Matrix.transpose_smul]</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">  <span class="lk">have</span> hmul : (symShear A)ᵀ * symShear A =</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">      (symPart A)ᵀ * symPart A - (2 * α) • symPart A + (α ^ 2) • (1 : Matrix (Fin r) (Fin r) ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    rw [hshT, symPart_transpose]; dsimp [symShear]</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    simp only [Matrix.sub_mul, Matrix.mul_sub, Matrix.smul_mul, Matrix.mul_smul,</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">      Matrix.one_mul, Matrix.mul_one]</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    ext i j; simp only [Matrix.sub_apply, Matrix.add_apply, Matrix.smul_apply, smul_eq_mul, α]</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">    ring</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">  <span class="lk">have</span> hsym_tr : (symPart A).trace = A.trace := <span class="lk">by</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">    simp only [symPart, Matrix.trace_smul, Matrix.trace_add, Matrix.trace_transpose, smul_eq_mul]</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">    ring</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">  <span class="lk">have</span> hr_ne : (r : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr hr.ne&#x27;</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">  <span class="lk">have</span> htr1 : (1 : Matrix (Fin r) (Fin r) ℝ).trace = (r : ℝ) := <span class="lk">by</span> simp [Matrix.trace_one]</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">  <span class="lk">have</span> hsym := frobSq_symPart A</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  dsimp [frobSq] at hsym ⊢</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">  rw [hmul]</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">  simp only [Matrix.trace_add, Matrix.trace_sub, Matrix.trace_smul, smul_eq_mul, hsym_tr, htr1]</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">  rw [hsym]; dsimp [α]; field_simp; ring</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code"> </td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code"><span class="lc">/-- **Thm L1**: Exact Discrete Optical Pythagorean &amp; Squared-Trace Sign-Split (arbitrary `r &gt; 0`). -/</span></td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code"><span class="lk">theorem</span> velocity_pythagoras_and_sq_trace {r : ℕ} (hr : 0 &lt; r)</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    (Θ : Matrix (Fin r) (Fin r) ℝ) :</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">    frobSq Θ = Θ.trace ^ 2 / (r : ℝ) + frobSq (symShear Θ) + frobSq (skewPart Θ) ∧</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">    -(Θ * Θ).trace = -(Θ.trace ^ 2 / (r : ℝ)) - frobSq (symShear Θ) + frobSq (skewPart Θ) := <span class="lk">by</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">  <span class="lk">have</span> hsh := frobSq_symShear hr Θ</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">  <span class="lk">have</span> hsk := frobSq_skewPart Θ</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">  constructor &lt;;&gt; linarith</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code"> </td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code"><span class="lc">/-- **Thm L2**: Exact Rank-2 Polynomial Determinant–Kinematics Sign-Split (zero positivity hyps). -/</span></td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code"><span class="lk">theorem</span> rank2_det_add_one_kinematic_split (Θ : Matrix (Fin 2) (Fin 2) ℝ) :</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    (1 + Θ).det = (1 + Θ.trace / 2) ^ 2 -</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">      frobSq (symShear Θ) / 2 + frobSq (skewPart Θ) / 2 := <span class="lk">by</span></td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">  <span class="lk">have</span> hdet : (1 + Θ).det = 1 + Θ.trace + (Θ.trace ^ 2 - (Θ * Θ).trace) / 2 := <span class="lk">by</span></td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">    simp only [Matrix.det_fin_two, Matrix.add_apply, Matrix.one_apply, Matrix.trace,</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">      Matrix.diag, Matrix.mul_apply, Fin.sum_univ_two]</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">    norm_num</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">    ring</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">  <span class="lk">have</span> hL1 := (velocity_pythagoras_and_sq_trace (r := 2) (<span class="lk">by</span> norm_num) Θ).2</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">  norm_num at hL1</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">  linarith</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code"> </td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> spectral_decomp_real {r : ℕ} {A : Matrix (Fin r) (Fin r) ℝ} (hA : A.IsHermitian) :</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">    <span class="lk">let</span> U : Matrix (Fin r) (Fin r) ℝ := (hA.eigenvectorUnitary : Matrix (Fin r) (Fin r) ℝ)</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    A = U * diagonal hA.eigenvalues * Uᵀ ∧ Uᵀ * U = 1 ∧ U * Uᵀ = 1 := <span class="lk">by</span></td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">  intro U</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">  <span class="lk">have</span> hstar : star U = Uᵀ := <span class="lk">by</span></td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">    rw [Matrix.star_eq_conjTranspose, Matrix.conjTranspose_eq_transpose_of_trivial]</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">  <span class="lk">have</span> hs := hA.spectral_theorem</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">  rw [Unitary.conjStarAlgAut_apply] at hs</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">  change A = U * diagonal (RCLike.ofReal ∘ hA.eigenvalues) * star U at hs</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">  exact ⟨<span class="lk">by</span> simpa [hstar] using hs,</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">    <span class="lk">by</span> simpa [U, hstar] using Unitary.coe_star_mul_self hA.eigenvectorUnitary,</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">    <span class="lk">by</span> simpa [U, hstar] using Unitary.coe_mul_star_self hA.eigenvectorUnitary⟩</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"> </td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> frobSq_hermitian_eq_sum_eigenvalues_sq {r : ℕ} (hr : 0 &lt; r)</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">    {S : Matrix (Fin r) (Fin r) ℝ} (hS : S.IsHermitian) :</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">    frobSq (symShear S) =</td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">      (∑ i : Fin r, hS.eigenvalues i ^ 2) - S.trace ^ 2 / (r : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">  obtain ⟨hspec, hUTU, _⟩ := spectral_decomp_real hS</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">  <span class="lk">let</span> U : Matrix (Fin r) (Fin r) ℝ := (hS.eigenvectorUnitary : Matrix (Fin r) (Fin r) ℝ)</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">  <span class="lk">let</span> μ : Fin r → ℝ := hS.eigenvalues</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">  <span class="lk">have</span> hSS : S * S = U * diagonal (<span class="lk">fun</span> i =&gt; μ i ^ 2) * Uᵀ := <span class="lk">by</span></td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    <span class="lk">calc</span> S * S = (U * diagonal μ * Uᵀ) * (U * diagonal μ * Uᵀ) := <span class="lk">by</span> rw [hspec]</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">      _ = U * (diagonal μ * (Uᵀ * U) * diagonal μ) * Uᵀ := <span class="lk">by</span> simp only [Matrix.mul_assoc]</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">      _ = U * (diagonal μ * diagonal μ) * Uᵀ := <span class="lk">by</span> rw [hUTU, Matrix.mul_one]</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">      _ = U * diagonal (<span class="lk">fun</span> i =&gt; μ i ^ 2) * Uᵀ := <span class="lk">by</span></td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">        rw [Matrix.diagonal_mul_diagonal]</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">        congr 1; ext i j; simp [sq]</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">  <span class="lk">have</span> hSS_tr : (S * S).trace = ∑ i : Fin r, μ i ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">    <span class="lk">calc</span> (S * S).trace = ((U * diagonal (<span class="lk">fun</span> i =&gt; μ i ^ 2)) * Uᵀ).trace := <span class="lk">by</span> rw [hSS]</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">      _ = (Uᵀ * (U * diagonal (<span class="lk">fun</span> i =&gt; μ i ^ 2))).trace := Matrix.trace_mul_comm _ Uᵀ</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">      _ = ((Uᵀ * U) * diagonal (<span class="lk">fun</span> i =&gt; μ i ^ 2)).trace := <span class="lk">by</span> rw [← Matrix.mul_assoc]</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">      _ = (diagonal (<span class="lk">fun</span> i =&gt; μ i ^ 2)).trace := <span class="lk">by</span> rw [hUTU, Matrix.one_mul]</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">      _ = ∑ i : Fin r, μ i ^ 2 := Matrix.trace_diagonal _</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">  <span class="lk">have</span> hST : Sᵀ = S := <span class="lk">by</span> simpa [Matrix.conjTranspose_eq_transpose_of_trivial] using hS.eq</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  <span class="lk">have</span> hsk0 : frobSq (skewPart S) = 0 := <span class="lk">by</span> simp [frobSq, skewPart, hST]</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">  <span class="lk">have</span> hfrobS : frobSq S = (S * S).trace := <span class="lk">by</span> simp [frobSq, hST]</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">  <span class="lk">have</span> hL1 := (velocity_pythagoras_and_sq_trace hr S).1</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">  rw [hsk0, add_zero, hfrobS, hSS_tr] at hL1</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">  linarith</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code"> </td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> prod_ite_ne_eq_pow {r : ℕ} (x : ℝ) (i : Fin r) :</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    (∏ j : Fin r, <span class="lk">if</span> i ≠ j <span class="lk">then</span> x <span class="lk">else</span> 1) = x ^ (r - 1) := <span class="lk">by</span></td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">  <span class="lk">have</span> hfilt : (∏ j : Fin r, <span class="lk">if</span> i ≠ j <span class="lk">then</span> x <span class="lk">else</span> 1) = ∏ _j ∈ Finset.univ.erase i, x := <span class="lk">by</span></td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    rw [← Finset.prod_filter]</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">    congr 1; ext j; simp [ne_comm]</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">  rw [hfilt, Finset.prod_const, Finset.card_erase_of_mem (Finset.mem_univ i), Finset.card_fin]</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code"> </td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> offDiag_stats {r : ℕ} (hr : 1 ≤ r) (μ : Fin r → ℝ) :</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    <span class="lk">let</span> s := Finset.univ.filter (<span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 ≠ p.2)</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    s.card = r * (r - 1) ∧</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">    (∑ p ∈ s, μ p.1 * μ p.2 = (∑ i : Fin r, μ i) ^ 2 - ∑ i : Fin r, μ i ^ 2) ∧</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    (∏ p ∈ s, (μ p.1 * μ p.2) = (∏ i : Fin r, μ i) ^ (2 * (r - 1))) := <span class="lk">by</span></td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">  intro s</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">  <span class="lk">have</span> hcard : s.card = r * (r - 1) := <span class="lk">by</span></td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">    <span class="lk">have</span> hsplit : (Finset.univ : Finset (Fin r × Fin r)).card =</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">        s.card + (Finset.univ.filter (<span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 = p.2)).card := <span class="lk">by</span></td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">      simpa [s, not_not] using</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">        (Finset.card_filter_add_card_filter_not (s := (Finset.univ : Finset (Fin r × Fin r)))</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">          (p := <span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 ≠ p.2)).symm</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">    <span class="lk">have</span> hdiag : (Finset.univ.filter (<span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 = p.2)).card = r := <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">      rw [Finset.card_eq_sum_ones, Finset.sum_filter, Fintype.sum_prod_type]</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">      simp [Finset.sum_ite_eq]</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">    <span class="lk">have</span> huniv : (Finset.univ : Finset (Fin r × Fin r)).card = r * r := <span class="lk">by</span></td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">      simp [Fintype.card_prod, Fintype.card_fin]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">    <span class="lk">have</span> hmul : r * r = r * (r - 1) + r := <span class="lk">by</span></td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">      cases r <span class="lk">with</span></td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">      | zero =&gt; simp</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">      | succ n =&gt; simp [Nat.mul_succ]</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">    rw [huniv, hdiag, hmul] at hsplit; omega</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">  <span class="lk">have</span> hsum : ∑ p ∈ s, μ p.1 * μ p.2 = (∑ i : Fin r, μ i) ^ 2 - ∑ i : Fin r, μ i ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">    <span class="lk">have</span> htot : ∑ p : Fin r × Fin r, μ p.1 * μ p.2 =</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">        (∑ p ∈ s, μ p.1 * μ p.2) +</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">        ∑ p ∈ Finset.univ.filter (<span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 = p.2), μ p.1 * μ p.2 := <span class="lk">by</span></td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">      simpa [s, not_not] using</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">        (Finset.sum_filter_add_sum_filter_not (s := (Finset.univ : Finset (Fin r × Fin r)))</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">          (p := <span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 ≠ p.2) (f := <span class="lk">fun</span> p =&gt; μ p.1 * μ p.2)).symm</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">    <span class="lk">have</span> hsq : ∑ p : Fin r × Fin r, μ p.1 * μ p.2 = (∑ i : Fin r, μ i) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">      rw [Fintype.sum_prod_type, ← Finset.sum_mul_sum, sq]</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">    <span class="lk">have</span> hdiag : ∑ p ∈ Finset.univ.filter (<span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 = p.2), μ p.1 * μ p.2 =</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">        ∑ i : Fin r, μ i ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">      rw [Finset.sum_filter, Fintype.sum_prod_type]; simp [Finset.sum_ite_eq, sq]</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">    linarith</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">  <span class="lk">have</span> hprod : ∏ p ∈ s, (μ p.1 * μ p.2) = (∏ i : Fin r, μ i) ^ (2 * (r - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    <span class="lk">have</span> h1 : ∏ p ∈ s, μ p.1 = (∏ i : Fin r, μ i) ^ (r - 1) := <span class="lk">by</span></td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">      rw [Finset.prod_filter, Fintype.prod_prod_type]</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">      simp_rw [prod_ite_ne_eq_pow]</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">      exact Finset.prod_pow _ _ _</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">    <span class="lk">have</span> h2 : ∏ p ∈ s, μ p.2 = (∏ j : Fin r, μ j) ^ (r - 1) := <span class="lk">by</span></td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">      rw [Finset.prod_filter, Fintype.prod_prod_type, Finset.prod_comm]</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">      <span class="lk">have</span> hcongr : ∀ j : Fin r, (∏ i : Fin r, <span class="lk">if</span> i ≠ j <span class="lk">then</span> μ j <span class="lk">else</span> 1) = μ j ^ (r - 1) :=</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">        <span class="lk">fun</span> j =&gt; <span class="lk">by</span> simpa [ne_comm] using prod_ite_ne_eq_pow (μ j) j</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">      simp_rw [hcongr]</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">      exact Finset.prod_pow _ _ _</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">    rw [Finset.prod_mul_distrib, h1, h2, ← pow_add, ← two_mul]</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">  exact ⟨hcard, hsum, hprod⟩</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code"> </td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code"><span class="lc">/-- **Thm L3**: Arbitrary-Rank (`r ≥ 2`) Maclaurin Shear-Reduction Inequality (`S.PosSemidef`). -/</span></td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code"><span class="lk">theorem</span> sym_posSemidef_det_rpow_le_sub_shear_sq {r : ℕ} (hr : 2 ≤ r)</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">    {S : Matrix (Fin r) (Fin r) ℝ} (hS : S.PosSemidef) :</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">    S.det ^ ((2 : ℝ) / (r : ℝ)) ≤</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">      (S.trace / (r : ℝ)) ^ 2 - frobSq (symShear S) / ((r : ℝ) * ((r : ℝ) - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">  <span class="lk">let</span> μ : Fin r → ℝ := hS.isHermitian.eigenvalues</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">  <span class="lk">let</span> s : Finset (Fin r × Fin r) := Finset.univ.filter (<span class="lk">fun</span> p : Fin r × Fin r =&gt; p.1 ≠ p.2)</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">  obtain ⟨hcard_nat, hsum_off, hprod_off⟩ := offDiag_stats (<span class="lk">by</span> omega : 1 ≤ r) μ</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">  <span class="lk">have</span> hrpos : (0 : ℝ) &lt; (r : ℝ) := <span class="lk">by</span> positivity</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">  <span class="lk">have</span> hr1pos : (0 : ℝ) &lt; (r : ℝ) - 1 := <span class="lk">by</span></td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    <span class="lk">have</span> : (2 : ℝ) ≤ (r : ℝ) := Nat.cast_le.mpr hr</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">    linarith</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">  <span class="lk">have</span> hdenpos : (0 : ℝ) &lt; (r : ℝ) * ((r : ℝ) - 1) := mul_pos hrpos hr1pos</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">  <span class="lk">let</span> w : Fin r × Fin r → ℝ := <span class="lk">fun</span> _ =&gt; 1 / ((r : ℝ) * ((r : ℝ) - 1))</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">  <span class="lk">have</span> hcard : (s.card : ℝ) = (r : ℝ) * ((r : ℝ) - 1) := <span class="lk">by</span></td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">    rw [hcard_nat, Nat.cast_mul, Nat.cast_sub (<span class="lk">by</span> omega : 1 ≤ r), Nat.cast_one]</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">  <span class="lk">have</span> hw_sum : ∑ p ∈ s, w p = 1 := <span class="lk">by</span></td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    simp only [w, Finset.sum_const, nsmul_eq_mul, hcard]</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">    exact mul_one_div_cancel hdenpos.ne&#x27;</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">  <span class="lk">have</span> hamgm := Real.geom_mean_le_arith_mean_weighted s w (<span class="lk">fun</span> p =&gt; μ p.1 * μ p.2)</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    (<span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> positivity) hw_sum (<span class="lk">fun</span> p _ =&gt; mul_nonneg (hS.eigenvalues_nonneg p.1)</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">      (hS.eigenvalues_nonneg p.2))</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">  <span class="lk">have</span> hdet_eq : ∏ i : Fin r, μ i = S.det := <span class="lk">by</span></td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">    simpa [μ] using hS.isHermitian.det_eq_prod_eigenvalues.symm</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">  <span class="lk">have</span> htr_eq : ∑ i : Fin r, μ i = S.trace := <span class="lk">by</span></td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    simpa [μ] using hS.isHermitian.trace_eq_sum_eigenvalues.symm</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">  <span class="lk">have</span> hLHS : ∏ p ∈ s, (μ p.1 * μ p.2) ^ w p = S.det ^ ((2 : ℝ) / (r : ℝ)) := <span class="lk">by</span></td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">    rw [Real.finsetProd_rpow _ _ (<span class="lk">fun</span> p _ =&gt; mul_nonneg (hS.eigenvalues_nonneg p.1)</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">      (hS.eigenvalues_nonneg p.2)), hprod_off, hdet_eq,</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">      ← Real.rpow_natCast S.det (2 * (r - 1)), ← Real.rpow_mul hS.det_nonneg]</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">    congr 1</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">    rw [Nat.cast_mul, Nat.cast_sub (<span class="lk">by</span> omega : 1 ≤ r)]</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">    push_cast; field_simp</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">  <span class="lk">have</span> hRHS : ∑ p ∈ s, w p * (μ p.1 * μ p.2) =</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">      (S.trace / (r : ℝ)) ^ 2 - frobSq (symShear S) / ((r : ℝ) * ((r : ℝ) - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">    rw [← Finset.mul_sum, hsum_off, htr_eq]</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">    <span class="lk">have</span> hsq := frobSq_hermitian_eq_sum_eigenvalues_sq (<span class="lk">by</span> omega : 0 &lt; r) hS.isHermitian</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">    <span class="lk">have</span> hsum_sq : ∑ i : Fin r, μ i ^ 2 = frobSq (symShear S) + S.trace ^ 2 / (r : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">      dsimp [μ]; linarith</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">    rw [hsum_sq]; field_simp; ring</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">  rw [hLHS, hRHS] at hamgm</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">  exact hamgm</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code"> </td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> one_add_sum_le_prod_one_add {ι : Type*} (s : Finset ι) (f : ι → ℝ)</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">    (hf : ∀ i ∈ s, 0 ≤ f i) :</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">    1 + ∑ i ∈ s, f i ≤ ∏ i ∈ s, (1 + f i) := <span class="lk">by</span></td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">  classical</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">  induction s using Finset.induction_on <span class="lk">with</span></td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">  | empty =&gt; simp</td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">  | @insert a s ha ih =&gt;</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">    rw [Finset.sum_insert ha, Finset.prod_insert ha]</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">    <span class="lk">have</span> ha0 : 0 ≤ f a := hf a (Finset.mem_insert_self a s)</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">    <span class="lk">have</span> hs0 : ∀ i ∈ s, 0 ≤ f i := <span class="lk">fun</span> i hi =&gt; hf i (Finset.mem_insert_of_mem hi)</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">    <span class="lk">have</span> hmul : (1 + f a) * (1 + ∑ i ∈ s, f i) ≤ (1 + f a) * ∏ i ∈ s, (1 + f i) :=</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">      mul_le_mul_of_nonneg_left (ih hs0) (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">    nlinarith [mul_nonneg ha0 (Finset.sum_nonneg hs0)]</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code"> </td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code"><span class="lc">/-- **Thm L4**: Arbitrary-Rank Skew-Vorticity Volume-Inflation Bound (`Wᵀ = -W`). -/</span></td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code"><span class="lk">theorem</span> skew_add_one_det_sq_ge_one_add_frobSq {r : ℕ}</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">    {W : Matrix (Fin r) (Fin r) ℝ} (hW : Wᵀ = -W) :</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">    1 + frobSq W ≤ ((1 + W).det) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">  <span class="lk">let</span> B : Matrix (Fin r) (Fin r) ℝ := Wᵀ * W</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">  <span class="lk">have</span> hB_psd : B.PosSemidef := <span class="lk">by</span></td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">    refine Matrix.PosSemidef.of_dotProduct_mulVec_nonneg ?_ <span class="lk">fun</span> x =&gt; ?_</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">    · rw [Matrix.isHermitian_iff_isSymm, Matrix.IsSymm, Matrix.transpose_mul, Matrix.transpose_transpose]</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">    · <span class="lk">have</span> h : star x ⬝ᵥ (B *ᵥ x) = (W *ᵥ x) ⬝ᵥ (W *ᵥ x) := <span class="lk">by</span></td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">        dsimp [B]</td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">        rw [star_trivial, ← Matrix.mulVec_mulVec, Matrix.dotProduct_mulVec, Matrix.vecMul_transpose]</td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">      rw [h]</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">      exact Finset.sum_nonneg <span class="lk">fun</span> i _ =&gt; mul_self_nonneg ((W *ᵥ x) i)</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">  <span class="lk">have</span> hdet_eq : ((1 + W).det) ^ 2 = (1 + B).det := <span class="lk">by</span></td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">    <span class="lk">have</span> h1W : (1 + W)ᵀ * (1 + W) = 1 + B := <span class="lk">by</span></td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">      simp only [Matrix.transpose_add, Matrix.transpose_one, hW, Matrix.add_mul, Matrix.mul_add,</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">        Matrix.one_mul, Matrix.mul_one]</td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">      <span class="lk">have</span> hB : B = (-W) * W := <span class="lk">by</span> simp [B, hW]</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">      rw [hB, Matrix.neg_mul]; abel</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">    <span class="lk">calc</span> ((1 + W).det) ^ 2 = (1 + W)ᵀ.det * (1 + W).det := <span class="lk">by</span> rw [sq, Matrix.det_transpose]</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">      _ = ((1 + W)ᵀ * (1 + W)).det := (Matrix.det_mul _ _).symm</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">      _ = (1 + B).det := <span class="lk">by</span> rw [h1W]</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">  obtain ⟨hspec, _, hUUT⟩ := spectral_decomp_real hB_psd.isHermitian</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">  <span class="lk">let</span> U : Matrix (Fin r) (Fin r) ℝ := (hB_psd.isHermitian.eigenvectorUnitary : Matrix (Fin r) (Fin r) ℝ)</td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">  <span class="lk">let</span> μ : Fin r → ℝ := hB_psd.isHermitian.eigenvalues</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">  <span class="lk">have</span> h1B_eq : 1 + B = U * diagonal (<span class="lk">fun</span> i =&gt; 1 + μ i) * Uᵀ := <span class="lk">by</span></td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">    <span class="lk">calc</span> 1 + B = U * Uᵀ + U * diagonal μ * Uᵀ := <span class="lk">by</span> rw [hUUT, hspec]</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">      _ = U * (1 + diagonal μ) * Uᵀ := <span class="lk">by</span> rw [Matrix.mul_add, Matrix.add_mul, Matrix.mul_one]</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">      _ = U * diagonal (<span class="lk">fun</span> i =&gt; 1 + μ i) * Uᵀ := <span class="lk">by</span></td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">        congr 2; ext i j; by_cases h : i = j &lt;;&gt; simp [one_apply, h]</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">  <span class="lk">have</span> h1B_det : (1 + B).det = ∏ i : Fin r, (1 + μ i) := <span class="lk">by</span></td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">    <span class="lk">calc</span> (1 + B).det = (U * diagonal (<span class="lk">fun</span> i =&gt; 1 + μ i) * Uᵀ).det := <span class="lk">by</span> rw [h1B_eq]</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">      _ = (U * Uᵀ).det * ∏ i : Fin r, (1 + μ i) := <span class="lk">by</span></td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">        simp only [Matrix.det_mul, Matrix.det_diagonal]; ring</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">      _ = ∏ i : Fin r, (1 + μ i) := <span class="lk">by</span> rw [hUUT, Matrix.det_one, one_mul]</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">  <span class="lk">have</span> hfrob_sum : frobSq W = ∑ i : Fin r, μ i := <span class="lk">by</span></td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">    change B.trace = ∑ i : Fin r, μ i</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">    simpa [μ] using hB_psd.isHermitian.trace_eq_sum_eigenvalues</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">  rw [hdet_eq, h1B_det, hfrob_sum]</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">  exact one_add_sum_le_prod_one_add Finset.univ μ (<span class="lk">fun</span> i _ =&gt; hB_psd.eigenvalues_nonneg i)</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code"> </td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code"><span class="lc">/-! ## Section 2 — Discrete Hawking–Penrose Riccati &amp; Superlinear Unlocking (`L5a`–`L5c`) -/</span></td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code"> </td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code"><span class="lc">/-- **Thm L5a**: Euler Discrete Riccati Focusing Arrival Time (guarded `hstep`, zero `c * u 0` cap). -/</span></td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code"><span class="lk">theorem</span> discrete_riccati_focusing_arrival (u : ℕ → ℝ) (c ε : ℝ)</td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">    (hc : 0 &lt; c) (hε0 : 0 &lt; ε) (hεu : ε &lt; u 0)</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">    (hstep : ∀ t, ε &lt; u t → u (t + 1) - u t ≤ -(c * u t ^ 2)) :</td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">    ∃ t : ℕ, t ≤ Nat.ceil ((1 / ε - 1 / u 0) / c) ∧ u t ≤ ε := <span class="lk">by</span></td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code">  <span class="lk">let</span> N : ℕ := Nat.ceil ((1 / ε - 1 / u 0) / c)</td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code">  by_contra hnone</td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code">  <span class="lk">have</span> hgt : ∀ t : ℕ, t ≤ N → ε &lt; u t := <span class="lk">fun</span> t ht =&gt; lt_of_not_ge <span class="lk">fun</span> hle =&gt; hnone ⟨t, ht, hle⟩</td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">  <span class="lk">have</span> hN_pos : 0 &lt; N :=</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">    Nat.ceil_pos.mpr (div_pos (sub_pos.mpr (one_div_lt_one_div_of_lt hε0 hεu)) hc)</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">  <span class="lk">have</span> hinc : ∀ t : ℕ, t &lt; N → c &lt; 1 / u (t + 1) - 1 / u t := <span class="lk">fun</span> t ht =&gt; <span class="lk">by</span></td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">    <span class="lk">have</span> hut : 0 &lt; u t := lt_trans hε0 (hgt t ht.le)</td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">    <span class="lk">have</span> hut1 : 0 &lt; u (t + 1) := lt_trans hε0 (hgt (t + 1) ht)</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">    <span class="lk">have</span> hmul : u (t + 1) ≤ u t * (1 - c * u t) := <span class="lk">by</span> linarith [hstep t (hgt t ht.le)]</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">    <span class="lk">have</span> h1cu_pos : 0 &lt; 1 - c * u t := <span class="lk">by</span></td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">      by_contra hle</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">      <span class="lk">have</span> : u t * (1 - c * u t) ≤ 0 := mul_nonpos_of_nonneg_of_nonpos hut.le (le_of_not_gt hle)</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">      linarith</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">    <span class="lk">have</span> hinv_le : 1 / (u t * (1 - c * u t)) ≤ 1 / u (t + 1) :=</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">      one_div_le_one_div_of_le hut1 hmul</td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">    <span class="lk">have</span> hid : 1 / (u t * (1 - c * u t)) - 1 / u t = c / (1 - c * u t) := <span class="lk">by</span></td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">      rw [div_sub_div _ _ (mul_ne_zero hut.ne&#x27; h1cu_pos.ne&#x27;) hut.ne&#x27;,</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">        div_eq_div_iff (mul_pos (mul_pos hut h1cu_pos) hut).ne&#x27; h1cu_pos.ne&#x27;]</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">      ring</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">    <span class="lk">have</span> hccu : 0 &lt; c * c * u t := mul_pos (mul_pos hc hc) hut</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">    <span class="lk">have</span> hgap : c &lt; c / (1 - c * u t) := (lt_div_iff₀ h1cu_pos).mpr (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">    linarith</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">  <span class="lk">have</span> hsum := Finset.sum_lt_sum_of_nonempty (Finset.nonempty_range_iff.mpr hN_pos.ne&#x27;)</td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">    (<span class="lk">fun</span> t ht =&gt; hinc t (Finset.mem_range.mp ht))</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">  rw [Finset.sum_const, Finset.card_range, nsmul_eq_mul,</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">    Finset.sum_range_sub (<span class="lk">fun</span> t =&gt; 1 / u t) N] at hsum</td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">  <span class="lk">have</span> hN_c : 1 / ε - 1 / u 0 ≤ (N : ℝ) * c := (div_le_iff₀ hc).mp (Nat.le_ceil _)</td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code">  <span class="lk">have</span> huN_pos : 0 &lt; u N := lt_trans hε0 (hgt N le_rfl)</td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code">  <span class="lk">have</span> huN_lt : u N &lt; ε := (one_div_lt_one_div hε0 huN_pos).mp (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code">  linarith [hgt N le_rfl]</td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code"> </td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code"><span class="lc">/-- **Thm L5b**: Multiplicative Discrete Riccati Focusing Bound. -/</span></td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code"><span class="lk">theorem</span> discrete_riccati_multiplicative_arrival (u : ℕ → ℝ) (c ε : ℝ)</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">    (hc : 0 &lt; c) (hε0 : 0 &lt; ε) (hεu : ε &lt; u 0)</td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">    (hu_nn : ∀ t, 0 ≤ u t)</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">    (hstep : ∀ t, u (t + 1) ≤ u t / (1 + c * u t)) :</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">    <span class="lk">let</span> N := Nat.ceil ((1 / ε - 1 / u 0) / c)</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">    u N ≤ ε := <span class="lk">by</span></td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">  dsimp only</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">  set N : ℕ := Nat.ceil ((1 / ε - 1 / u 0) / c)</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">  <span class="lk">have</span> hinv_ind : ∀ k : ℕ, u k = 0 ∨ (0 &lt; u k ∧ 1 / u 0 + (k : ℝ) * c ≤ 1 / u k) := <span class="lk">by</span></td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">    intro k</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">    induction k <span class="lk">with</span></td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">    | zero =&gt; right; exact ⟨lt_trans hε0 hεu, <span class="lk">by</span> simp⟩</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">    | succ k ih =&gt;</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">      rcases eq_or_lt_of_le (hu_nn (k + 1)) <span class="lk">with</span> hk1_0 | hk1_pos</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">      · left; exact hk1_0.symm</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">      · right; refine ⟨hk1_pos, ?_⟩</td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">        rcases ih <span class="lk">with</span> hk0 | ⟨hk_pos, hrec⟩</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">        · exfalso; <span class="lk">have</span> hs := hstep k; rw [hk0] at hs; norm_num at hs; linarith</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">        · <span class="lk">have</span> hden_pos : 0 &lt; 1 + c * u k := <span class="lk">by</span> positivity</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">          <span class="lk">have</span> hinv_le : (1 + c * u k) / u k ≤ 1 / u (k + 1) := <span class="lk">by</span></td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">            rw [le_div_iff₀ hk1_pos]</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">            <span class="lk">calc</span> (1 + c * u k) / u k * u (k + 1)</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">                ≤ (1 + c * u k) / u k * (u k / (1 + c * u k)) :=</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code">                  mul_le_mul_of_nonneg_left (hstep k) (div_nonneg hden_pos.le hk_pos.le)</td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">              _ = 1 := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code">          <span class="lk">have</span> hid : (1 + c * u k) / u k = 1 / u k + c := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code">          push_cast; linarith</td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code">  rcases hinv_ind N <span class="lk">with</span> hN0 | ⟨hN_pos, hN_rec⟩</td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code">  · linarith</td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code">  · <span class="lk">have</span> hNc : 1 / ε ≤ 1 / u 0 + (N : ℝ) * c := <span class="lk">by</span></td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">      linarith [(div_le_iff₀ hc).mp (Nat.le_ceil ((1 / ε - 1 / u 0) / c))]</td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">    exact (one_div_le_one_div hε0 hN_pos).mp (le_trans hNc hN_rec)</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code"> </td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> geom_sum_le_inv_one_sub {q : ℝ} (hq0 : 0 ≤ q) (hq1 : q &lt; 1) (K : ℕ) :</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">    ∑ k ∈ Finset.range K, q ^ k ≤ 1 / (1 - q) := <span class="lk">by</span></td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code">  <span class="lk">have</span> h1q : 0 &lt; 1 - q := sub_pos.mpr hq1</td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code">  <span class="lk">have</span> hmul : (∑ k ∈ Finset.range K, q ^ k) * (1 - q) = 1 - q ^ K := <span class="lk">by</span></td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code">    <span class="lk">have</span> := geom_sum_mul q K</td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code">    linarith</td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">  exact (le_div_iff₀ h1q).mpr (<span class="lk">by</span> linarith [pow_nonneg hq0 K])</td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code"> </td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code"><span class="lc">/-- **Thm L5c**: Dyadic Superlinear Unlocking Arrival Time (`p &gt; 1`, arbitrary `c &gt; 0`, `0 &lt; y 0 &lt; Y`). -/</span></td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code"><span class="lk">theorem</span> discrete_superlinear_unlocking_time (y : ℕ → ℝ) (c p Y : ℝ)</td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code">    (hc : 0 &lt; c) (hp : 1 &lt; p) (hy0 : 0 &lt; y 0) (hyY : y 0 &lt; Y)</td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code">    (hstep : ∀ t, y t &lt; Y → y t + c * y t ^ p ≤ y (t + 1)) :</td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code">    ∃ T : ℕ, (T : ℝ) ≤ (Nat.ceil (Real.logb 2 (Y / y 0)) : ℝ) +</td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code">      1 / (c * y 0 ^ (p - 1) * (1 - (2 : ℝ) ^ (-(p - 1)))) ∧ Y ≤ y T := <span class="lk">by</span></td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code">  <span class="lk">let</span> K : ℕ := Nat.ceil (Real.logb 2 (Y / y 0))</td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code">  <span class="lk">let</span> w : ℕ → ℝ := <span class="lk">fun</span> k =&gt; (2 : ℝ) ^ k * y 0</td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code">  <span class="lk">let</span> δ : ℕ → ℝ := <span class="lk">fun</span> k =&gt; c * (w k) ^ p</td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code">  <span class="lk">let</span> N : ℕ → ℕ := <span class="lk">fun</span> k =&gt; Nat.ceil (w k / δ k)</td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code">  <span class="lk">have</span> hw_pos : ∀ k, 0 &lt; w k := <span class="lk">fun</span> k =&gt; mul_pos (<span class="lk">by</span> positivity) hy0</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">  <span class="lk">have</span> hδ_pos : ∀ k, 0 &lt; δ k := <span class="lk">fun</span> k =&gt; mul_pos hc (Real.rpow_pos_of_pos (hw_pos k) p)</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code">  <span class="lk">have</span> hband : ∀ k t₀ : ℕ, (Y ≤ y t₀ ∨ w k ≤ y t₀) →</td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code">      ∃ t₁ : ℕ, t₁ ≤ t₀ + N k ∧ (Y ≤ y t₁ ∨ w (k + 1) ≤ y t₁) := <span class="lk">by</span></td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code">    intro k t₀ h0</td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">    rcases h0 <span class="lk">with</span> hY | hw0</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">    · exact ⟨t₀, Nat.le_add_right t₀ (N k), Or.inl hY⟩</td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">    · by_cases hhit : ∃ j : ℕ, j ≤ N k ∧ Y ≤ y (t₀ + j)</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code">      · rcases hhit <span class="lk">with</span> ⟨j, hj, hyj⟩; exact ⟨t₀ + j, Nat.add_le_add_left hj t₀, Or.inl hyj⟩</td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code">      · refine ⟨t₀ + N k, le_rfl, Or.inr ?_⟩</td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code">        <span class="lk">have</span> hlt : ∀ j : ℕ, j ≤ N k → y (t₀ + j) &lt; Y := <span class="lk">fun</span> j hj =&gt;</td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code">          lt_of_not_ge <span class="lk">fun</span> hge =&gt; hhit ⟨j, hj, hge⟩</td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code">        <span class="lk">have</span> hprog : ∀ j : ℕ, j ≤ N k → w k + (j : ℝ) * δ k ≤ y (t₀ + j) := <span class="lk">by</span></td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code">          intro j hj</td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code">          induction j <span class="lk">with</span></td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code">          | zero =&gt; simpa using hw0</td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code">          | @succ j ih =&gt;</td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code">            <span class="lk">have</span> hj_le : j ≤ N k := Nat.le_of_succ_le hj</td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">            <span class="lk">have</span> hwy : w k ≤ y (t₀ + j) := <span class="lk">by</span></td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">              linarith [ih hj_le, mul_nonneg (Nat.cast_nonneg j) (hδ_pos k).le]</td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">            <span class="lk">have</span> hrpow : (w k) ^ p ≤ (y (t₀ + j)) ^ p :=</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">              Real.rpow_le_rpow (hw_pos k).le hwy (<span class="lk">by</span> linarith : 0 ≤ p)</td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">            <span class="lk">have</span> hmul : δ k ≤ c * (y (t₀ + j)) ^ p := mul_le_mul_of_nonneg_left hrpow hc.le</td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">            rw [← Nat.add_assoc]</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">            push_cast; linarith [ih hj_le, hstep (t₀ + j) (hlt j hj_le), hmul]</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code">        <span class="lk">have</span> hN_ge : w k ≤ (N k : ℝ) * δ k := (div_le_iff₀ (hδ_pos k)).mp (Nat.le_ceil _)</td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code">        <span class="lk">have</span> hw_next : w (k + 1) = w k + w k := <span class="lk">by</span> dsimp [w]; rw [pow_succ&#x27;]; ring</td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code">        linarith [hprog (N k) le_rfl]</td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code">  <span class="lk">have</span> hwalk : ∀ k : ℕ, ∃ t : ℕ, (t : ℝ) ≤ ∑ i ∈ Finset.range k, (N i : ℝ) ∧</td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code">      (Y ≤ y t ∨ w k ≤ y t) := <span class="lk">by</span></td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code">    intro k</td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code">    induction k <span class="lk">with</span></td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code">    | zero =&gt; exact ⟨0, <span class="lk">by</span> simp, Or.inr (<span class="lk">by</span> simp [w])⟩</td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code">    | succ k ih =&gt;</td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code">      rcases ih <span class="lk">with</span> ⟨t₀, ht₀, hstate⟩</td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code">      obtain ⟨t₁, ht₁, hstate₁⟩ := hband k t₀ hstate</td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code">      <span class="lk">have</span> hcast : (t₁ : ℝ) ≤ (t₀ : ℝ) + (N k : ℝ) := <span class="lk">by</span> exact_mod_cast ht₁</td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code">      exact ⟨t₁, <span class="lk">by</span> rw [Finset.sum_range_succ]; linarith, hstate₁⟩</td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code">  obtain ⟨T, hT_sum, hT_state⟩ := hwalk K</td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code">  <span class="lk">have</span> hYK : Y ≤ w K := <span class="lk">by</span></td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code">    <span class="lk">have</span> heq : (2 : ℝ) ^ Real.logb 2 (Y / y 0) = Y / y 0 :=</td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code">      Real.rpow_logb (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) (div_pos (lt_trans hy0 hyY) hy0)</td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code">    <span class="lk">have</span> hrpow : Y / y 0 ≤ (2 : ℝ) ^ K := <span class="lk">by</span></td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code">      rw [← heq, ← Real.rpow_natCast (2 : ℝ) K]</td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code">      exact Real.rpow_le_rpow_of_exponent_le (<span class="lk">by</span> norm_num) (Nat.le_ceil _)</td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code">    exact (div_le_iff₀ hy0).mp hrpow</td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">  <span class="lk">let</span> q : ℝ := (2 : ℝ) ^ (-(p - 1))</td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">  <span class="lk">have</span> hN_le : ∀ k : ℕ, (N k : ℝ) ≤ 1 + q ^ k / (c * y 0 ^ (p - 1)) := <span class="lk">fun</span> k =&gt; <span class="lk">by</span></td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">    <span class="lk">have</span> hceil_lt : (N k : ℝ) &lt; w k / δ k + 1 :=</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code">      Nat.ceil_lt_add_one (div_pos (hw_pos k) (hδ_pos k)).le</td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code">    <span class="lk">have</span> h2_eq : ((2 : ℝ) ^ k) ^ p = (2 : ℝ) ^ k * (2 : ℝ) ^ ((k : ℝ) * (p - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code">      rw [← Real.rpow_natCast (2 : ℝ) k, ← Real.rpow_mul (<span class="lk">by</span> norm_num), ← Real.rpow_add (<span class="lk">by</span> norm_num)]</td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code">      congr 1; ring</td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code">    <span class="lk">have</span> hy_eq : y 0 ^ p = y 0 * y 0 ^ (p - 1) := <span class="lk">by</span></td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code">      conv_lhs =&gt; rw [<span class="lk">show</span> p = 1 + (p - 1) <span class="lk">by</span> ring]</td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code">      rw [Real.rpow_add hy0, Real.rpow_one]</td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">    <span class="lk">have</span> hq_eq : q ^ k = ((2 : ℝ) ^ ((k : ℝ) * (p - 1)))⁻¹ := <span class="lk">by</span></td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">      dsimp [q]</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code">      rw [← Real.rpow_natCast _ k, ← Real.rpow_mul (<span class="lk">by</span> norm_num), neg_mul,</td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code">        mul_comm (p - 1) (k : ℝ), Real.rpow_neg (<span class="lk">by</span> norm_num)]</td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code">    <span class="lk">have</span> hwp : w k ^ p = ((2 : ℝ) ^ k) ^ p * y 0 ^ p := Real.mul_rpow (<span class="lk">by</span> positivity) hy0.le</td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code">    <span class="lk">have</span> h2k_ne : (2 : ℝ) ^ k ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code">    <span class="lk">have</span> h2kp_ne : (2 : ℝ) ^ ((k : ℝ) * (p - 1)) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">    <span class="lk">have</span> hc_ne : c ≠ 0 := hc.ne&#x27;</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">    <span class="lk">have</span> hyp_ne : y 0 ^ (p - 1) ≠ 0 := (Real.rpow_pos_of_pos hy0 _).ne&#x27;</td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">    <span class="lk">have</span> hratio_eq : w k / δ k = q ^ k / (c * y 0 ^ (p - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">      dsimp [w, δ]; rw [hwp, h2_eq, hy_eq, hq_eq]; field_simp</td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">    linarith</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">  <span class="lk">have</span> hq1 : q &lt; 1 := <span class="lk">by</span></td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">    simpa [q] using Real.rpow_lt_one_of_one_lt_of_neg (<span class="lk">by</span> norm_num : (1 : ℝ) &lt; 2) (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">  <span class="lk">have</span> hsum_le : ∑ k ∈ Finset.range K, (N k : ℝ) ≤</td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">      (K : ℝ) + 1 / (c * y 0 ^ (p - 1) * (1 - q)) := <span class="lk">by</span></td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">    <span class="lk">calc</span> ∑ k ∈ Finset.range K, (N k : ℝ)</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">        ≤ ∑ k ∈ Finset.range K, (1 + q ^ k / (c * y 0 ^ (p - 1))) :=</td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">          Finset.sum_le_sum <span class="lk">fun</span> k _ =&gt; hN_le k</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">      _ = (K : ℝ) + (∑ k ∈ Finset.range K, q ^ k) / (c * y 0 ^ (p - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code">        rw [Finset.sum_add_distrib, Finset.sum_const, Finset.card_range, nsmul_eq_mul, mul_one,</td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code">          ← Finset.sum_div]</td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code">      _ ≤ (K : ℝ) + (1 / (1 - q)) / (c * y 0 ^ (p - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code">        gcongr; exact geom_sum_le_inv_one_sub (Real.rpow_nonneg (<span class="lk">by</span> norm_num) _) hq1 K</td></tr>
+<tr id="L496"><td class="ln"><a href="#L496">496</a></td><td class="code">      _ = (K : ℝ) + 1 / (c * y 0 ^ (p - 1) * (1 - q)) := <span class="lk">by</span> rw [div_div, mul_comm (1 - q)]</td></tr>
+<tr id="L497"><td class="ln"><a href="#L497">497</a></td><td class="code">  exact ⟨T, le_trans hT_sum hsum_le, hT_state.elim id (le_trans hYK)⟩</td></tr>
+<tr id="L498"><td class="ln"><a href="#L498">498</a></td><td class="code"> </td></tr>
+<tr id="L499"><td class="ln"><a href="#L499">499</a></td><td class="code"><span class="lc">/-! ## Section 3 — 2-Step Tidal Acceleration &amp; Volume-Radius Identity (`L6`–`L7`) -/</span></td></tr>
+<tr id="L500"><td class="ln"><a href="#L500">500</a></td><td class="code"> </td></tr>
+<tr id="L501"><td class="ln"><a href="#L501">501</a></td><td class="code"><span class="lc">/-- **Thm L6**: Exact 2-Step Forward–Backward Tidal Acceleration Identity (`BUG-GR2-1` fixed). -/</span></td></tr>
+<tr id="L502"><td class="ln"><a href="#L502">502</a></td><td class="code"><span class="lk">theorem</span> two_step_forward_backward_tidal_identity {m r : ℕ}</td></tr>
+<tr id="L503"><td class="ln"><a href="#L503">503</a></td><td class="code">    (H₀ H₁ H₂ : Matrix (Fin m) (Fin r) ℝ) (G₁Inv : Matrix (Fin r) (Fin r) ℝ)</td></tr>
+<tr id="L504"><td class="ln"><a href="#L504">504</a></td><td class="code">    (hG₁ : G₁Inv * (H₁ᵀ * H₁) = 1) :</td></tr>
+<tr id="L505"><td class="ln"><a href="#L505">505</a></td><td class="code">    (G₁Inv * (H₁ᵀ * H₂) - 1) - (1 - G₁Inv * (H₁ᵀ * H₀)) =</td></tr>
+<tr id="L506"><td class="ln"><a href="#L506">506</a></td><td class="code">      G₁Inv * (H₁ᵀ * (H₂ - (2 : ℝ) • H₁ + H₀)) := <span class="lk">by</span></td></tr>
+<tr id="L507"><td class="ln"><a href="#L507">507</a></td><td class="code">  <span class="lk">have</span> hrhs : G₁Inv * (H₁ᵀ * (H₂ - (2 : ℝ) • H₁ + H₀)) =</td></tr>
+<tr id="L508"><td class="ln"><a href="#L508">508</a></td><td class="code">      G₁Inv * (H₁ᵀ * H₂) - (2 : ℝ) • (G₁Inv * (H₁ᵀ * H₁)) + G₁Inv * (H₁ᵀ * H₀) := <span class="lk">by</span></td></tr>
+<tr id="L509"><td class="ln"><a href="#L509">509</a></td><td class="code">    simp only [Matrix.mul_add, Matrix.mul_sub, Matrix.mul_smul]</td></tr>
+<tr id="L510"><td class="ln"><a href="#L510">510</a></td><td class="code">  rw [hrhs, hG₁, two_smul]</td></tr>
+<tr id="L511"><td class="ln"><a href="#L511">511</a></td><td class="code">  abel</td></tr>
+<tr id="L512"><td class="ln"><a href="#L512">512</a></td><td class="code"> </td></tr>
+<tr id="L513"><td class="ln"><a href="#L513">513</a></td><td class="code"><span class="lc">/-- **Thm L7**: Exact Volume-Radius 2nd-Difference Expansion Identity (zero Taylor). -/</span></td></tr>
+<tr id="L514"><td class="ln"><a href="#L514">514</a></td><td class="code"><span class="lk">theorem</span> volume_radius_second_diff_identity {r : ℕ} (hr : 0 &lt; r)</td></tr>
+<tr id="L515"><td class="ln"><a href="#L515">515</a></td><td class="code">    {V₀ V₁ V₂ θ₀ θ₁ : ℝ} (hV₀ : 0 &lt; V₀) (h1θ₀ : 0 &lt; 1 + θ₀ / (r : ℝ))</td></tr>
+<tr id="L516"><td class="ln"><a href="#L516">516</a></td><td class="code">    (hV₁ : V₁ = (1 + θ₀ / (r : ℝ)) * V₀) (hV₂ : V₂ = (1 + θ₁ / (r : ℝ)) * V₁) :</td></tr>
+<tr id="L517"><td class="ln"><a href="#L517">517</a></td><td class="code">    (V₂ - 2 * V₁ + V₀) / V₁ =</td></tr>
+<tr id="L518"><td class="ln"><a href="#L518">518</a></td><td class="code">      (θ₁ - θ₀) / (r : ℝ) + (θ₀ / (r : ℝ)) ^ 2 / (1 + θ₀ / (r : ℝ)) := <span class="lk">by</span></td></tr>
+<tr id="L519"><td class="ln"><a href="#L519">519</a></td><td class="code">  <span class="lk">have</span> hr_ne : (r : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr hr.ne&#x27;</td></tr>
+<tr id="L520"><td class="ln"><a href="#L520">520</a></td><td class="code">  <span class="lk">have</span> h1θ₀_ne : 1 + θ₀ / (r : ℝ) ≠ 0 := h1θ₀.ne&#x27;</td></tr>
+<tr id="L521"><td class="ln"><a href="#L521">521</a></td><td class="code">  <span class="lk">have</span> hrθ_ne : (r : ℝ) + θ₀ ≠ 0 := <span class="lk">by</span></td></tr>
+<tr id="L522"><td class="ln"><a href="#L522">522</a></td><td class="code">    <span class="lk">have</span> hmul : (r : ℝ) + θ₀ = (r : ℝ) * (1 + θ₀ / (r : ℝ)) := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L523"><td class="ln"><a href="#L523">523</a></td><td class="code">    rw [hmul]; exact mul_ne_zero hr_ne h1θ₀_ne</td></tr>
+<tr id="L524"><td class="ln"><a href="#L524">524</a></td><td class="code">  <span class="lk">have</span> hV₀_ne : V₀ ≠ 0 := hV₀.ne&#x27;</td></tr>
+<tr id="L525"><td class="ln"><a href="#L525">525</a></td><td class="code">  rw [hV₂, hV₁]; field_simp; ring</td></tr>
+<tr id="L526"><td class="ln"><a href="#L526">526</a></td><td class="code"> </td></tr>
+<tr id="L527"><td class="ln"><a href="#L527">527</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L528"><td class="ln"><a href="#L528">528</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L529"><td class="ln"><a href="#L529">529</a></td><td class="code"><span class="lk">end</span> Paper.JetRelativity.DiscreteRaychaudhuri</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

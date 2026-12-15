@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Ch1DualPlancherel.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Ch1DualPlancherel.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Ch1DualPlancherel.lean</span>
+          <div class="code-meta">
+            <span>692 lines</span>
+            <span>33 decls</span>
+            <a href="../raw/Paper/Ch1DualPlancherel.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"> </td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"># Paper.Ch1DualPlancherel — Pillar 1: Dual Kronecker–Laplacian Plancherel Identity &amp; Littlewood–Paley Frame Equivalence</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Formalises Pillar 1 of *Nonlinear Harmonic Analysis of Feature Learning*:</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">1. Weighted finite-space `L²(p; E)` inner product, orthogonal data-frequency shell resolutions</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc">   `IsDataShellResolution`, componentwise scalar projector lift `Q_lift`, and joint dual-frequency</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">   cells `dualBandCell` / `dualCellEnergy`.</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">2. `theorem_1_1_dual_kronecker_laplacian_plancherel` &amp; `dual_cross_hessian_plancherel`:</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">   exact parameter/data projection commutation, joint 2D reconstruction, pairwise 2D cell</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">   orthogonality, and zero-error Dual Plancherel Identity for vector fields and multi-column</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">   Cross-Hessian operators.</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">3. `theorem_1_2_symmetry_selection_rule_vanishing`: symmetry selection rule proving exact</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">   vanishing of all high-stage cells `s &gt; s₀` whenever `g` takes values in `U s₀`.</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">4. `theorem_1_3_two_sided_littlewood_paley_frame`, `vector_spectral_bracket_from_scalar`, and</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">   `littlewood_paley_frame_sharpness_witness`: two-sided Littlewood–Paley frame bounds on Kron</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc">   shells, exact isometric equality on tight shells (`lam_lo = lam_hi`), and constructive 2-mode</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lc">   sharpness witness attaining both lower and upper bounds with equality.</span></td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">namespace</span> Paper.Ch1DualPlancherel</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"> </td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">open</span> Matrix Paper.Shared</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">open</span> scoped BigOperators Matrix</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"> </td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">/-! ## 1. Weighted Finite-Space `L²(p; E)` Inner Product &amp; Orthogonal Data-Frequency Shells -/</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"> </td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"><span class="lc">/-- Weighted `L²(p; E)` inner product on `Fin N → E`. -/</span></td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"><span class="lk">def</span> l2Inner {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">    (p : Fin N → ℝ) (f g : Fin N → E) : ℝ :=</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">  ∑ i : Fin N, p i * inner ℝ (f i) (g i)</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"> </td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lc">/-- Weighted `L²(p; E)` squared norm on `Fin N → E`. -/</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code"><span class="lk">def</span> l2NormSq {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    (p : Fin N → ℝ) (g : Fin N → E) : ℝ :=</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  ∑ i : Fin N, p i * ‖g i‖ ^ 2</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"> </td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"><span class="lk">lemma</span> l2Inner_self_eq_l2NormSq {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    (p : Fin N → ℝ) (g : Fin N → E) :</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">    l2Inner p g g = l2NormSq p g := <span class="lk">by</span></td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  unfold l2Inner l2NormSq</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">  refine Finset.sum_congr rfl <span class="lk">fun</span> i _ =&gt; ?_</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">  rw [real_inner_self_eq_norm_sq]</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"> </td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"><span class="lk">lemma</span> l2NormSq_nonneg {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">    {p : Fin N → ℝ} (hp : ∀ i : Fin N, 0 ≤ p i) (g : Fin N → E) :</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">    0 ≤ l2NormSq p g := <span class="lk">by</span></td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">  unfold l2NormSq</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">  exact Finset.sum_nonneg <span class="lk">fun</span> i _ =&gt; mul_nonneg (hp i) (sq_nonneg ‖g i‖)</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code"> </td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code"><span class="lk">lemma</span> l2Inner_comm {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">    (p : Fin N → ℝ) (f g : Fin N → E) :</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">    l2Inner p f g = l2Inner p g f := <span class="lk">by</span></td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  unfold l2Inner</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">  refine Finset.sum_congr rfl <span class="lk">fun</span> i _ =&gt; ?_</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  rw [real_inner_comm]</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code"> </td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code"><span class="lk">lemma</span> l2Inner_sum_left {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    {ι : Type*} (s : Finset ι) (p : Fin N → ℝ) (f : ι → Fin N → E) (g : Fin N → E) :</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">    l2Inner p (<span class="lk">fun</span> i =&gt; ∑ a ∈ s, f a i) g = ∑ a ∈ s, l2Inner p (f a) g := <span class="lk">by</span></td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">  unfold l2Inner</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">  simp_rw [sum_inner, Finset.mul_sum]</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">  exact Finset.sum_comm</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code"> </td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code"><span class="lk">lemma</span> l2Inner_sum_right {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">    {ι : Type*} (s : Finset ι) (p : Fin N → ℝ) (f : Fin N → E) (g : ι → Fin N → E) :</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    l2Inner p f (<span class="lk">fun</span> i =&gt; ∑ b ∈ s, g b i) = ∑ b ∈ s, l2Inner p f (g b) := <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">  unfold l2Inner</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">  simp_rw [inner_sum, Finset.mul_sum]</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">  exact Finset.sum_comm</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code"> </td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code"><span class="lc">/-- An orthogonal `L²(p)` data-shell decomposition of `Fin N → E` into `R + 1` shells,</span></td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code"><span class="lc">compatible with `ℝ`-linear maps on the fiber `E`. -/</span></td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code"><span class="lk">structure</span> IsDataShellResolution {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    (p : Fin N → ℝ) {R : ℕ} (Q : Fin (R + 1) → (Fin N → E) → (Fin N → E)) : Prop <span class="lk">where</span></td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">  complete : ∀ (g : Fin N → E) (i : Fin N), ∑ r : Fin (R + 1), Q r g i = g i</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">  orthogonal : ∀ (r r&#x27; : Fin (R + 1)), r ≠ r&#x27; → ∀ (f g : Fin N → E),</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">    l2Inner p (Q r f) (Q r&#x27; g) = 0</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">  map_linear : ∀ (r : Fin (R + 1)) (T : E →ₗ[ℝ] E) (g : Fin N → E) (i : Fin N),</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">    Q r (<span class="lk">fun</span> j =&gt; T (g j)) i = T (Q r g i)</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code"> </td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code"><span class="lc">/-- Parseval identity along any orthogonal data-shell resolution `IsDataShellResolution`. -/</span></td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code"><span class="lk">lemma</span> isDataShellResolution_parseval {N R : ℕ} {E : Type*}</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">    {p : Fin N → ℝ} {Q : Fin (R + 1) → (Fin N → E) → (Fin N → E)}</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    (hQ : IsDataShellResolution p Q) (g : Fin N → E) :</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    l2NormSq p g = ∑ r : Fin (R + 1), l2NormSq p (Q r g) := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">  rw [← l2Inner_self_eq_l2NormSq]</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">  <span class="lk">have</span> hg : g = <span class="lk">fun</span> i =&gt; ∑ r : Fin (R + 1), Q r g i := funext (<span class="lk">fun</span> i =&gt; (hQ.complete g i).symm)</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">  conv_lhs =&gt; rw [hg]</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">  rw [l2Inner_sum_left]</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">  refine Finset.sum_congr rfl <span class="lk">fun</span> r _ =&gt; ?_</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">  rw [l2Inner_sum_right, Finset.sum_eq_single r]</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">  · exact l2Inner_self_eq_l2NormSq p (Q r g)</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">  · intro r&#x27; _ hne</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">    exact hQ.orthogonal r r&#x27; hne.symm g g</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  · intro hr</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">    exact absurd (Finset.mem_univ r) hr</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code"> </td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code"><span class="lc">/-- Componentwise lift of scalar `(N × N)` data-shell matrices `Q_mat r` to vector-valued fields</span></td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code"><span class="lc">`Fin N → E`. -/</span></td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code"><span class="lk">def</span> Q_lift {N R : ℕ} {E : Type*} [AddCommGroup E] [Module ℝ E]</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    (r : Fin (R + 1)) (g : Fin N → E) : Fin N → E :=</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">  <span class="lk">fun</span> i =&gt; ∑ j : Fin N, Q_mat r i j • g j</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code"> </td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code"><span class="lc">/-- Scalar `p`-orthogonal data-shell projector matrices `Q_mat` satisfying `∑ r, Q_mat r = 1`</span></td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code"><span class="lc">and `(Q_mat r)ᵀ * diag(p) * (Q_mat r&#x27;) = 0` (`r ≠ r&#x27;`) automatically induce an</span></td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code"><span class="lc">`IsDataShellResolution` on `Fin N → E` via `Q_lift`. -/</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code"><span class="lk">lemma</span> qLift_isDataShellResolution {N R : ℕ} (E : Type*)</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">    (p : Fin N → ℝ) (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    (hQ_sum : ∑ r : Fin (R + 1), Q_mat r = 1)</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">    (hQ_orth : ∀ r r&#x27; : Fin (R + 1), r ≠ r&#x27; → (Q_mat r)ᵀ * Matrix.diagonal p * Q_mat r&#x27; = 0) :</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">    IsDataShellResolution (E := E) p (Q_lift Q_mat) <span class="lk">where</span></td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">  complete := <span class="lk">by</span></td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">    intro g i</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">    unfold Q_lift</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">    rw [Finset.sum_comm]</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">    <span class="lk">have</span> hsum_entry : ∀ j : Fin N, ∑ r : Fin (R + 1), Q_mat r i j =</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">        (1 : Matrix (Fin N) (Fin N) ℝ) i j := <span class="lk">by</span></td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">      intro j</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">      rw [← hQ_sum, Matrix.sum_apply]</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    <span class="lk">have</span> hpull : ∀ j : Fin N, (∑ r : Fin (R + 1), Q_mat r i j • g j) =</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">        (∑ r : Fin (R + 1), Q_mat r i j) • g j := <span class="lk">by</span></td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">      intro j</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">      rw [Finset.sum_smul]</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">    simp_rw [hpull, hsum_entry, Matrix.one_apply]</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">    rw [Finset.sum_eq_single i]</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">    · simp</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">    · intro j _ hji</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">      simp [hji.symm]</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">    · intro hi</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">      exact absurd (Finset.mem_univ i) hi</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">  orthogonal := <span class="lk">by</span></td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">    intro r r&#x27; hne f g</td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code">    unfold l2Inner Q_lift</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">    <span class="lk">have</span> hmat := hQ_orth r r&#x27; hne</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">    <span class="lk">have</span> hentry : ∀ j k : Fin N, ∑ i : Fin N, p i * (Q_mat r i j * Q_mat r&#x27; i k) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">      intro j k</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">      <span class="lk">have</span> h0 : (((Q_mat r)ᵀ * Matrix.diagonal p * Q_mat r&#x27;) j k) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">        rw [hmat, Matrix.zero_apply]</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">      rw [Matrix.mul_apply] at h0</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">      rw [← h0]</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> i _ =&gt; ?_</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">      rw [Matrix.mul_apply, Finset.sum_eq_single i]</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">      · simp [Matrix.transpose_apply]</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">        ring</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">      · intro m _ hmi</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">        simp [hmi]</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">      · intro hi</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">        exact absurd (Finset.mem_univ i) hi</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">    <span class="lk">have</span> hexpand : ∀ i : Fin N,</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">        p i * inner ℝ (∑ j : Fin N, Q_mat r i j • f j) (∑ k : Fin N, Q_mat r&#x27; i k • g k) =</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">          ∑ j : Fin N, ∑ k : Fin N,</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">            (p i * (Q_mat r i j * Q_mat r&#x27; i k)) * inner ℝ (f j) (g k) := <span class="lk">by</span></td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">      intro i</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">      rw [sum_inner, Finset.mul_sum]</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">      rw [inner_sum, Finset.mul_sum]</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> k _ =&gt; ?_</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">      rw [real_inner_smul_left, real_inner_smul_right]</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">      ring</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">    simp_rw [hexpand]</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    rw [Finset.sum_comm]</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">    refine Finset.sum_eq_zero <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    rw [Finset.sum_comm]</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">    refine Finset.sum_eq_zero <span class="lk">fun</span> k _ =&gt; ?_</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">    rw [← Finset.sum_mul, hentry j k, zero_mul]</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">  map_linear := <span class="lk">by</span></td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    intro r T g i</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    unfold Q_lift</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    rw [map_sum]</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    rw [map_smul]</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code"> </td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code"><span class="lc">/-- `bandProj U s` packaged as an `ℝ`-linear map `E →ₗ[ℝ] E`. -/</span></td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code"><span class="lk">def</span> bandProjLinear {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">    (s : Fin (K + 1)) : E →ₗ[ℝ] E :=</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  Fin.cases (U 0).starProjection.toLinearMap</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">    (<span class="lk">fun</span> j =&gt; (U j.succ).starProjection.toLinearMap -</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">      (U j.castSucc).starProjection.toLinearMap) s</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code"> </td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">@[simp]</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code"><span class="lk">lemma</span> bandProjLinear_apply {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">    {K : ℕ} (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">    (s : Fin (K + 1)) (v : E) :</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">    bandProjLinear U s v = bandProj U s v := <span class="lk">by</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">  cases s using Fin.cases &lt;;&gt; rfl</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code"> </td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code"><span class="lc">/-- Joint dual-frequency `(s, r)` projection `Π_s (Q_r g)` on `Fin N → E`. -/</span></td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code"><span class="lk">def</span> dualBandCell {N K R : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1)) (g : Fin N → E) : Fin N → E :=</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">  <span class="lk">fun</span> i =&gt; bandProj U s (Q_lift Q_mat r g i)</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code"> </td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code"><span class="lc">/-- Joint dual-frequency `(s, r)` cell spectral energy `‖Π_s Q_r g‖²_{L²(p)}`. -/</span></td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code"><span class="lk">def</span> dualCellEnergy {N K R : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1)) (g : Fin N → E) : ℝ :=</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">  l2NormSq p (dualBandCell U Q_mat s r g)</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code"> </td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code"><span class="lk">lemma</span> dualCellEnergy_nonneg {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">    {p : Fin N → ℝ} (hp : ∀ i : Fin N, 0 ≤ p i)</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1)) (g : Fin N → E) :</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">    0 ≤ dualCellEnergy p U Q_mat s r g :=</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">  l2NormSq_nonneg hp (dualBandCell U Q_mat s r g)</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code"> </td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code"><span class="lc">/-! ## 2. Exact Dual Kronecker–Laplacian Plancherel Identity &amp; Cell Orthogonality -/</span></td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code"> </td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code"><span class="lc">/-- Exact commutation between parameter-space band projections `bandProj U s` and</span></td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code"><span class="lc">data-space shell projections `Q_lift Q_mat r`. -/</span></td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code"><span class="lk">lemma</span> bandProj_comm_qLift {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1)) (g : Fin N → E) (i : Fin N) :</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">    bandProj U s (Q_lift Q_mat r g i) =</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">      Q_lift Q_mat r (<span class="lk">fun</span> j =&gt; bandProj U s (g j)) i := <span class="lk">by</span></td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">  simp only [← bandProjLinear_apply U s, Q_lift, map_sum, map_smul]</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code"> </td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code"><span class="lk">lemma</span> dualBandCell_eq_qLift_bandProj {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1)) (g : Fin N → E) :</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">    dualBandCell U Q_mat s r g = Q_lift Q_mat r (<span class="lk">fun</span> j =&gt; bandProj U s (g j)) :=</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">  funext (bandProj_comm_qLift U Q_mat s r g)</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code"> </td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code"><span class="lc">/-- Joint 2D `(s, r)` cell reconstruction of any field `g : Fin N → E`. -/</span></td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code"><span class="lk">lemma</span> dualBandCell_sum_reconstruction {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">    (hU_top : ∀ v : E, ((U (Fin.last K)).starProjection v : E) = v)</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">    (hQ_sum : ∑ r : Fin (R + 1), Q_mat r = 1)</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">    (g : Fin N → E) (i : Fin N) :</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">    ∑ s : Fin (K + 1), ∑ r : Fin (R + 1), dualBandCell U Q_mat s r g i = g i := <span class="lk">by</span></td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">  rw [Finset.sum_comm]</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">  <span class="lk">have</span> hinner : ∀ r : Fin (R + 1),</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">      ∑ s : Fin (K + 1), dualBandCell U Q_mat s r g i = Q_lift Q_mat r g i := <span class="lk">by</span></td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">    intro r</td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">    unfold dualBandCell</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">    rw [bandProj_sum_eq_last U, hU_top]</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">  simp_rw [hinner]</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">  <span class="lk">have</span> hres := qLift_isDataShellResolution E (<span class="lk">fun</span> _ =&gt; (0 : ℝ)) Q_mat hQ_sum</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">    (<span class="lk">fun</span> _ _ _ =&gt; <span class="lk">by</span> ext j k; simp [Matrix.mul_apply])</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">  exact hres.complete g i</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code"> </td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code"><span class="lc">/-- Pairwise `L²(p)` orthogonality of distinct 2D dual-frequency cells `(s, r) ≠ (s&#x27;, r&#x27;)`. -/</span></td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code"><span class="lk">lemma</span> dualBandCell_orthogonal {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">    (hU_mono : Monotone U)</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">    (hQ_sum : ∑ r : Fin (R + 1), Q_mat r = 1)</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">    (hQ_orth : ∀ r r&#x27; : Fin (R + 1), r ≠ r&#x27; → (Q_mat r)ᵀ * Matrix.diagonal p * Q_mat r&#x27; = 0)</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">    {s s&#x27; : Fin (K + 1)} {r r&#x27; : Fin (R + 1)} (hne : (s, r) ≠ (s&#x27;, r&#x27;))</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code">    (f g : Fin N → E) :</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    l2Inner p (dualBandCell U Q_mat s r f) (dualBandCell U Q_mat s&#x27; r&#x27; g) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">  by_cases hs : s = s&#x27;</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">  · subst hs</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">    <span class="lk">have</span> hr : r ≠ r&#x27; := <span class="lk">fun</span> hrr =&gt; hne (Prod.ext rfl hrr)</td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">    rw [dualBandCell_eq_qLift_bandProj, dualBandCell_eq_qLift_bandProj]</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">    exact (qLift_isDataShellResolution E p Q_mat hQ_sum hQ_orth).orthogonal r r&#x27; hr</td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">      (<span class="lk">fun</span> j =&gt; bandProj U s (f j)) (<span class="lk">fun</span> j =&gt; bandProj U s (g j))</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">  · unfold l2Inner dualBandCell</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">    refine Finset.sum_eq_zero <span class="lk">fun</span> i _ =&gt; ?_</td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">    rw [bandProj_orthogonal U hU_mono hs, mul_zero]</td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code"> </td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code"><span class="lc">/-- Exact zero-error Dual Plancherel Identity on `L²(p; E)`. -/</span></td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code"><span class="lk">lemma</span> dual_plancherel_identity {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">    (hU_mono : Monotone U)</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">    (hU_top : ∀ v : E, ((U (Fin.last K)).starProjection v : E) = v)</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">    (hQ_sum : ∑ r : Fin (R + 1), Q_mat r = 1)</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">    (hQ_orth : ∀ r r&#x27; : Fin (R + 1), r ≠ r&#x27; → (Q_mat r)ᵀ * Matrix.diagonal p * Q_mat r&#x27; = 0)</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">    (g : Fin N → E) :</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">    l2NormSq p g = ∑ s : Fin (K + 1), ∑ r : Fin (R + 1), dualCellEnergy p U Q_mat s r g := <span class="lk">by</span></td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">  <span class="lk">have</span> hQ := qLift_isDataShellResolution E p Q_mat hQ_sum hQ_orth</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">  rw [isDataShellResolution_parseval hQ g]</td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">  <span class="lk">have</span> hshell : ∀ r : Fin (R + 1),</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">      l2NormSq p (Q_lift Q_mat r g) =</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">        ∑ s : Fin (K + 1), dualCellEnergy p U Q_mat s r g := <span class="lk">by</span></td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">    intro r</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">    unfold l2NormSq dualCellEnergy dualBandCell</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ i : Fin N,</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">        p i * ‖Q_lift Q_mat r g i‖ ^ 2 =</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">          ∑ s : Fin (K + 1), p i * ‖bandProj U s (Q_lift Q_mat r g i)‖ ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">      intro i</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">      <span class="lk">have</span> hpars := bandProj_parseval U hU_mono (Q_lift Q_mat r g i)</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">      rw [hU_top] at hpars</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">      rw [hpars, Finset.mul_sum]</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">    simp_rw [hpt]</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">    exact Finset.sum_comm</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">  simp_rw [hshell]</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">  exact Finset.sum_comm</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code"> </td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code"><span class="lc">/-- **Theorem 1.1 (Exact Dual Kronecker–Laplacian Plancherel Identity &amp; Cell Orthogonality)**.</span></td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code"><span class="lc">For any nested parameter subspace filtration `U₀ ≤ ⋯ ≤ U_K = E` and scalar `p`-orthogonal</span></td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code"><span class="lc">data-shell projector resolution `Q_mat`, parameter band projections and data shell projections:</span></td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code"><span class="lc">1. commute pointwise;</span></td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code"><span class="lc">2. reconstruct every field `g : Fin N → E` across the `(K + 1) × (R + 1)` dual lattice;</span></td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code"><span class="lc">3. decompose `L²(p; E)` into pairwise orthogonal 2D cells `(s, r)`; and</span></td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code"><span class="lc">4. satisfy the exact zero-error Dual Plancherel Identity. -/</span></td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code"><span class="lk">theorem</span> theorem_1_1_dual_kronecker_laplacian_plancherel {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">    (hU_mono : Monotone U)</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">    (hU_top : ∀ v : E, ((U (Fin.last K)).starProjection v : E) = v)</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">    (hQ_sum : ∑ r : Fin (R + 1), Q_mat r = 1)</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">    (hQ_orth : ∀ r r&#x27; : Fin (R + 1), r ≠ r&#x27; → (Q_mat r)ᵀ * Matrix.diagonal p * Q_mat r&#x27; = 0)</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">    (f g : Fin N → E) :</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">    (∀ (s : Fin (K + 1)) (r : Fin (R + 1)) (i : Fin N),</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">      bandProj U s (Q_lift Q_mat r g i) = Q_lift Q_mat r (<span class="lk">fun</span> j =&gt; bandProj U s (g j)) i) ∧</td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">    (∀ i : Fin N,</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">      ∑ s : Fin (K + 1), ∑ r : Fin (R + 1), dualBandCell U Q_mat s r g i = g i) ∧</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">    (∀ (s s&#x27; : Fin (K + 1)) (r r&#x27; : Fin (R + 1)), (s, r) ≠ (s&#x27;, r&#x27;) →</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">      l2Inner p (dualBandCell U Q_mat s r f) (dualBandCell U Q_mat s&#x27; r&#x27; g) = 0) ∧</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">    (l2NormSq p g =</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">      ∑ s : Fin (K + 1), ∑ r : Fin (R + 1), dualCellEnergy p U Q_mat s r g) :=</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">  ⟨<span class="lk">fun</span> s r i =&gt; bandProj_comm_qLift U Q_mat s r g i,</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">   <span class="lk">fun</span> i =&gt; dualBandCell_sum_reconstruction U hU_top Q_mat hQ_sum g i,</td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">   <span class="lk">fun</span> _ _ _ _ hne =&gt; dualBandCell_orthogonal p U hU_mono Q_mat hQ_sum hQ_orth hne f g,</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">   dual_plancherel_identity p U hU_mono hU_top Q_mat hQ_sum hQ_orth g⟩</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code"> </td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code"><span class="lc">/-- **Cross-Hessian / Multi-Column Frobenius Plancherel Corollary**.</span></td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code"><span class="lc">Decomposes the `p`-weighted Frobenius energy of an operator family `M : Fin N → Fin d_in → E`</span></td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code"><span class="lc">(representing the `d_in` columns of `M(x_i, θ)` in `E`) across all dual `(s, r)` cells without</span></td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code"><span class="lc">remainder. -/</span></td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code"><span class="lk">theorem</span> dual_cross_hessian_plancherel {N K R d_in : ℕ} {E : Type*}</td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">    (hU_mono : Monotone U)</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">    (hU_top : ∀ v : E, ((U (Fin.last K)).starProjection v : E) = v)</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">    (hQ_sum : ∑ r : Fin (R + 1), Q_mat r = 1)</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">    (hQ_orth : ∀ r r&#x27; : Fin (R + 1), r ≠ r&#x27; → (Q_mat r)ᵀ * Matrix.diagonal p * Q_mat r&#x27; = 0)</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code">    (M : Fin N → Fin d_in → E) :</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">    ∑ i : Fin N, p i * (∑ c : Fin d_in, ‖M i c‖ ^ 2) =</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">      ∑ s : Fin (K + 1), ∑ r : Fin (R + 1), ∑ c : Fin d_in,</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">        dualCellEnergy p U Q_mat s r (<span class="lk">fun</span> i =&gt; M i c) := <span class="lk">by</span></td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">  simp_rw [Finset.mul_sum]</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">  rw [Finset.sum_comm]</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">  <span class="lk">have</span> hcol : ∀ c : Fin d_in,</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">      ∑ i : Fin N, p i * ‖M i c‖ ^ 2 =</td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">        ∑ s : Fin (K + 1), ∑ r : Fin (R + 1),</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">          dualCellEnergy p U Q_mat s r (<span class="lk">fun</span> i =&gt; M i c) :=</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">    <span class="lk">fun</span> c =&gt; dual_plancherel_identity p U hU_mono hU_top Q_mat hQ_sum hQ_orth (<span class="lk">fun</span> i =&gt; M i c)</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">  simp_rw [hcol]</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">  rw [Finset.sum_comm]</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">  refine Finset.sum_congr rfl <span class="lk">fun</span> s _ =&gt; ?_</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">  exact Finset.sum_comm</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code"> </td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code"><span class="lc">/-! ## 3. Symmetry Selection Rule &amp; Forbidden High-Stage Vanishing -/</span></td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code"> </td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code"><span class="lc">/-- Orthogonal projection onto a submodule fixes every vector already in that submodule. -/</span></td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code"><span class="lk">lemma</span> starProjection_eq_self_of_mem {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code">    (W : Submodule ℝ E) [W.HasOrthogonalProjection] {v : E} (hv : v ∈ W) :</td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code">    (W.starProjection v : E) = v := <span class="lk">by</span></td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">  <span class="lk">have</span> hu_mem : v - (W.starProjection v : E) ∈ W :=</td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">    W.sub_mem hv (W.starProjection_apply_mem v)</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code">  <span class="lk">have</span> horth : inner ℝ (v - (W.starProjection v : E)) (v - (W.starProjection v : E)) = 0 :=</td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code">    W.starProjection_inner_eq_zero v (v - (W.starProjection v : E)) hu_mem</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">  exact (sub_eq_zero.mp (inner_self_eq_zero.mp horth)).symm</td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code"> </td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code"><span class="lc">/-- Any vector in `U s₀` has zero projection onto every strictly finer band `s &gt; s₀`. -/</span></td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code"><span class="lk">lemma</span> bandProj_eq_zero_of_mem_of_lt {K : ℕ} {E : Type*}</td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code">    (hU_mono : Monotone U)</td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code">    {s₀ s : Fin (K + 1)} (hs : s₀ &lt; s) {v : E} (hv : v ∈ U s₀) :</td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code">    bandProj U s v = 0 := <span class="lk">by</span></td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code">  cases s using Fin.cases <span class="lk">with</span></td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code">  | zero =&gt; exact absurd hs (Nat.not_lt_zero _)</td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code">  | succ j =&gt;</td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code">    <span class="lk">have</span> hle_cast : s₀ ≤ j.castSucc := Nat.le_of_lt_succ hs</td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code">    <span class="lk">have</span> hle_succ : s₀ ≤ j.succ := le_of_lt hs</td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code">    change ((U j.succ).starProjection v : E) - ((U j.castSucc).starProjection v : E) = 0</td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code">    rw [starProjection_eq_self_of_mem (U j.succ) (hU_mono hle_succ hv),</td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code">        starProjection_eq_self_of_mem (U j.castSucc) (hU_mono hle_cast hv),</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">        sub_self]</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code"> </td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code"><span class="lc">/-- Data-shell lifting `Q_lift` preserves membership in any parameter submodule `W ≤ E`. -/</span></td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code"><span class="lk">lemma</span> qLift_mem_of_mem {N R : ℕ} {E : Type*} [AddCommGroup E] [Module ℝ E]</td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">    (W : Submodule ℝ E) (r : Fin (R + 1)) {g : Fin N → E} (hg : ∀ i : Fin N, g i ∈ W)</td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">    (i : Fin N) :</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code">    Q_lift Q_mat r g i ∈ W := <span class="lk">by</span></td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code">  unfold Q_lift</td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code">  exact W.sum_mem <span class="lk">fun</span> j _ =&gt; W.smul_mem (Q_mat r i j) (hg j)</td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code"> </td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code"><span class="lc">/-- **Theorem 1.2 (Symmetry Selection Rule &amp; Forbidden High-Stage Vanishing)**.</span></td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code"><span class="lc">If `g : Fin N → E` takes values in the coarse symmetry subspace `U s₀` (e.g. per-sample gradients</span></td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code"><span class="lc">or Cross-Hessian columns evaluated at `θ ∈ U s₀`), then for every high parameter stage `s &gt; s₀`</span></td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code"><span class="lc">and every data frequency shell `r`, both the dual cell field `dualBandCell` and its spectral</span></td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code"><span class="lc">energy `dualCellEnergy` vanish identically. -/</span></td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code"><span class="lk">theorem</span> theorem_1_2_symmetry_selection_rule_vanishing {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">    (hU_mono : Monotone U)</td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">    {s₀ s : Fin (K + 1)} (hs : s₀ &lt; s) (r : Fin (R + 1))</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code">    {g : Fin N → E} (hg : ∀ i : Fin N, g i ∈ U s₀) :</td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code">    (∀ i : Fin N, dualBandCell U Q_mat s r g i = 0) ∧</td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code">      dualCellEnergy p U Q_mat s r g = 0 := <span class="lk">by</span></td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code">  <span class="lk">have</span> hcell : ∀ i : Fin N, dualBandCell U Q_mat s r g i = 0 := <span class="lk">by</span></td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code">    intro i</td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code">    exact bandProj_eq_zero_of_mem_of_lt U hU_mono hs (qLift_mem_of_mem Q_mat (U s₀) r hg i)</td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code">  refine ⟨hcell, ?_⟩</td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code">  unfold dualCellEnergy l2NormSq</td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code">  refine Finset.sum_eq_zero <span class="lk">fun</span> i _ =&gt; ?_</td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code">  simp [hcell i]</td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code"> </td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code"><span class="lc">/-! ## 4. Two-Sided Littlewood–Paley Tight-Frame Equivalence on Kron Shells -/</span></td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code"> </td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code"><span class="lc">/-- Vector-valued `p`-weighted Laplacian Dirichlet energy</span></td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code"><span class="lc">`Dir_U(h) = ∑ i, p_i ⟨h_i, ∑ j, (L_U)_{i,j} h_j⟩_E`. -/</span></td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code"><span class="lk">def</span> dirichletEnergy {N : ℕ} {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code">    (p : Fin N → ℝ) (L_U : Matrix (Fin N) (Fin N) ℝ) (h : Fin N → E) : ℝ :=</td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code">  ∑ i : Fin N, p i * inner ℝ (h i) (∑ j : Fin N, L_U i j • h j)</td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code"> </td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code"><span class="lc">/-- Coordinate evaluation `v ↦ v.ofLp μ` on `EuclideanSpace ℝ (Fin P)` as an `ℝ`-linear map. -/</span></td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code"><span class="lk">private</span> <span class="lk">def</span> euclidCoord {P : ℕ} (μ : Fin P) : EuclideanSpace ℝ (Fin P) →ₗ[ℝ] ℝ <span class="lk">where</span></td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">  toFun v := v.ofLp μ</td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">  map_add&#x27; _ _ := rfl</td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">  map_smul&#x27; _ _ := rfl</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code"> </td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code"><span class="lc">/-- Constructive lift of a scalar Laplacian spectral bracket on `range(Q_mat r)` to the</span></td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code"><span class="lc">vector-valued `EuclideanSpace ℝ (Fin P)` bracket on `range(Q_lift Q_mat r)` by summing</span></td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code"><span class="lc">coordinates. -/</span></td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code"><span class="lk">lemma</span> vector_spectral_bracket_from_scalar {N R P : ℕ}</td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code">    (p : Fin N → ℝ) (L_U : Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">    (r : Fin (R + 1)) {lam_lo lam_hi : ℝ}</td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">    (hscalar : ∀ u ∈ Set.range (Q_mat r).mulVec,</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code">      lam_lo * (∑ i : Fin N, p i * u i ^ 2) ≤</td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code">        ∑ i : Fin N, p i * u i * (L_U *ᵥ u) i ∧</td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code">      ∑ i : Fin N, p i * u i * (L_U *ᵥ u) i ≤</td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code">        lam_hi * (∑ i : Fin N, p i * u i ^ 2))</td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code">    (h : Fin N → EuclideanSpace ℝ (Fin P)) :</td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">    lam_lo * l2NormSq p (Q_lift Q_mat r h) ≤</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">        dirichletEnergy p L_U (Q_lift Q_mat r h) ∧</td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">      dirichletEnergy p L_U (Q_lift Q_mat r h) ≤</td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">        lam_hi * l2NormSq p (Q_lift Q_mat r h) := <span class="lk">by</span></td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">  <span class="lk">let</span> u : Fin P → Fin N → ℝ := <span class="lk">fun</span> μ =&gt; (Q_mat r).mulVec (<span class="lk">fun</span> j =&gt; (h j).ofLp μ)</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">  <span class="lk">have</span> hu_coord : ∀ (i : Fin N) (μ : Fin P), (Q_lift Q_mat r h i).ofLp μ = u μ i := <span class="lk">by</span></td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">    intro i μ</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">    change euclidCoord μ (∑ j : Fin N, Q_mat r i j • h j) =</td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">      ∑ j : Fin N, Q_mat r i j * (h j).ofLp μ</td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">    rw [map_sum]</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">    refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">    exact map_smul (euclidCoord μ) (Q_mat r i j) (h j)</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">  <span class="lk">have</span> hnorm_eq : l2NormSq p (Q_lift Q_mat r h) =</td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code">      ∑ μ : Fin P, ∑ i : Fin N, p i * (u μ i) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code">    unfold l2NormSq</td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ i : Fin N, p i * ‖Q_lift Q_mat r h i‖ ^ 2 =</td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code">        ∑ μ : Fin P, p i * (u μ i) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L496"><td class="ln"><a href="#L496">496</a></td><td class="code">      intro i</td></tr>
+<tr id="L497"><td class="ln"><a href="#L497">497</a></td><td class="code">      rw [← real_inner_self_eq_norm_sq, PiLp.inner_apply, Finset.mul_sum]</td></tr>
+<tr id="L498"><td class="ln"><a href="#L498">498</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> μ _ =&gt; ?_</td></tr>
+<tr id="L499"><td class="ln"><a href="#L499">499</a></td><td class="code">      change p i * ((Q_lift Q_mat r h i).ofLp μ * (Q_lift Q_mat r h i).ofLp μ) = _</td></tr>
+<tr id="L500"><td class="ln"><a href="#L500">500</a></td><td class="code">      rw [hu_coord i μ]</td></tr>
+<tr id="L501"><td class="ln"><a href="#L501">501</a></td><td class="code">      ring</td></tr>
+<tr id="L502"><td class="ln"><a href="#L502">502</a></td><td class="code">    simp_rw [hpt]</td></tr>
+<tr id="L503"><td class="ln"><a href="#L503">503</a></td><td class="code">    exact Finset.sum_comm</td></tr>
+<tr id="L504"><td class="ln"><a href="#L504">504</a></td><td class="code">  <span class="lk">have</span> hdir_eq : dirichletEnergy p L_U (Q_lift Q_mat r h) =</td></tr>
+<tr id="L505"><td class="ln"><a href="#L505">505</a></td><td class="code">      ∑ μ : Fin P, ∑ i : Fin N, p i * u μ i * (L_U *ᵥ u μ) i := <span class="lk">by</span></td></tr>
+<tr id="L506"><td class="ln"><a href="#L506">506</a></td><td class="code">    unfold dirichletEnergy</td></tr>
+<tr id="L507"><td class="ln"><a href="#L507">507</a></td><td class="code">    <span class="lk">have</span> hpt : ∀ i : Fin N,</td></tr>
+<tr id="L508"><td class="ln"><a href="#L508">508</a></td><td class="code">        p i * inner ℝ (Q_lift Q_mat r h i) (∑ j : Fin N, L_U i j • Q_lift Q_mat r h j) =</td></tr>
+<tr id="L509"><td class="ln"><a href="#L509">509</a></td><td class="code">          ∑ μ : Fin P, p i * u μ i * (L_U *ᵥ u μ) i := <span class="lk">by</span></td></tr>
+<tr id="L510"><td class="ln"><a href="#L510">510</a></td><td class="code">      intro i</td></tr>
+<tr id="L511"><td class="ln"><a href="#L511">511</a></td><td class="code">      rw [PiLp.inner_apply, Finset.mul_sum]</td></tr>
+<tr id="L512"><td class="ln"><a href="#L512">512</a></td><td class="code">      refine Finset.sum_congr rfl <span class="lk">fun</span> μ _ =&gt; ?_</td></tr>
+<tr id="L513"><td class="ln"><a href="#L513">513</a></td><td class="code">      <span class="lk">have</span> hsum_coord : (∑ j : Fin N, L_U i j • Q_lift Q_mat r h j).ofLp μ =</td></tr>
+<tr id="L514"><td class="ln"><a href="#L514">514</a></td><td class="code">          (L_U *ᵥ u μ) i := <span class="lk">by</span></td></tr>
+<tr id="L515"><td class="ln"><a href="#L515">515</a></td><td class="code">        change euclidCoord μ (∑ j : Fin N, L_U i j • Q_lift Q_mat r h j) =</td></tr>
+<tr id="L516"><td class="ln"><a href="#L516">516</a></td><td class="code">          ∑ j : Fin N, L_U i j * u μ j</td></tr>
+<tr id="L517"><td class="ln"><a href="#L517">517</a></td><td class="code">        rw [map_sum]</td></tr>
+<tr id="L518"><td class="ln"><a href="#L518">518</a></td><td class="code">        refine Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L519"><td class="ln"><a href="#L519">519</a></td><td class="code">        rw [map_smul]</td></tr>
+<tr id="L520"><td class="ln"><a href="#L520">520</a></td><td class="code">        change L_U i j * (Q_lift Q_mat r h j).ofLp μ = L_U i j * u μ j</td></tr>
+<tr id="L521"><td class="ln"><a href="#L521">521</a></td><td class="code">        rw [hu_coord j μ]</td></tr>
+<tr id="L522"><td class="ln"><a href="#L522">522</a></td><td class="code">      change p i * ((∑ j : Fin N, L_U i j • Q_lift Q_mat r h j).ofLp μ *</td></tr>
+<tr id="L523"><td class="ln"><a href="#L523">523</a></td><td class="code">          (Q_lift Q_mat r h i).ofLp μ) = _</td></tr>
+<tr id="L524"><td class="ln"><a href="#L524">524</a></td><td class="code">      rw [hsum_coord, hu_coord i μ]</td></tr>
+<tr id="L525"><td class="ln"><a href="#L525">525</a></td><td class="code">      ring</td></tr>
+<tr id="L526"><td class="ln"><a href="#L526">526</a></td><td class="code">    simp_rw [hpt]</td></tr>
+<tr id="L527"><td class="ln"><a href="#L527">527</a></td><td class="code">    exact Finset.sum_comm</td></tr>
+<tr id="L528"><td class="ln"><a href="#L528">528</a></td><td class="code">  rw [hnorm_eq, hdir_eq, Finset.mul_sum, Finset.mul_sum]</td></tr>
+<tr id="L529"><td class="ln"><a href="#L529">529</a></td><td class="code">  refine ⟨Finset.sum_le_sum <span class="lk">fun</span> μ _ =&gt; (hscalar (u μ) ⟨<span class="lk">fun</span> j =&gt; (h j).ofLp μ, rfl⟩).1,</td></tr>
+<tr id="L530"><td class="ln"><a href="#L530">530</a></td><td class="code">          Finset.sum_le_sum <span class="lk">fun</span> μ _ =&gt; (hscalar (u μ) ⟨<span class="lk">fun</span> j =&gt; (h j).ofLp μ, rfl⟩).2⟩</td></tr>
+<tr id="L531"><td class="ln"><a href="#L531">531</a></td><td class="code"> </td></tr>
+<tr id="L532"><td class="ln"><a href="#L532">532</a></td><td class="code"><span class="lc">/-- **Theorem 1.3 (Two-Sided Littlewood–Paley Tight-Frame Equivalence on Kron Shells)**.</span></td></tr>
+<tr id="L533"><td class="ln"><a href="#L533">533</a></td><td class="code"><span class="lc">If the Laplacian `L_U` satisfies the two-sided spectral bracket `[lam_lo, lam_hi]`</span></td></tr>
+<tr id="L534"><td class="ln"><a href="#L534">534</a></td><td class="code"><span class="lc">(`0 &lt; lam_lo ≤ lam_hi`) on data shell `range(Q_lift Q_mat r)`, then on every joint dual cell</span></td></tr>
+<tr id="L535"><td class="ln"><a href="#L535">535</a></td><td class="code"><span class="lc">`(s, r)` the cell energy `dualCellEnergy` is two-sided equivalent to the cell Dirichlet energy</span></td></tr>
+<tr id="L536"><td class="ln"><a href="#L536">536</a></td><td class="code"><span class="lc">`dirichletEnergy`, and equals `lam_lo⁻¹ * dirichletEnergy` identically on tight single-eigenvalue</span></td></tr>
+<tr id="L537"><td class="ln"><a href="#L537">537</a></td><td class="code"><span class="lc">Kron shells (`lam_lo = lam_hi`). -/</span></td></tr>
+<tr id="L538"><td class="ln"><a href="#L538">538</a></td><td class="code"><span class="lk">theorem</span> theorem_1_3_two_sided_littlewood_paley_frame {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L539"><td class="ln"><a href="#L539">539</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L540"><td class="ln"><a href="#L540">540</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L541"><td class="ln"><a href="#L541">541</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L542"><td class="ln"><a href="#L542">542</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L543"><td class="ln"><a href="#L543">543</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L544"><td class="ln"><a href="#L544">544</a></td><td class="code">    (L_U : Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L545"><td class="ln"><a href="#L545">545</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1))</td></tr>
+<tr id="L546"><td class="ln"><a href="#L546">546</a></td><td class="code">    {lam_lo lam_hi : ℝ} (hlo : 0 &lt; lam_lo) (hle : lam_lo ≤ lam_hi)</td></tr>
+<tr id="L547"><td class="ln"><a href="#L547">547</a></td><td class="code">    (hbracket : ∀ h : Fin N → E,</td></tr>
+<tr id="L548"><td class="ln"><a href="#L548">548</a></td><td class="code">      lam_lo * l2NormSq p (Q_lift Q_mat r h) ≤ dirichletEnergy p L_U (Q_lift Q_mat r h) ∧</td></tr>
+<tr id="L549"><td class="ln"><a href="#L549">549</a></td><td class="code">      dirichletEnergy p L_U (Q_lift Q_mat r h) ≤ lam_hi * l2NormSq p (Q_lift Q_mat r h))</td></tr>
+<tr id="L550"><td class="ln"><a href="#L550">550</a></td><td class="code">    (g : Fin N → E) :</td></tr>
+<tr id="L551"><td class="ln"><a href="#L551">551</a></td><td class="code">    (lam_hi⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat s r g) ≤</td></tr>
+<tr id="L552"><td class="ln"><a href="#L552">552</a></td><td class="code">        dualCellEnergy p U Q_mat s r g ∧</td></tr>
+<tr id="L553"><td class="ln"><a href="#L553">553</a></td><td class="code">      dualCellEnergy p U Q_mat s r g ≤</td></tr>
+<tr id="L554"><td class="ln"><a href="#L554">554</a></td><td class="code">        lam_lo⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat s r g)) ∧</td></tr>
+<tr id="L555"><td class="ln"><a href="#L555">555</a></td><td class="code">    (lam_lo = lam_hi →</td></tr>
+<tr id="L556"><td class="ln"><a href="#L556">556</a></td><td class="code">      dualCellEnergy p U Q_mat s r g =</td></tr>
+<tr id="L557"><td class="ln"><a href="#L557">557</a></td><td class="code">        lam_lo⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat s r g)) := <span class="lk">by</span></td></tr>
+<tr id="L558"><td class="ln"><a href="#L558">558</a></td><td class="code">  <span class="lk">have</span> hhi : 0 &lt; lam_hi := lt_of_lt_of_le hlo hle</td></tr>
+<tr id="L559"><td class="ln"><a href="#L559">559</a></td><td class="code">  <span class="lk">have</span> hbr := hbracket (<span class="lk">fun</span> j =&gt; bandProj U s (g j))</td></tr>
+<tr id="L560"><td class="ln"><a href="#L560">560</a></td><td class="code">  rw [← dualBandCell_eq_qLift_bandProj] at hbr</td></tr>
+<tr id="L561"><td class="ln"><a href="#L561">561</a></td><td class="code">  change lam_lo * dualCellEnergy p U Q_mat s r g ≤</td></tr>
+<tr id="L562"><td class="ln"><a href="#L562">562</a></td><td class="code">      dirichletEnergy p L_U (dualBandCell U Q_mat s r g) ∧</td></tr>
+<tr id="L563"><td class="ln"><a href="#L563">563</a></td><td class="code">    dirichletEnergy p L_U (dualBandCell U Q_mat s r g) ≤</td></tr>
+<tr id="L564"><td class="ln"><a href="#L564">564</a></td><td class="code">      lam_hi * dualCellEnergy p U Q_mat s r g at hbr</td></tr>
+<tr id="L565"><td class="ln"><a href="#L565">565</a></td><td class="code">  <span class="lk">have</span> hlower : lam_hi⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat s r g) ≤</td></tr>
+<tr id="L566"><td class="ln"><a href="#L566">566</a></td><td class="code">      dualCellEnergy p U Q_mat s r g := <span class="lk">by</span></td></tr>
+<tr id="L567"><td class="ln"><a href="#L567">567</a></td><td class="code">    <span class="lk">have</span> hmul := mul_le_mul_of_nonneg_left hbr.2 (inv_nonneg.mpr hhi.le)</td></tr>
+<tr id="L568"><td class="ln"><a href="#L568">568</a></td><td class="code">    rwa [← mul_assoc, inv_mul_cancel₀ hhi.ne&#x27;, one_mul] at hmul</td></tr>
+<tr id="L569"><td class="ln"><a href="#L569">569</a></td><td class="code">  <span class="lk">have</span> hupper : dualCellEnergy p U Q_mat s r g ≤</td></tr>
+<tr id="L570"><td class="ln"><a href="#L570">570</a></td><td class="code">      lam_lo⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat s r g) := <span class="lk">by</span></td></tr>
+<tr id="L571"><td class="ln"><a href="#L571">571</a></td><td class="code">    <span class="lk">have</span> hmul := mul_le_mul_of_nonneg_left hbr.1 (inv_nonneg.mpr hlo.le)</td></tr>
+<tr id="L572"><td class="ln"><a href="#L572">572</a></td><td class="code">    rwa [← mul_assoc, inv_mul_cancel₀ hlo.ne&#x27;, one_mul] at hmul</td></tr>
+<tr id="L573"><td class="ln"><a href="#L573">573</a></td><td class="code">  refine ⟨⟨hlower, hupper⟩, <span class="lk">fun</span> heq =&gt; ?_⟩</td></tr>
+<tr id="L574"><td class="ln"><a href="#L574">574</a></td><td class="code">  subst heq</td></tr>
+<tr id="L575"><td class="ln"><a href="#L575">575</a></td><td class="code">  exact le_antisymm hupper hlower</td></tr>
+<tr id="L576"><td class="ln"><a href="#L576">576</a></td><td class="code"> </td></tr>
+<tr id="L577"><td class="ln"><a href="#L577">577</a></td><td class="code"><span class="lc">/-- Tight Kron-shell isometric corollary (`lam_lo = lam_hi`). -/</span></td></tr>
+<tr id="L578"><td class="ln"><a href="#L578">578</a></td><td class="code"><span class="lk">lemma</span> theorem_1_3_tight_kron_shell_isometry {N K R : ℕ} {E : Type*}</td></tr>
+<tr id="L579"><td class="ln"><a href="#L579">579</a></td><td class="code">    [NormedAddCommGroup E] [InnerProductSpace ℝ E]</td></tr>
+<tr id="L580"><td class="ln"><a href="#L580">580</a></td><td class="code">    (p : Fin N → ℝ)</td></tr>
+<tr id="L581"><td class="ln"><a href="#L581">581</a></td><td class="code">    (U : Fin (K + 1) → Submodule ℝ E)</td></tr>
+<tr id="L582"><td class="ln"><a href="#L582">582</a></td><td class="code">    [∀ k : Fin (K + 1), (U k).HasOrthogonalProjection]</td></tr>
+<tr id="L583"><td class="ln"><a href="#L583">583</a></td><td class="code">    (Q_mat : Fin (R + 1) → Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L584"><td class="ln"><a href="#L584">584</a></td><td class="code">    (L_U : Matrix (Fin N) (Fin N) ℝ)</td></tr>
+<tr id="L585"><td class="ln"><a href="#L585">585</a></td><td class="code">    (s : Fin (K + 1)) (r : Fin (R + 1))</td></tr>
+<tr id="L586"><td class="ln"><a href="#L586">586</a></td><td class="code">    {lam : ℝ} (hlam : 0 &lt; lam)</td></tr>
+<tr id="L587"><td class="ln"><a href="#L587">587</a></td><td class="code">    (hbracket : ∀ h : Fin N → E,</td></tr>
+<tr id="L588"><td class="ln"><a href="#L588">588</a></td><td class="code">      lam * l2NormSq p (Q_lift Q_mat r h) ≤ dirichletEnergy p L_U (Q_lift Q_mat r h) ∧</td></tr>
+<tr id="L589"><td class="ln"><a href="#L589">589</a></td><td class="code">      dirichletEnergy p L_U (Q_lift Q_mat r h) ≤ lam * l2NormSq p (Q_lift Q_mat r h))</td></tr>
+<tr id="L590"><td class="ln"><a href="#L590">590</a></td><td class="code">    (g : Fin N → E) :</td></tr>
+<tr id="L591"><td class="ln"><a href="#L591">591</a></td><td class="code">    dualCellEnergy p U Q_mat s r g =</td></tr>
+<tr id="L592"><td class="ln"><a href="#L592">592</a></td><td class="code">      lam⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat s r g) :=</td></tr>
+<tr id="L593"><td class="ln"><a href="#L593">593</a></td><td class="code">  (theorem_1_3_two_sided_littlewood_paley_frame p U Q_mat L_U s r hlam le_rfl hbracket g).2 rfl</td></tr>
+<tr id="L594"><td class="ln"><a href="#L594">594</a></td><td class="code"> </td></tr>
+<tr id="L595"><td class="ln"><a href="#L595">595</a></td><td class="code"><span class="lc">/-- **Sharpness Witness for Theorem 1.3 (`littlewood_paley_frame_sharpness_witness`)**.</span></td></tr>
+<tr id="L596"><td class="ln"><a href="#L596">596</a></td><td class="code"><span class="lc">For any `0 &lt; lam_lo ≤ lam_hi`, constructs a concrete 2-mode probability space (`Fin 2`,</span></td></tr>
+<tr id="L597"><td class="ln"><a href="#L597">597</a></td><td class="code"><span class="lc">uniform weights `p_i = 1/2`), data shell `Q_mat`, diagonal Laplacian `L_U = diag(lam_lo, lam_hi)`</span></td></tr>
+<tr id="L598"><td class="ln"><a href="#L598">598</a></td><td class="code"><span class="lc">satisfying the exact two-sided spectral bracket `[lam_lo, lam_hi]`, and two nonzero eigenmodes</span></td></tr>
+<tr id="L599"><td class="ln"><a href="#L599">599</a></td><td class="code"><span class="lc">`g_lo, g_hi : Fin 2 → ℝ` attaining BOTH the upper bound `lam_lo⁻¹ * Dir` and the lower bound</span></td></tr>
+<tr id="L600"><td class="ln"><a href="#L600">600</a></td><td class="code"><span class="lc">`lam_hi⁻¹ * Dir` with exact equality. -/</span></td></tr>
+<tr id="L601"><td class="ln"><a href="#L601">601</a></td><td class="code"><span class="lk">theorem</span> littlewood_paley_frame_sharpness_witness {lam_lo lam_hi : ℝ}</td></tr>
+<tr id="L602"><td class="ln"><a href="#L602">602</a></td><td class="code">    (hlo : 0 &lt; lam_lo) (hle : lam_lo ≤ lam_hi) :</td></tr>
+<tr id="L603"><td class="ln"><a href="#L603">603</a></td><td class="code">    ∃ (p : Fin 2 → ℝ) (U : Fin 1 → Submodule ℝ ℝ)</td></tr>
+<tr id="L604"><td class="ln"><a href="#L604">604</a></td><td class="code">      (_ : ∀ k : Fin 1, (U k).HasOrthogonalProjection)</td></tr>
+<tr id="L605"><td class="ln"><a href="#L605">605</a></td><td class="code">      (Q_mat : Fin 1 → Matrix (Fin 2) (Fin 2) ℝ)</td></tr>
+<tr id="L606"><td class="ln"><a href="#L606">606</a></td><td class="code">      (L_U : Matrix (Fin 2) (Fin 2) ℝ)</td></tr>
+<tr id="L607"><td class="ln"><a href="#L607">607</a></td><td class="code">      (g_lo g_hi : Fin 2 → ℝ),</td></tr>
+<tr id="L608"><td class="ln"><a href="#L608">608</a></td><td class="code">      (∀ i : Fin 2, 0 ≤ p i) ∧</td></tr>
+<tr id="L609"><td class="ln"><a href="#L609">609</a></td><td class="code">      (∑ i : Fin 2, p i = 1) ∧</td></tr>
+<tr id="L610"><td class="ln"><a href="#L610">610</a></td><td class="code">      (∑ r : Fin 1, Q_mat r = 1) ∧</td></tr>
+<tr id="L611"><td class="ln"><a href="#L611">611</a></td><td class="code">      (∀ h : Fin 2 → ℝ,</td></tr>
+<tr id="L612"><td class="ln"><a href="#L612">612</a></td><td class="code">        lam_lo * l2NormSq p (Q_lift Q_mat 0 h) ≤ dirichletEnergy p L_U (Q_lift Q_mat 0 h) ∧</td></tr>
+<tr id="L613"><td class="ln"><a href="#L613">613</a></td><td class="code">        dirichletEnergy p L_U (Q_lift Q_mat 0 h) ≤ lam_hi * l2NormSq p (Q_lift Q_mat 0 h)) ∧</td></tr>
+<tr id="L614"><td class="ln"><a href="#L614">614</a></td><td class="code">      0 &lt; dualCellEnergy p U Q_mat 0 0 g_hi ∧</td></tr>
+<tr id="L615"><td class="ln"><a href="#L615">615</a></td><td class="code">      0 &lt; dualCellEnergy p U Q_mat 0 0 g_lo ∧</td></tr>
+<tr id="L616"><td class="ln"><a href="#L616">616</a></td><td class="code">      dualCellEnergy p U Q_mat 0 0 g_hi =</td></tr>
+<tr id="L617"><td class="ln"><a href="#L617">617</a></td><td class="code">        lam_hi⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat 0 0 g_hi) ∧</td></tr>
+<tr id="L618"><td class="ln"><a href="#L618">618</a></td><td class="code">      dualCellEnergy p U Q_mat 0 0 g_lo =</td></tr>
+<tr id="L619"><td class="ln"><a href="#L619">619</a></td><td class="code">        lam_lo⁻¹ * dirichletEnergy p L_U (dualBandCell U Q_mat 0 0 g_lo) := <span class="lk">by</span></td></tr>
+<tr id="L620"><td class="ln"><a href="#L620">620</a></td><td class="code">  <span class="lk">let</span> p : Fin 2 → ℝ := <span class="lk">fun</span> _ =&gt; (1 / 2 : ℝ)</td></tr>
+<tr id="L621"><td class="ln"><a href="#L621">621</a></td><td class="code">  <span class="lk">let</span> U : Fin 1 → Submodule ℝ ℝ := <span class="lk">fun</span> _ =&gt; ⊤</td></tr>
+<tr id="L622"><td class="ln"><a href="#L622">622</a></td><td class="code">  <span class="lk">let</span> hproj : ∀ k : Fin 1, (U k).HasOrthogonalProjection := <span class="lk">fun</span> _ =&gt; inferInstance</td></tr>
+<tr id="L623"><td class="ln"><a href="#L623">623</a></td><td class="code">  <span class="lk">let</span> Q_mat : Fin 1 → Matrix (Fin 2) (Fin 2) ℝ := <span class="lk">fun</span> _ =&gt; 1</td></tr>
+<tr id="L624"><td class="ln"><a href="#L624">624</a></td><td class="code">  <span class="lk">let</span> L_U : Matrix (Fin 2) (Fin 2) ℝ := Matrix.diagonal ![lam_lo, lam_hi]</td></tr>
+<tr id="L625"><td class="ln"><a href="#L625">625</a></td><td class="code">  <span class="lk">let</span> g_lo : Fin 2 → ℝ := ![1, 0]</td></tr>
+<tr id="L626"><td class="ln"><a href="#L626">626</a></td><td class="code">  <span class="lk">let</span> g_hi : Fin 2 → ℝ := ![0, 1]</td></tr>
+<tr id="L627"><td class="ln"><a href="#L627">627</a></td><td class="code">  refine ⟨p, U, hproj, Q_mat, L_U, g_lo, g_hi, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩</td></tr>
+<tr id="L628"><td class="ln"><a href="#L628">628</a></td><td class="code">  · intro _; norm_num [p]</td></tr>
+<tr id="L629"><td class="ln"><a href="#L629">629</a></td><td class="code">  · simp [p]</td></tr>
+<tr id="L630"><td class="ln"><a href="#L630">630</a></td><td class="code">  · simp [Q_mat]</td></tr>
+<tr id="L631"><td class="ln"><a href="#L631">631</a></td><td class="code">  · intro h</td></tr>
+<tr id="L632"><td class="ln"><a href="#L632">632</a></td><td class="code">    <span class="lk">have</span> hql : ∀ i : Fin 2, Q_lift Q_mat 0 h i = h i := <span class="lk">by</span></td></tr>
+<tr id="L633"><td class="ln"><a href="#L633">633</a></td><td class="code">      intro i</td></tr>
+<tr id="L634"><td class="ln"><a href="#L634">634</a></td><td class="code">      simp [Q_lift, Q_mat, Matrix.one_apply]</td></tr>
+<tr id="L635"><td class="ln"><a href="#L635">635</a></td><td class="code">    <span class="lk">have</span> hnorm : l2NormSq p (Q_lift Q_mat 0 h) = (1 / 2 : ℝ) * (h 0 ^ 2 + h 1 ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L636"><td class="ln"><a href="#L636">636</a></td><td class="code">      simp [l2NormSq, p, hql, Fin.sum_univ_two, Real.norm_eq_abs, sq_abs]</td></tr>
+<tr id="L637"><td class="ln"><a href="#L637">637</a></td><td class="code">      ring</td></tr>
+<tr id="L638"><td class="ln"><a href="#L638">638</a></td><td class="code">    <span class="lk">have</span> hdir : dirichletEnergy p L_U (Q_lift Q_mat 0 h) =</td></tr>
+<tr id="L639"><td class="ln"><a href="#L639">639</a></td><td class="code">        (1 / 2 : ℝ) * (lam_lo * h 0 ^ 2 + lam_hi * h 1 ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L640"><td class="ln"><a href="#L640">640</a></td><td class="code">      simp [dirichletEnergy, p, L_U, hql, Fin.sum_univ_two, Matrix.diagonal_apply]</td></tr>
+<tr id="L641"><td class="ln"><a href="#L641">641</a></td><td class="code">      ring</td></tr>
+<tr id="L642"><td class="ln"><a href="#L642">642</a></td><td class="code">    rw [hnorm, hdir]</td></tr>
+<tr id="L643"><td class="ln"><a href="#L643">643</a></td><td class="code">    <span class="lk">have</span> h0sq : 0 ≤ h 0 ^ 2 := sq_nonneg (h 0)</td></tr>
+<tr id="L644"><td class="ln"><a href="#L644">644</a></td><td class="code">    <span class="lk">have</span> h1sq : 0 ≤ h 1 ^ 2 := sq_nonneg (h 1)</td></tr>
+<tr id="L645"><td class="ln"><a href="#L645">645</a></td><td class="code">    constructor &lt;;&gt; nlinarith</td></tr>
+<tr id="L646"><td class="ln"><a href="#L646">646</a></td><td class="code">  · <span class="lk">have</span> hcell : ∀ i : Fin 2, dualBandCell U Q_mat 0 0 g_hi i = g_hi i := <span class="lk">by</span></td></tr>
+<tr id="L647"><td class="ln"><a href="#L647">647</a></td><td class="code">      intro i</td></tr>
+<tr id="L648"><td class="ln"><a href="#L648">648</a></td><td class="code">      <span class="lk">have</span> hql : Q_lift Q_mat 0 g_hi i = g_hi i := <span class="lk">by</span></td></tr>
+<tr id="L649"><td class="ln"><a href="#L649">649</a></td><td class="code">        simp [Q_lift, Q_mat, Matrix.one_apply]</td></tr>
+<tr id="L650"><td class="ln"><a href="#L650">650</a></td><td class="code">      unfold dualBandCell bandProj</td></tr>
+<tr id="L651"><td class="ln"><a href="#L651">651</a></td><td class="code">      simp only [Fin.cases_zero, hql]</td></tr>
+<tr id="L652"><td class="ln"><a href="#L652">652</a></td><td class="code">      exact starProjection_eq_self_of_mem (U 0) trivial</td></tr>
+<tr id="L653"><td class="ln"><a href="#L653">653</a></td><td class="code">    simp [dualCellEnergy, l2NormSq, p, hcell, g_hi, Fin.sum_univ_two]</td></tr>
+<tr id="L654"><td class="ln"><a href="#L654">654</a></td><td class="code">  · <span class="lk">have</span> hcell : ∀ i : Fin 2, dualBandCell U Q_mat 0 0 g_lo i = g_lo i := <span class="lk">by</span></td></tr>
+<tr id="L655"><td class="ln"><a href="#L655">655</a></td><td class="code">      intro i</td></tr>
+<tr id="L656"><td class="ln"><a href="#L656">656</a></td><td class="code">      <span class="lk">have</span> hql : Q_lift Q_mat 0 g_lo i = g_lo i := <span class="lk">by</span></td></tr>
+<tr id="L657"><td class="ln"><a href="#L657">657</a></td><td class="code">        simp [Q_lift, Q_mat, Matrix.one_apply]</td></tr>
+<tr id="L658"><td class="ln"><a href="#L658">658</a></td><td class="code">      unfold dualBandCell bandProj</td></tr>
+<tr id="L659"><td class="ln"><a href="#L659">659</a></td><td class="code">      simp only [Fin.cases_zero, hql]</td></tr>
+<tr id="L660"><td class="ln"><a href="#L660">660</a></td><td class="code">      exact starProjection_eq_self_of_mem (U 0) trivial</td></tr>
+<tr id="L661"><td class="ln"><a href="#L661">661</a></td><td class="code">    simp [dualCellEnergy, l2NormSq, p, hcell, g_lo, Fin.sum_univ_two]</td></tr>
+<tr id="L662"><td class="ln"><a href="#L662">662</a></td><td class="code">  · <span class="lk">have</span> hhi : 0 &lt; lam_hi := lt_of_lt_of_le hlo hle</td></tr>
+<tr id="L663"><td class="ln"><a href="#L663">663</a></td><td class="code">    <span class="lk">have</span> hcell : ∀ i : Fin 2, dualBandCell U Q_mat 0 0 g_hi i = g_hi i := <span class="lk">by</span></td></tr>
+<tr id="L664"><td class="ln"><a href="#L664">664</a></td><td class="code">      intro i</td></tr>
+<tr id="L665"><td class="ln"><a href="#L665">665</a></td><td class="code">      <span class="lk">have</span> hql : Q_lift Q_mat 0 g_hi i = g_hi i := <span class="lk">by</span></td></tr>
+<tr id="L666"><td class="ln"><a href="#L666">666</a></td><td class="code">        simp [Q_lift, Q_mat, Matrix.one_apply]</td></tr>
+<tr id="L667"><td class="ln"><a href="#L667">667</a></td><td class="code">      unfold dualBandCell bandProj</td></tr>
+<tr id="L668"><td class="ln"><a href="#L668">668</a></td><td class="code">      simp only [Fin.cases_zero, hql]</td></tr>
+<tr id="L669"><td class="ln"><a href="#L669">669</a></td><td class="code">      exact starProjection_eq_self_of_mem (U 0) trivial</td></tr>
+<tr id="L670"><td class="ln"><a href="#L670">670</a></td><td class="code">    <span class="lk">have</span> henergy : dualCellEnergy p U Q_mat 0 0 g_hi = 1 / 2 := <span class="lk">by</span></td></tr>
+<tr id="L671"><td class="ln"><a href="#L671">671</a></td><td class="code">      simp [dualCellEnergy, l2NormSq, p, hcell, g_hi, Fin.sum_univ_two]</td></tr>
+<tr id="L672"><td class="ln"><a href="#L672">672</a></td><td class="code">    <span class="lk">have</span> hdir : dirichletEnergy p L_U (dualBandCell U Q_mat 0 0 g_hi) = (1 / 2 : ℝ) * lam_hi := <span class="lk">by</span></td></tr>
+<tr id="L673"><td class="ln"><a href="#L673">673</a></td><td class="code">      simp [dirichletEnergy, p, L_U, hcell, g_hi, Fin.sum_univ_two, Matrix.diagonal_apply]</td></tr>
+<tr id="L674"><td class="ln"><a href="#L674">674</a></td><td class="code">    rw [henergy, hdir]</td></tr>
+<tr id="L675"><td class="ln"><a href="#L675">675</a></td><td class="code">    field_simp [hhi.ne&#x27;]</td></tr>
+<tr id="L676"><td class="ln"><a href="#L676">676</a></td><td class="code">  · <span class="lk">have</span> hcell : ∀ i : Fin 2, dualBandCell U Q_mat 0 0 g_lo i = g_lo i := <span class="lk">by</span></td></tr>
+<tr id="L677"><td class="ln"><a href="#L677">677</a></td><td class="code">      intro i</td></tr>
+<tr id="L678"><td class="ln"><a href="#L678">678</a></td><td class="code">      <span class="lk">have</span> hql : Q_lift Q_mat 0 g_lo i = g_lo i := <span class="lk">by</span></td></tr>
+<tr id="L679"><td class="ln"><a href="#L679">679</a></td><td class="code">        simp [Q_lift, Q_mat, Matrix.one_apply]</td></tr>
+<tr id="L680"><td class="ln"><a href="#L680">680</a></td><td class="code">      unfold dualBandCell bandProj</td></tr>
+<tr id="L681"><td class="ln"><a href="#L681">681</a></td><td class="code">      simp only [Fin.cases_zero, hql]</td></tr>
+<tr id="L682"><td class="ln"><a href="#L682">682</a></td><td class="code">      exact starProjection_eq_self_of_mem (U 0) trivial</td></tr>
+<tr id="L683"><td class="ln"><a href="#L683">683</a></td><td class="code">    <span class="lk">have</span> henergy : dualCellEnergy p U Q_mat 0 0 g_lo = 1 / 2 := <span class="lk">by</span></td></tr>
+<tr id="L684"><td class="ln"><a href="#L684">684</a></td><td class="code">      simp [dualCellEnergy, l2NormSq, p, hcell, g_lo, Fin.sum_univ_two]</td></tr>
+<tr id="L685"><td class="ln"><a href="#L685">685</a></td><td class="code">    <span class="lk">have</span> hdir : dirichletEnergy p L_U (dualBandCell U Q_mat 0 0 g_lo) = (1 / 2 : ℝ) * lam_lo := <span class="lk">by</span></td></tr>
+<tr id="L686"><td class="ln"><a href="#L686">686</a></td><td class="code">      simp [dirichletEnergy, p, L_U, hcell, g_lo, Fin.sum_univ_two, Matrix.diagonal_apply]</td></tr>
+<tr id="L687"><td class="ln"><a href="#L687">687</a></td><td class="code">    rw [henergy, hdir]</td></tr>
+<tr id="L688"><td class="ln"><a href="#L688">688</a></td><td class="code">    field_simp [hlo.ne&#x27;]</td></tr>
+<tr id="L689"><td class="ln"><a href="#L689">689</a></td><td class="code"> </td></tr>
+<tr id="L690"><td class="ln"><a href="#L690">690</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L691"><td class="ln"><a href="#L691">691</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L692"><td class="ln"><a href="#L692">692</a></td><td class="code"><span class="lk">end</span> Paper.Ch1DualPlancherel</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

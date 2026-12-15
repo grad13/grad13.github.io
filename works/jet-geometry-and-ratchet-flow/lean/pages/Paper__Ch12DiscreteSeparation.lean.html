@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper/Ch12DiscreteSeparation.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">58 Lean files &middot; 26,678 lines &middot; 1,161 declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Ch12DiscreteSeparation.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (70)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__AntiLazyBoost.lean.html">Paper/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__NonGronwallLOO.lean.html">Paper/AntiLazy/NonGronwallLOO.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__RatchetMetric.lean.html">Paper/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhNonlinearityFloor.lean.html">Paper/AntiLazy/TanhNonlinearityFloor.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__TanhTwoJetOriginBonus.lean.html">Paper/AntiLazy/TanhTwoJetOriginBonus.lean</a></li>
+          <li><a href="../pages/Paper__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetAlgebra.lean.html">Paper/Ch0JetAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Ch0JetDynamics.lean.html">Paper/Ch0JetDynamics.lean</a></li>
+          <li><a href="../pages/Paper__Ch10DataDAGBundling.lean.html">Paper/Ch10DataDAGBundling.lean</a></li>
+          <li><a href="../pages/Paper__Ch11DiscreteUpgrades.lean.html">Paper/Ch11DiscreteUpgrades.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Ch12DiscreteSeparation.lean.html">Paper/Ch12DiscreteSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Ch13EmergentLimitPurged.lean.html">Paper/Ch13EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Ch14StructuralResolutions.lean.html">Paper/Ch14StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Ch1DualPlancherel.lean.html">Paper/Ch1DualPlancherel.lean</a></li>
+          <li><a href="../pages/Paper__Ch2JetWavelets.lean.html">Paper/Ch2JetWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Ch2MetricJetCoupling.lean.html">Paper/Ch2MetricJetCoupling.lean</a></li>
+          <li><a href="../pages/Paper__Ch2ThirdJetCascade.lean.html">Paper/Ch2ThirdJetCascade.lean</a></li>
+          <li><a href="../pages/Paper__Ch3RedundantEnergy.lean.html">Paper/Ch3RedundantEnergy.lean</a></li>
+          <li><a href="../pages/Paper__Ch3Uncertainty.lean.html">Paper/Ch3Uncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Ch4SpectralFilter.lean.html">Paper/Ch4SpectralFilter.lean</a></li>
+          <li><a href="../pages/Paper__Ch5PeriodicElements.lean.html">Paper/Ch5PeriodicElements.lean</a></li>
+          <li><a href="../pages/Paper__Ch6FlatMinima.lean.html">Paper/Ch6FlatMinima.lean</a></li>
+          <li><a href="../pages/Paper__Ch7HighDimPackets.lean.html">Paper/Ch7HighDimPackets.lean</a></li>
+          <li><a href="../pages/Paper__Ch8FaberSchauderScaling.lean.html">Paper/Ch8FaberSchauderScaling.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkTwoJetSecant.lean.html">Paper/DeepClosure/BulkTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__HyperbolicBregmanRidge.lean.html">Paper/DeepClosure/HyperbolicBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__DepthNecessity.lean.html">Paper/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingePoincare.lean.html">Paper/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__HingeShared.lean.html">Paper/HingeOptimize/HingeShared.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__InfoGeo.lean.html">Paper/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__PitchforkNormalForm.lean.html">Paper/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__JetFiltration__SingularFiltration.lean.html">Paper/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__CoherentPrivateMetricSplit.lean.html">Paper/JetRelativity/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteADMFoliation.lean.html">Paper/JetRelativity/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRaychaudhuri.lean.html">Paper/JetRelativity/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__DiscreteRicciWeyl.lean.html">Paper/JetRelativity/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__MemorizationEventHorizon.lean.html">Paper/JetRelativity/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__JetRelativity__TrappedSurfaceHorizon.lean.html">Paper/JetRelativity/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MarginLockStep.lean.html">Paper/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__RatioDischarge.lean.html">Paper/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__VanillaModel.lean.html">Paper/MultilayerSGD/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__CocycleRankHandoff.lean.html">Paper/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__GeneralDimCocycle.lean.html">Paper/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__LorentzBoostBalance.lean.html">Paper/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__TanhKurtosisPinching.lean.html">Paper/RatchetFlow/TanhKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Shared.lean.html">Paper/Shared.lean</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/Paper__AntiLazy__README.md.html">Paper/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__DeepClosure__README.md.html">Paper/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__HingeOptimize__README.md.html">Paper/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__JetFiltration__README.md.html">Paper/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__JetRelativity__README.md.html">Paper/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__MultilayerSGD__README.md.html">Paper/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__RatchetFlow__README.md.html">Paper/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/lakefile.public.toml.html">lakefile.public.toml</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Ch12DiscreteSeparation.lean</span>
+          <div class="code-meta">
+            <span>495 lines</span>
+            <span>17 decls</span>
+            <a href="../raw/Paper/Ch12DiscreteSeparation.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code">module</td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code">public <span class="lk">import</span> Paper.Shared</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"> </td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc"># Paper.Ch12DiscreteSeparation — The Contagion of Infinity, Signed-Polarity Cycles, and Separation</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Formalizes the overarching meta-theorems of Chapter 5 (`0 sorry`, `0 admit`, `0 native_decide`,</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">Mathlib `v4.35.0`):</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc"></span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc">1. `theorem_5_1_contagion_of_infinity_and_scaling_holonomy` (Ch. 5, Theorem 5.1):</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">   - **Law 1 (Signed-Polarity &amp; Connected-Component Contagion)**: one-sided directed polarity</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">     propagation `G * su₀ - β_tot ≤ su_k` (collapsing opposite-capped feasible windows) and</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">     two-sided arbitrary-path swallowing `A * |u 0| - C ≤ |u (Fin.last k)|`.</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">   - **Law 2 (Complete Three-Species Cycle Obstruction &amp; ML Limit Collapse)**:</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">     (a) scale-invariant same-polarity pinch (`G = 1, β &lt; 0 → False`),</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">     (b) super-unit same-polarity cycle (`G &gt; 1 → su ≤ β / (G - 1)`) and two-path non-unit</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">     holonomy pinning (`a₁ * b₂ - a₂ * b₁ ≠ 0`), with explicit Gradient-Flow Carry death</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">     (`η → 0`) and NTK feature-learning death (`m → ∞`),</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc">     (c) sign-flip conflict cycle (`su → -su` pins `su ≤ β / (1 + G)` for all `G &gt; 0`).</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lc">   - **Law 3 (Dimensionless Cut Quarantine Iff &amp; 1-Bit Dyadic Realizability)**:</span></td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lc">     `a = 0` iff a finite core survives arbitrary divergence of a coupled variable, and every</span></td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"><span class="lc">     feasible interval `0 &lt; lo`, `2 * lo &lt; hi` (`&gt; 1` bit) contains an exact power `2 ^ p` (`p : ℤ`).</span></td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lc">2. `theorem_3_6_discrete_continuous_separation` (Ch. 5, Theorem 5.2) and</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lc">   `concrete_separation_contamination_witness`.</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"> </td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">namespace</span> Paper.Ch12DiscreteSeparation</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"> </td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">open</span> Paper.Shared</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"> </td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">@[expose] public <span class="lk">section</span></td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">set_option</span> autoImplicit false</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code"> </td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code"><span class="lc">/-! ## Section 1: Signed-Polarity Contagion, Cycle Holonomy, and Dyadic Synthesis (Theorem 5.1) -/</span></td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"> </td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lc">/-- One-sided directed edge on the signed polarity graph: `g * su_src - β ≤ su_dst`</span></td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"><span class="lc">(where `su = σ * log x` with polarity `σ ∈ {+1, -1}` and log-gain `g &gt; 0`). -/</span></td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code"><span class="lk">def</span> PolarityEdge (g β su_src su_dst : ℝ) : Prop :=</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">  g * su_src - β ≤ su_dst</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code"> </td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code"><span class="lc">/-- Two-sided logarithmic observable balance coupling `|a * u + b * v| ≤ B`, expressing</span></td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code"><span class="lc">`e^{-B} ≤ x^a * y^b ≤ e^B` in log-scale coordinates `u = log x`, `v = log y`. -/</span></td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code"><span class="lk">def</span> BalancedCoupling (a b B u v : ℝ) : Prop :=</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">  |a * u + b * v| ≤ B</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code"> </td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code"><span class="lc">/-- Directed signed-polarity path contagion and unary-capped contradiction:</span></td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"><span class="lc">across `k` directed polarity edges (`g s &gt; 0`, `β s ≥ 0`), `su (Fin.last k) ≥ G * su 0 - C`</span></td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lc">with `G &gt; 0`; if the destination also carries an opposing cap `su (Fin.last k) ≤ U`, then</span></td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code"><span class="lc">`su 0 &gt; (U + C) / G` is strictly infeasible. -/</span></td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code"><span class="lk">lemma</span> polarity_path_contagion :</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">    ∀ (k : ℕ) (g β : Fin k → ℝ) (su : Fin (k + 1) → ℝ),</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">      (∀ s, 0 &lt; g s) → (∀ s, 0 ≤ β s) →</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">      (∀ s : Fin k, PolarityEdge (g s) (β s) (su s.castSucc) (su s.succ)) →</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">      ∃ G C : ℝ, 0 &lt; G ∧ 0 ≤ C ∧ PolarityEdge G C (su 0) (su (Fin.last k)) ∧</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">        (∀ U : ℝ, su (Fin.last k) ≤ U → (U + C) / G &lt; su 0 → False)</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">  | 0, _, _, su, _, _, _ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">      refine ⟨1, 0, zero_lt_one, le_rfl, ?_, ?_⟩</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">      · unfold PolarityEdge</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">        change 1 * su 0 - 0 ≤ su 0</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">        linarith</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">      · intro U hU hlt</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">        change su 0 ≤ U at hU</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">        linarith</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">  | k + 1, g, β, su, hg, hβ, hedge =&gt; <span class="lk">by</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">      obtain ⟨G0, C0, hG0, hC0, hpath0, _⟩ :=</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">        polarity_path_contagion k (<span class="lk">fun</span> s =&gt; g s.castSucc) (<span class="lk">fun</span> s =&gt; β s.castSucc)</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">          (<span class="lk">fun</span> i =&gt; su i.castSucc) (<span class="lk">fun</span> s =&gt; hg s.castSucc) (<span class="lk">fun</span> s =&gt; hβ s.castSucc)</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">          (<span class="lk">fun</span> s =&gt; hedge s.castSucc)</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">      <span class="lk">let</span> sl : Fin (k + 1) := Fin.last k</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">      <span class="lk">have</span> hlast : PolarityEdge (g sl) (β sl) (su sl.castSucc) (su sl.succ) := hedge sl</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">      <span class="lk">have</span> hsl_pos : 0 &lt; g sl := hg sl</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">      <span class="lk">have</span> hG_pos : 0 &lt; g sl * G0 := mul_pos hsl_pos hG0</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">      <span class="lk">have</span> hC_nn : 0 ≤ g sl * C0 + β sl := add_nonneg (mul_nonneg hsl_pos.le hC0) (hβ sl)</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">      <span class="lk">have</span> hmul : g sl * (G0 * su 0 - C0) ≤ g sl * su sl.castSucc :=</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">        mul_le_mul_of_nonneg_left hpath0 hsl_pos.le</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">      <span class="lk">have</span> hcomb : PolarityEdge (g sl * G0) (g sl * C0 + β sl) (su 0) (su (Fin.last (k + 1))) := <span class="lk">by</span></td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">        unfold PolarityEdge at hlast ⊢</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">        rw [← Fin.succ_last k]</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">        linarith [hmul, hlast, <span class="lk">show</span> g sl * (G0 * su 0 - C0) - β sl =</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">          (g sl * G0) * su 0 - (g sl * C0 + β sl) <span class="lk">by</span> ring]</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">      refine ⟨g sl * G0, g sl * C0 + β sl, hG_pos, hC_nn, hcomb, ?_⟩</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">      intro U hU hlt</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">      unfold PolarityEdge at hcomb</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">      <span class="lk">have</span> h1 := (div_lt_iff₀ hG_pos).mp hlt</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">      linarith [<span class="lk">show</span> su 0 * (g sl * G0) = (g sl * G0) * su 0 <span class="lk">by</span> ring]</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code"> </td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code"><span class="lc">/-- Single-edge two-sided contagion lower bound. -/</span></td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code"><span class="lk">lemma</span> edge_contagion_lower_bound {a b B u v : ℝ} (ha : a ≠ 0) (hb : b ≠ 0)</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">    (h : BalancedCoupling a b B u v) :</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">    (|a| / |b|) * |u| - B / |b| ≤ |v| := <span class="lk">by</span></td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">  <span class="lk">have</span> _ := ha</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">  <span class="lk">have</span> habs : |a| * |u| ≤ B + |b| * |v| := <span class="lk">by</span></td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">    <span class="lk">calc</span></td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">      |a| * |u| = |a * u| := (abs_mul a u).symm</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">      _ = |(a * u + b * v) - b * v| := <span class="lk">by</span> ring_nf</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">      _ ≤ |a * u + b * v| + |b * v| := abs_sub _ _</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">      _ ≤ B + |b| * |v| := <span class="lk">by</span></td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">        rw [abs_mul b v]</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">        linarith [<span class="lk">show</span> |a * u + b * v| ≤ B from h]</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">  <span class="lk">have</span> hb_pos : 0 &lt; |b| := abs_pos.mpr hb</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">  rw [div_mul_eq_mul_div, ← sub_div, div_le_iff₀ hb_pos]</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  linarith</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code"> </td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code"><span class="lc">/-- Arbitrary finite-path two-sided contagion swallowing across a connected component. -/</span></td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code"><span class="lk">lemma</span> path_contagion_swallowing :</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    ∀ (k : ℕ) (a b B : Fin k → ℝ) (u : Fin (k + 1) → ℝ),</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">      (∀ s, a s ≠ 0) → (∀ s, b s ≠ 0) → (∀ s, 0 ≤ B s) →</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">      (∀ s : Fin k, BalancedCoupling (a s) (b s) (B s) (u s.castSucc) (u s.succ)) →</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">      ∃ A C : ℝ, 0 &lt; A ∧ 0 ≤ C ∧ A * |u 0| - C ≤ |u (Fin.last k)| ∧</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">        (∀ M : ℝ, (M + C) / A &lt; |u 0| → M &lt; |u (Fin.last k)|)</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">  | 0, _, _, _, u, _, _, _, _ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">      refine ⟨1, 0, zero_lt_one, le_rfl, ?_, ?_⟩</td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">      · change 1 * |u 0| - 0 ≤ |u 0|</td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">        linarith</td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">      · intro M hM</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">        change M &lt; |u 0|</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">        linarith</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">  | k + 1, a, b, B, u, ha, hb, hB, hcoupl =&gt; <span class="lk">by</span></td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">      obtain ⟨A0, C0, hA0, hC0, hbound0, _⟩ :=</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">        path_contagion_swallowing k (<span class="lk">fun</span> s =&gt; a s.castSucc) (<span class="lk">fun</span> s =&gt; b s.castSucc)</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">          (<span class="lk">fun</span> s =&gt; B s.castSucc) (<span class="lk">fun</span> i =&gt; u i.castSucc)</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">          (<span class="lk">fun</span> s =&gt; ha s.castSucc) (<span class="lk">fun</span> s =&gt; hb s.castSucc) (<span class="lk">fun</span> s =&gt; hB s.castSucc)</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">          (<span class="lk">fun</span> s =&gt; hcoupl s.castSucc)</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">      <span class="lk">let</span> sl : Fin (k + 1) := Fin.last k</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">      <span class="lk">have</span> hedge := edge_contagion_lower_bound (ha sl) (hb sl) (hcoupl sl)</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">      <span class="lk">let</span> r : ℝ := |a sl| / |b sl|</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">      <span class="lk">let</span> d : ℝ := B sl / |b sl|</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">      <span class="lk">have</span> hr_pos : 0 &lt; r := div_pos (abs_pos.mpr (ha sl)) (abs_pos.mpr (hb sl))</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">      <span class="lk">have</span> hd_nn : 0 ≤ d := div_nonneg (hB sl) (abs_nonneg (b sl))</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">      <span class="lk">have</span> hA_pos : 0 &lt; r * A0 := mul_pos hr_pos hA0</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">      <span class="lk">have</span> hC_nn : 0 ≤ r * C0 + d := add_nonneg (mul_nonneg hr_pos.le hC0) hd_nn</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">      <span class="lk">have</span> hmul : r * (A0 * |u 0| - C0) ≤ r * |u sl.castSucc| :=</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">        mul_le_mul_of_nonneg_left hbound0 hr_pos.le</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">      <span class="lk">have</span> hstep : (r * A0) * |u 0| - (r * C0 + d) ≤ |u (Fin.last (k + 1))| := <span class="lk">by</span></td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">        rw [← Fin.succ_last k]</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">        linarith [hmul, hedge, <span class="lk">show</span> r * (A0 * |u 0| - C0) - d =</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">          (r * A0) * |u 0| - (r * C0 + d) <span class="lk">by</span> ring]</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">      refine ⟨r * A0, r * C0 + d, hA_pos, hC_nn, hstep, ?_⟩</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">      intro M hM</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">      <span class="lk">have</span> h1 := (div_lt_iff₀ hA_pos).mp hM</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">      linarith [<span class="lk">show</span> |u 0| * (r * A0) = (r * A0) * |u 0| <span class="lk">by</span> ring]</td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"> </td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lc">/-- Complete Three-Species Polarity-Cycle Obstruction Classification:</span></td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"><span class="lc">1. **Scale-Invariant Same-Polarity Pinch (`G = 1, β &lt; 0`)**: infeasible at ALL scales.</span></td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lc">2. **Super-Unit Same-Polarity Cycle (`G &gt; 1`)**: caps `su ≤ β / (G - 1)`.</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"><span class="lc">3. **Sign-Flip Conflict Cycle (`su → -su`, `G &gt; 0`)**: caps `su ≤ β / (1 + G)` unconditionally. -/</span></td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code"><span class="lk">lemma</span> three_polarity_cycle_obstructions :</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    (∀ β : ℝ, β &lt; 0 → ¬ ∃ su : ℝ, PolarityEdge 1 β su su) ∧</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    (∀ G β su : ℝ, 1 &lt; G → PolarityEdge G β su su → su ≤ β / (G - 1)) ∧</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">    (∀ G β su : ℝ, 0 &lt; G → PolarityEdge G β su (-su) → su ≤ β / (1 + G)) := <span class="lk">by</span></td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">  refine ⟨?_, ?_, ?_⟩</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">  · intro β hβ ⟨su, h⟩</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    unfold PolarityEdge at h</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">    linarith</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">  · intro G β su hG h</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">    unfold PolarityEdge at h</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">    <span class="lk">have</span> hpos : 0 &lt; G - 1 := sub_pos.mpr hG</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">    rw [le_div_iff₀ hpos]</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">    linarith [<span class="lk">show</span> su * (G - 1) = G * su - su <span class="lk">by</span> ring]</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">  · intro G β su hG h</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">    unfold PolarityEdge at h</td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">    <span class="lk">have</span> hpos : 0 &lt; 1 + G := <span class="lk">by</span> linarith</td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">    rw [le_div_iff₀ hpos]</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">    linarith [<span class="lk">show</span> su * (1 + G) = su + G * su <span class="lk">by</span> ring]</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code"> </td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code"><span class="lc">/-- Two non-collinear couplings (`a₁ * b₂ - a₂ * b₁ ≠ 0`, non-unit scaling holonomy)</span></td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code"><span class="lc">strictly pin both `|u|` and `|v|` inside an explicit finite box. -/</span></td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code"><span class="lk">lemma</span> cycle_two_path_holonomy_pinning {a1 b1 B1 a2 b2 B2 u v : ℝ}</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">    (hdet : a1 * b2 - a2 * b1 ≠ 0)</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    (h1 : BalancedCoupling a1 b1 B1 u v) (h2 : BalancedCoupling a2 b2 B2 u v) :</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">    |u| ≤ (|b2| * B1 + |b1| * B2) / |a1 * b2 - a2 * b1| ∧</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">      |v| ≤ (|a2| * B1 + |a1| * B2) / |a1 * b2 - a2 * b1| := <span class="lk">by</span></td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">  <span class="lk">have</span> hdet_pos : 0 &lt; |a1 * b2 - a2 * b1| := abs_pos.mpr hdet</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">  <span class="lk">have</span> hu_prod : |a1 * b2 - a2 * b1| * |u| ≤ |b2| * B1 + |b1| * B2 := <span class="lk">by</span></td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">    <span class="lk">calc</span></td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">      |a1 * b2 - a2 * b1| * |u| = |(a1 * b2 - a2 * b1) * u| := (abs_mul _ _).symm</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">      _ = |b2 * (a1 * u + b1 * v) - b1 * (a2 * u + b2 * v)| := <span class="lk">by</span> ring_nf</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">      _ ≤ |b2 * (a1 * u + b1 * v)| + |b1 * (a2 * u + b2 * v)| := abs_sub _ _</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">      _ = |b2| * |a1 * u + b1 * v| + |b1| * |a2 * u + b2 * v| := <span class="lk">by</span> rw [abs_mul, abs_mul]</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">      _ ≤ |b2| * B1 + |b1| * B2 :=</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">        add_le_add (mul_le_mul_of_nonneg_left h1 (abs_nonneg b2))</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">          (mul_le_mul_of_nonneg_left h2 (abs_nonneg b1))</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">  <span class="lk">have</span> hv_prod : |a1 * b2 - a2 * b1| * |v| ≤ |a2| * B1 + |a1| * B2 := <span class="lk">by</span></td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    <span class="lk">calc</span></td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">      |a1 * b2 - a2 * b1| * |v| = |(a1 * b2 - a2 * b1) * v| := (abs_mul _ _).symm</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">      _ = |a1 * (a2 * u + b2 * v) - a2 * (a1 * u + b1 * v)| := <span class="lk">by</span> ring_nf</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">      _ ≤ |a1 * (a2 * u + b2 * v)| + |a2 * (a1 * u + b1 * v)| := abs_sub _ _</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">      _ = |a1| * |a2 * u + b2 * v| + |a2| * |a1 * u + b1 * v| := <span class="lk">by</span> rw [abs_mul, abs_mul]</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">      _ ≤ |a2| * B1 + |a1| * B2 := <span class="lk">by</span></td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">        <span class="lk">have</span> hA1 := mul_le_mul_of_nonneg_left h2 (abs_nonneg a1)</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">        <span class="lk">have</span> hA2 := mul_le_mul_of_nonneg_left h1 (abs_nonneg a2)</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">        linarith</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">  exact ⟨(le_div_iff₀ hdet_pos).mpr (<span class="lk">by</span> rw [mul_comm]; exact hu_prod),</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">    (le_div_iff₀ hdet_pos).mpr (<span class="lk">by</span> rw [mul_comm]; exact hv_prod)⟩</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code"> </td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code"><span class="lc">/-- Explicit ML Cycle-Collapse Corollaries: Gradient Flow (`η → 0`) kills 2nd-order Carry,</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code"><span class="lc">and NTK (`m → ∞`) kills feature movement `Δw`. -/</span></td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code"><span class="lk">lemma</span> gradient_flow_and_ntk_cycle_collapse :</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">    (∀ u_eta u_T B1 : ℝ, BalancedCoupling 1 1 B1 u_eta u_T →</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">      |u_eta| - B1 ≤ |2 * u_eta + u_T|) ∧</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    (∀ u_m u_dw B1 : ℝ, BalancedCoupling 1 2 B1 u_m u_dw →</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">      (|u_m| - B1) / 2 ≤ |u_dw|) := <span class="lk">by</span></td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">  refine ⟨?_, ?_⟩</td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">  · intro u_eta u_T B1 h1</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">    <span class="lk">have</span> htri : |u_eta| ≤ |2 * u_eta + u_T| + |1 * u_eta + 1 * u_T| := <span class="lk">by</span></td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">      <span class="lk">calc</span></td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">        |u_eta| = |(2 * u_eta + u_T) - (1 * u_eta + 1 * u_T)| := <span class="lk">by</span> ring_nf</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">        _ ≤ |2 * u_eta + u_T| + |1 * u_eta + 1 * u_T| := abs_sub _ _</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">    linarith [<span class="lk">show</span> |1 * u_eta + 1 * u_T| ≤ B1 from h1]</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">  · intro u_m u_dw B1 h1</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">    <span class="lk">have</span> htri : |u_m| ≤ |1 * u_m + 2 * u_dw| + 2 * |u_dw| := <span class="lk">by</span></td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">      <span class="lk">calc</span></td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">        |u_m| = |(1 * u_m + 2 * u_dw) - 2 * u_dw| := <span class="lk">by</span> ring_nf</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">        _ ≤ |1 * u_m + 2 * u_dw| + |2 * u_dw| := abs_sub _ _</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">        _ = |1 * u_m + 2 * u_dw| + 2 * |u_dw| := <span class="lk">by</span></td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">          rw [abs_mul, abs_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    linarith [<span class="lk">show</span> |1 * u_m + 2 * u_dw| ≤ B1 from h1]</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code"> </td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code"><span class="lc">/-- Law 3a: Necessary and sufficient quarantine condition (Dimensionless Cut `a = 0`). -/</span></td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code"><span class="lk">lemma</span> dimensionless_cut_quarantine_iff (a b B : ℝ) (hB : 0 ≤ B) :</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">    a = 0 ↔</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">      (∃ K : ℝ, 0 ≤ K ∧ ∀ M : ℝ, ∃ u_inf u_core : ℝ,</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">        M &lt; |u_inf| ∧ |u_core| ≤ K ∧ BalancedCoupling a b B u_inf u_core) := <span class="lk">by</span></td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">  constructor</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">  · intro ha</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">    refine ⟨0, le_rfl, <span class="lk">fun</span> M =&gt; ⟨max M 0 + 1, 0, ?_, ?_, ?_⟩⟩</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">    · <span class="lk">have</span> hpos : 0 &lt; max M 0 + 1 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">      rw [abs_of_pos hpos]</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">      linarith [le_max_left M 0]</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">    · simp</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">    · unfold BalancedCoupling</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">      rw [ha]</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">      simpa using hB</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">  · rintro ⟨K, _, hforall⟩</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    by_contra ha</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">    <span class="lk">have</span> ha_pos : 0 &lt; |a| := abs_pos.mpr ha</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">    <span class="lk">let</span> M : ℝ := (B + |b| * K) / |a|</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    obtain ⟨u_inf, u_core, hM_lt, hcore_le, hcoupl⟩ := hforall M</td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">    <span class="lk">have</span> hprod_le : |a| * |u_inf| ≤ B + |b| * K := <span class="lk">by</span></td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">      <span class="lk">calc</span></td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">        |a| * |u_inf| = |a * u_inf| := (abs_mul a u_inf).symm</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">        _ = |(a * u_inf + b * u_core) - b * u_core| := <span class="lk">by</span> ring_nf</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">        _ ≤ |a * u_inf + b * u_core| + |b * u_core| := abs_sub _ _</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">        _ = |a * u_inf + b * u_core| + |b| * |u_core| := <span class="lk">by</span> rw [abs_mul b u_core]</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">        _ ≤ B + |b| * K :=</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">          add_le_add hcoupl (mul_le_mul_of_nonneg_left hcore_le (abs_nonneg b))</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">    <span class="lk">have</span> hprod_gt : B + |b| * K &lt; |a| * |u_inf| := <span class="lk">by</span></td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">      <span class="lk">have</span> h1 := (div_lt_iff₀ ha_pos).mp hM_lt</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">      linarith [<span class="lk">show</span> |u_inf| * |a| = |a| * |u_inf| <span class="lk">by</span> ring]</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    linarith</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code"> </td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code"><span class="lc">/-- Law 3b: 1-Bit Dyadic Synthesis Theorem — every positive open interval `(lo, hi)` of width</span></td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code"><span class="lc">exceeding 1 bit (`2 * lo &lt; hi`) strictly contains an integer power of two `2 ^ p` (`p : ℤ`). -/</span></td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code"><span class="lk">lemma</span> one_bit_window_contains_zpow_two {lo hi : ℝ} (hlo : 0 &lt; lo) (hhi : 2 * lo &lt; hi) :</td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">    ∃ p : ℤ, lo &lt; (2 : ℝ) ^ p ∧ (2 : ℝ) ^ p &lt; hi := <span class="lk">by</span></td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">  <span class="lk">have</span> hlog2 : 0 &lt; Real.log 2 := Real.log_pos (<span class="lk">by</span> norm_num : (1 : ℝ) &lt; 2)</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">  <span class="lk">let</span> x : ℝ := Real.log lo / Real.log 2</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">  <span class="lk">let</span> p : ℤ := ⌊x⌋ + 1</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">  <span class="lk">have</span> hx_lt : x &lt; (p : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">    dsimp [p]</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">    exact_mod_cast Int.lt_floor_add_one x</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">  <span class="lk">have</span> hx_ge : (p : ℝ) - 1 ≤ x := <span class="lk">by</span></td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">    dsimp [p]</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">    <span class="lk">have</span> hfl : (⌊x⌋ : ℝ) ≤ x := Int.floor_le x</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">    push_cast</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">    linarith</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">  <span class="lk">have</span> hlog_lt : Real.log lo &lt; Real.log 2 * (p : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">    <span class="lk">have</span> h1 := (div_lt_iff₀ hlog2).mp hx_lt</td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">    linarith [<span class="lk">show</span> (p : ℝ) * Real.log 2 = Real.log 2 * (p : ℝ) <span class="lk">by</span> ring]</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">  <span class="lk">have</span> hlog_ge : Real.log 2 * ((p : ℝ) - 1) ≤ Real.log lo := <span class="lk">by</span></td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">    <span class="lk">have</span> h1 := (le_div_iff₀ hlog2).mp hx_ge</td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">    linarith [<span class="lk">show</span> ((p : ℝ) - 1) * Real.log 2 = Real.log 2 * ((p : ℝ) - 1) <span class="lk">by</span> ring]</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">  <span class="lk">have</span> hpow_eq : (2 : ℝ) ^ p = Real.exp (Real.log 2 * (p : ℝ)) := <span class="lk">by</span></td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">    rw [← Real.rpow_intCast (2 : ℝ) p, Real.rpow_def_of_pos (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">  <span class="lk">have</span> hlo_lt : lo &lt; (2 : ℝ) ^ p := <span class="lk">by</span></td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">    rw [hpow_eq, ← Real.exp_log hlo]</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">    exact Real.exp_lt_exp.mpr hlog_lt</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">  <span class="lk">have</span> hpm1_le : Real.exp (Real.log 2 * ((p : ℝ) - 1)) ≤ lo := <span class="lk">by</span></td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">    rw [← Real.exp_log hlo]</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">    exact Real.exp_le_exp.mpr hlog_ge</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code">  <span class="lk">have</span> hpow_twice : (2 : ℝ) ^ p = 2 * Real.exp (Real.log 2 * ((p : ℝ) - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    rw [hpow_eq, <span class="lk">show</span> Real.log 2 * (p : ℝ) = Real.log 2 + Real.log 2 * ((p : ℝ) - 1) <span class="lk">by</span> ring,</td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">      Real.exp_add, Real.exp_log (<span class="lk">by</span> norm_num : (0 : ℝ) &lt; 2)]</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">  refine ⟨p, hlo_lt, ?_⟩</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">  linarith</td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code"> </td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code"><span class="lc">/-- **Theorem 5.1 (The Three Laws of Contagion of Infinity, Signed-Polarity Cycle Holonomy,</span></td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code"><span class="lc">and 1-Bit Dyadic Quarantine)**:</span></td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code"><span class="lc">Unifies (1) Signed-Polarity &amp; Connected-Component Swallowing, (2) the Complete Three-Species</span></td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code"><span class="lc">Cycle Obstruction Classification + Two-Path Holonomy Pinning + Gradient-Flow/NTK Collapse,</span></td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code"><span class="lc">and (3) Necessary &amp; Sufficient Dimensionless Cut Quarantine + 1-Bit Dyadic Power-of-Two Synthesis. -/</span></td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code"><span class="lk">theorem</span> theorem_5_1_contagion_of_infinity_and_scaling_holonomy :</td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">    (∀ (k : ℕ) (g β : Fin k → ℝ) (su : Fin (k + 1) → ℝ),</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">      (∀ s, 0 &lt; g s) → (∀ s, 0 ≤ β s) →</td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">      (∀ s : Fin k, PolarityEdge (g s) (β s) (su s.castSucc) (su s.succ)) →</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">      ∃ G C : ℝ, 0 &lt; G ∧ 0 ≤ C ∧ PolarityEdge G C (su 0) (su (Fin.last k)) ∧</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">        (∀ U : ℝ, su (Fin.last k) ≤ U → (U + C) / G &lt; su 0 → False)) ∧</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">    (∀ (k : ℕ) (a b B : Fin k → ℝ) (u : Fin (k + 1) → ℝ),</td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">      (∀ s, a s ≠ 0) → (∀ s, b s ≠ 0) → (∀ s, 0 ≤ B s) →</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">      (∀ s : Fin k, BalancedCoupling (a s) (b s) (B s) (u s.castSucc) (u s.succ)) →</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">      ∃ A C : ℝ, 0 &lt; A ∧ 0 ≤ C ∧ A * |u 0| - C ≤ |u (Fin.last k)| ∧</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">        (∀ M : ℝ, (M + C) / A &lt; |u 0| → M &lt; |u (Fin.last k)|)) ∧</td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">    (((∀ β : ℝ, β &lt; 0 → ¬ ∃ su : ℝ, PolarityEdge 1 β su su) ∧</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">      (∀ G β su : ℝ, 1 &lt; G → PolarityEdge G β su su → su ≤ β / (G - 1)) ∧</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">      (∀ G β su : ℝ, 0 &lt; G → PolarityEdge G β su (-su) → su ≤ β / (1 + G))) ∧</td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">     (∀ {a1 b1 B1 a2 b2 B2 u v : ℝ}, a1 * b2 - a2 * b1 ≠ 0 →</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">        BalancedCoupling a1 b1 B1 u v → BalancedCoupling a2 b2 B2 u v →</td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">        |u| ≤ (|b2| * B1 + |b1| * B2) / |a1 * b2 - a2 * b1| ∧</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">        |v| ≤ (|a2| * B1 + |a1| * B2) / |a1 * b2 - a2 * b1|) ∧</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">     ((∀ u_eta u_T B1 : ℝ, BalancedCoupling 1 1 B1 u_eta u_T →</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">        |u_eta| - B1 ≤ |2 * u_eta + u_T|) ∧</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">      (∀ u_m u_dw B1 : ℝ, BalancedCoupling 1 2 B1 u_m u_dw →</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">        (|u_m| - B1) / 2 ≤ |u_dw|))) ∧</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">    ((∀ (a b B : ℝ), 0 ≤ B →</td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">      (a = 0 ↔ (∃ K : ℝ, 0 ≤ K ∧ ∀ M : ℝ, ∃ u_inf u_core : ℝ,</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">        M &lt; |u_inf| ∧ |u_core| ≤ K ∧ BalancedCoupling a b B u_inf u_core))) ∧</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">     (∀ {lo hi : ℝ}, 0 &lt; lo → 2 * lo &lt; hi →</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">      ∃ p : ℤ, lo &lt; (2 : ℝ) ^ p ∧ (2 : ℝ) ^ p &lt; hi)) :=</td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">  ⟨polarity_path_contagion,</td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">   path_contagion_swallowing,</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">   ⟨three_polarity_cycle_obstructions,</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">    <span class="lk">fun</span> hdet h1 h2 =&gt; cycle_two_path_holonomy_pinning hdet h1 h2,</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">    gradient_flow_and_ntk_cycle_collapse⟩,</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">   ⟨dimensionless_cut_quarantine_iff,</td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">    <span class="lk">fun</span> hlo hhi =&gt; one_bit_window_contains_zpow_two hlo hhi⟩⟩</td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code"> </td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code"><span class="lc">/-! ## Section 2: ReLU Kink Zero-Radius Collapse &amp; Witness Separation (Theorem 5.2) -/</span></td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code"> </td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code"><span class="lc">/-- Part (1): For `relu z = max z 0`, no finite quadratic smoothness bound `M * z ^ 2`</span></td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code"><span class="lc">around `0` can hold across `[-δ, δ]` for any candidate slope `a : ℝ` and radius `δ &gt; 0`. -/</span></td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code"><span class="lk">lemma</span> relu_kink_zero_radius_collapse (a M δ : ℝ) (hM : 0 ≤ M) (hδ : 0 &lt; δ) :</td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code">    ∃ z : ℝ, |z| ≤ δ ∧ |relu z - a * z| &gt; M * z ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code">  <span class="lk">let</span> r : ℝ := min δ (1 / (4 * (M + 1)))</td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code">  <span class="lk">have</span> hM1_pos : (0 : ℝ) &lt; 4 * (M + 1) := <span class="lk">by</span> linarith</td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code">  <span class="lk">have</span> hr_pos : 0 &lt; r := lt_min hδ (div_pos zero_lt_one hM1_pos)</td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code">  <span class="lk">have</span> hr_le_δ : r ≤ δ := min_le_left _ _</td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code">  <span class="lk">have</span> hr_le_frac : r ≤ 1 / (4 * (M + 1)) := min_le_right _ _</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">  <span class="lk">have</span> hr_mul : r * (4 * (M + 1)) ≤ 1 := (le_div_iff₀ hM1_pos).mp hr_le_frac</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">  <span class="lk">have</span> hMr : M * r &lt; 1 / 2 := <span class="lk">by</span></td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">    linarith [hr_pos, hr_mul, <span class="lk">show</span> 4 * (M * r) + 4 * r = r * (4 * (M + 1)) <span class="lk">by</span> ring]</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">  <span class="lk">have</span> hMr2 : M * r ^ 2 &lt; (1 / 2) * r := <span class="lk">by</span></td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">    <span class="lk">have</span> hmul : (M * r) * r &lt; (1 / 2) * r := mul_lt_mul_of_pos_right hMr hr_pos</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">    linarith [<span class="lk">show</span> (M * r) * r = M * r ^ 2 <span class="lk">by</span> ring]</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">  by_cases ha : a ≤ 1 / 2</td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">  · refine ⟨r, ?_, ?_⟩</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">    · rw [abs_of_pos hr_pos]</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">      exact hr_le_δ</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">    · unfold relu</td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">      rw [max_eq_left hr_pos.le]</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">      <span class="lk">have</span> hmul : (1 / 2 : ℝ) * r ≤ (1 - a) * r :=</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">        mul_le_mul_of_nonneg_right (<span class="lk">by</span> linarith) hr_pos.le</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">      <span class="lk">have</span> hge : (1 / 2) * r ≤ r - a * r := <span class="lk">by</span></td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">        linarith [hmul, <span class="lk">show</span> (1 - a) * r = r - a * r <span class="lk">by</span> ring]</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">      <span class="lk">have</span> hnn : 0 ≤ r - a * r := <span class="lk">by</span> linarith</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">      rw [abs_of_nonneg hnn]</td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">      linarith</td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code">  · <span class="lk">have</span> ha&#x27; : 1 / 2 &lt; a := lt_of_not_ge ha</td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code">    refine ⟨-r, ?_, ?_⟩</td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code">    · rw [abs_neg, abs_of_pos hr_pos]</td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code">      exact hr_le_δ</td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">    · unfold relu</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">      rw [max_eq_right (<span class="lk">by</span> linarith)]</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code">      <span class="lk">have</span> hmul : (1 / 2) * r &lt; a * r := mul_lt_mul_of_pos_right ha&#x27; hr_pos</td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code">      <span class="lk">have</span> hgt : (1 / 2) * r &lt; 0 - a * (-r) := <span class="lk">by</span></td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">        linarith [hmul, <span class="lk">show</span> a * r = 0 - a * (-r) <span class="lk">by</span> ring]</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">      <span class="lk">have</span> hnn : 0 ≤ 0 - a * (-r) := <span class="lk">by</span> linarith</td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">      <span class="lk">have</span> hsq : (-r) ^ 2 = r ^ 2 := <span class="lk">by</span> ring</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">      rw [abs_of_nonneg hnn, hsq]</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code">      linarith</td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code"> </td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code"><span class="lc">/-- Part (2a): A single continuous cubic remainder `M * r ^ 3` against quadratic gain</span></td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code"><span class="lc">`α * r ^ 2` strictly caps `r &lt; α / M` and forces cubic step-count blowup. -/</span></td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code"><span class="lk">lemma</span> single_link_cubic_blowup (α M Δ r T : ℝ)</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">    (hα : 0 &lt; α) (hM : 0 &lt; M) (hΔ : 0 &lt; Δ) (hr : 0 &lt; r)</td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">    (hnet : α * r ^ 2 - M * r ^ 3 &gt; 0) (hT : Δ / (α * r ^ 2) ≤ T) :</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">    r &lt; α / M ∧ Δ * M ^ 2 / α ^ 3 &lt; T := <span class="lk">by</span></td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">  <span class="lk">have</span> hfact : α * r ^ 2 - M * r ^ 3 = r ^ 2 * (α - M * r) := <span class="lk">by</span> ring</td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">  <span class="lk">have</span> hr2_pos : 0 &lt; r ^ 2 := sq_pos_of_pos hr</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">  rw [hfact] at hnet</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">  <span class="lk">have</span> hsub_pos : 0 &lt; α - M * r := (mul_pos_iff_of_pos_left hr2_pos).mp hnet</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">  <span class="lk">have</span> hr_lt : r &lt; α / M := (lt_div_iff₀ hM).mpr (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">  <span class="lk">have</span> hMr_pos : 0 &lt; M * r := mul_pos hM hr</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">  <span class="lk">have</span> hsq_lt : M ^ 2 * r ^ 2 &lt; α ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">    <span class="lk">have</span> hpos : 0 &lt; (α - M * r) * (α + M * r) := mul_pos hsub_pos (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code">    linarith [<span class="lk">show</span> (α - M * r) * (α + M * r) = α ^ 2 - M ^ 2 * r ^ 2 <span class="lk">by</span> ring]</td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">  <span class="lk">have</span> hden1 : 0 &lt; α ^ 3 := pow_pos hα 3</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code">  <span class="lk">have</span> hden2 : 0 &lt; α * r ^ 2 := mul_pos hα hr2_pos</td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code">  <span class="lk">have</span> hprod_lt : Δ * M ^ 2 * (α * r ^ 2) &lt; Δ * α ^ 3 := <span class="lk">by</span></td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code">    <span class="lk">have</span> hΔα : 0 &lt; Δ * α := mul_pos hΔ hα</td></tr>
+<tr id="L393"><td class="ln"><a href="#L393">393</a></td><td class="code">    <span class="lk">have</span> hdiff : Δ * α ^ 3 - Δ * M ^ 2 * (α * r ^ 2) =</td></tr>
+<tr id="L394"><td class="ln"><a href="#L394">394</a></td><td class="code">        (Δ * α) * (α ^ 2 - M ^ 2 * r ^ 2) := <span class="lk">by</span> ring</td></tr>
+<tr id="L395"><td class="ln"><a href="#L395">395</a></td><td class="code">    <span class="lk">have</span> hpos : 0 &lt; (Δ * α) * (α ^ 2 - M ^ 2 * r ^ 2) := mul_pos hΔα (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L396"><td class="ln"><a href="#L396">396</a></td><td class="code">    linarith</td></tr>
+<tr id="L397"><td class="ln"><a href="#L397">397</a></td><td class="code">  <span class="lk">have</span> hlt_T : Δ * M ^ 2 / α ^ 3 &lt; Δ / (α * r ^ 2) :=</td></tr>
+<tr id="L398"><td class="ln"><a href="#L398">398</a></td><td class="code">    (div_lt_div_iff₀ hden1 hden2).mpr hprod_lt</td></tr>
+<tr id="L399"><td class="ln"><a href="#L399">399</a></td><td class="code">  exact ⟨hr_lt, lt_of_lt_of_le hlt_T hT⟩</td></tr>
+<tr id="L400"><td class="ln"><a href="#L400">400</a></td><td class="code"> </td></tr>
+<tr id="L401"><td class="ln"><a href="#L401">401</a></td><td class="code"><span class="lc">/-- Part (2b): Across `d` sequential links inheriting `rd ≤ (α / M) ^ d * r0`, any</span></td></tr>
+<tr id="L402"><td class="ln"><a href="#L402">402</a></td><td class="code"><span class="lc">downstream step bound `Td ≥ Δ / (α * rd ^ 2)` incurs exponential blowup. -/</span></td></tr>
+<tr id="L403"><td class="ln"><a href="#L403">403</a></td><td class="code"><span class="lk">lemma</span> d_link_exponential_cascade (α M Δ r0 rd Td : ℝ) (d : ℕ)</td></tr>
+<tr id="L404"><td class="ln"><a href="#L404">404</a></td><td class="code">    (hα : 0 &lt; α) (hM : 0 &lt; M) (hΔ : 0 &lt; Δ) (hr0 : 0 &lt; r0) (hrd : 0 &lt; rd)</td></tr>
+<tr id="L405"><td class="ln"><a href="#L405">405</a></td><td class="code">    (hred : rd ≤ (α / M) ^ d * r0) (hTd : Δ / (α * rd ^ 2) ≤ Td) :</td></tr>
+<tr id="L406"><td class="ln"><a href="#L406">406</a></td><td class="code">    Δ / (α * r0 ^ 2) * (M / α) ^ (2 * d) ≤ Td := <span class="lk">by</span></td></tr>
+<tr id="L407"><td class="ln"><a href="#L407">407</a></td><td class="code">  <span class="lk">have</span> hαM_pos : 0 &lt; α / M := div_pos hα hM</td></tr>
+<tr id="L408"><td class="ln"><a href="#L408">408</a></td><td class="code">  <span class="lk">have</span> hpow_αM_pos : 0 &lt; (α / M) ^ (2 * d) := pow_pos hαM_pos (2 * d)</td></tr>
+<tr id="L409"><td class="ln"><a href="#L409">409</a></td><td class="code">  <span class="lk">have</span> hsq_bound : rd ^ 2 ≤ (α / M) ^ (2 * d) * r0 ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L410"><td class="ln"><a href="#L410">410</a></td><td class="code">    <span class="lk">have</span> h0 : 0 ≤ ((α / M) ^ d * r0 - rd) * ((α / M) ^ d * r0 + rd) :=</td></tr>
+<tr id="L411"><td class="ln"><a href="#L411">411</a></td><td class="code">      mul_nonneg (<span class="lk">by</span> linarith) (<span class="lk">by</span> linarith)</td></tr>
+<tr id="L412"><td class="ln"><a href="#L412">412</a></td><td class="code">    <span class="lk">have</span> h1 : rd ^ 2 ≤ ((α / M) ^ d * r0) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L413"><td class="ln"><a href="#L413">413</a></td><td class="code">      linarith [<span class="lk">show</span> ((α / M) ^ d * r0 - rd) * ((α / M) ^ d * r0 + rd) =</td></tr>
+<tr id="L414"><td class="ln"><a href="#L414">414</a></td><td class="code">        ((α / M) ^ d * r0) ^ 2 - rd ^ 2 <span class="lk">by</span> ring]</td></tr>
+<tr id="L415"><td class="ln"><a href="#L415">415</a></td><td class="code">    <span class="lk">have</span> h2 : ((α / M) ^ d * r0) ^ 2 = (α / M) ^ (2 * d) * r0 ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L416"><td class="ln"><a href="#L416">416</a></td><td class="code">      rw [mul_pow, ← pow_mul, mul_comm d 2]</td></tr>
+<tr id="L417"><td class="ln"><a href="#L417">417</a></td><td class="code">    linarith</td></tr>
+<tr id="L418"><td class="ln"><a href="#L418">418</a></td><td class="code">  <span class="lk">have</span> hden_le : α * rd ^ 2 ≤ α * ((α / M) ^ (2 * d) * r0 ^ 2) :=</td></tr>
+<tr id="L419"><td class="ln"><a href="#L419">419</a></td><td class="code">    mul_le_mul_of_nonneg_left hsq_bound hα.le</td></tr>
+<tr id="L420"><td class="ln"><a href="#L420">420</a></td><td class="code">  <span class="lk">have</span> hdiv_le : Δ / (α * ((α / M) ^ (2 * d) * r0 ^ 2)) ≤ Δ / (α * rd ^ 2) :=</td></tr>
+<tr id="L421"><td class="ln"><a href="#L421">421</a></td><td class="code">    div_le_div_of_nonneg_left hΔ.le (mul_pos hα (sq_pos_of_pos hrd)) hden_le</td></tr>
+<tr id="L422"><td class="ln"><a href="#L422">422</a></td><td class="code">  <span class="lk">have</span> hinv : (M / α) ^ (2 * d) * (α / M) ^ (2 * d) = 1 := <span class="lk">by</span></td></tr>
+<tr id="L423"><td class="ln"><a href="#L423">423</a></td><td class="code">    rw [← mul_pow]</td></tr>
+<tr id="L424"><td class="ln"><a href="#L424">424</a></td><td class="code">    <span class="lk">have</span> h1 : (M / α) * (α / M) = 1 := <span class="lk">by</span> field_simp</td></tr>
+<tr id="L425"><td class="ln"><a href="#L425">425</a></td><td class="code">    rw [h1, one_pow]</td></tr>
+<tr id="L426"><td class="ln"><a href="#L426">426</a></td><td class="code">  <span class="lk">have</span> hr02_pos : 0 &lt; r0 ^ 2 := sq_pos_of_pos hr0</td></tr>
+<tr id="L427"><td class="ln"><a href="#L427">427</a></td><td class="code">  <span class="lk">have</span> heq : Δ / (α * r0 ^ 2) * (M / α) ^ (2 * d) =</td></tr>
+<tr id="L428"><td class="ln"><a href="#L428">428</a></td><td class="code">      Δ / (α * ((α / M) ^ (2 * d) * r0 ^ 2)) := <span class="lk">by</span></td></tr>
+<tr id="L429"><td class="ln"><a href="#L429">429</a></td><td class="code">    <span class="lk">have</span> hdenA : α * r0 ^ 2 ≠ 0 := (mul_pos hα hr02_pos).ne&#x27;</td></tr>
+<tr id="L430"><td class="ln"><a href="#L430">430</a></td><td class="code">    <span class="lk">have</span> hdenB : α * ((α / M) ^ (2 * d) * r0 ^ 2) ≠ 0 :=</td></tr>
+<tr id="L431"><td class="ln"><a href="#L431">431</a></td><td class="code">      (mul_pos hα (mul_pos hpow_αM_pos hr02_pos)).ne&#x27;</td></tr>
+<tr id="L432"><td class="ln"><a href="#L432">432</a></td><td class="code">    rw [eq_div_iff hdenB]</td></tr>
+<tr id="L433"><td class="ln"><a href="#L433">433</a></td><td class="code">    <span class="lk">calc</span></td></tr>
+<tr id="L434"><td class="ln"><a href="#L434">434</a></td><td class="code">      Δ / (α * r0 ^ 2) * (M / α) ^ (2 * d) * (α * ((α / M) ^ (2 * d) * r0 ^ 2))</td></tr>
+<tr id="L435"><td class="ln"><a href="#L435">435</a></td><td class="code">        = (Δ / (α * r0 ^ 2) * (α * r0 ^ 2)) *</td></tr>
+<tr id="L436"><td class="ln"><a href="#L436">436</a></td><td class="code">            ((M / α) ^ (2 * d) * (α / M) ^ (2 * d)) := <span class="lk">by</span> ring</td></tr>
+<tr id="L437"><td class="ln"><a href="#L437">437</a></td><td class="code">      _ = Δ * 1 := <span class="lk">by</span> rw [div_mul_cancel₀ _ hdenA, hinv]</td></tr>
+<tr id="L438"><td class="ln"><a href="#L438">438</a></td><td class="code">      _ = Δ := mul_one Δ</td></tr>
+<tr id="L439"><td class="ln"><a href="#L439">439</a></td><td class="code">  rw [heq]</td></tr>
+<tr id="L440"><td class="ln"><a href="#L440">440</a></td><td class="code">  exact le_trans hdiv_le hTd</td></tr>
+<tr id="L441"><td class="ln"><a href="#L441">441</a></td><td class="code"> </td></tr>
+<tr id="L442"><td class="ln"><a href="#L442">442</a></td><td class="code"><span class="lc">/-- Part (3): Closed discrete algebraic core (`M = 0`) preserves `O(1)` scale invariance. -/</span></td></tr>
+<tr id="L443"><td class="ln"><a href="#L443">443</a></td><td class="code"><span class="lk">lemma</span> closed_discrete_core_scale_invariance (α Δ r0 : ℝ)</td></tr>
+<tr id="L444"><td class="ln"><a href="#L444">444</a></td><td class="code">    (hα : 0 &lt; α) (hΔ : 0 &lt; Δ) (hr0 : 0 &lt; r0) :</td></tr>
+<tr id="L445"><td class="ln"><a href="#L445">445</a></td><td class="code">    (∀ r &gt; 0, 0 &lt; α * r ^ 2 - 0 * r ^ 3) ∧</td></tr>
+<tr id="L446"><td class="ln"><a href="#L446">446</a></td><td class="code">      (∃ T : ℝ, T = Δ / (α * r0 ^ 2) ∧ 0 &lt; T) := <span class="lk">by</span></td></tr>
+<tr id="L447"><td class="ln"><a href="#L447">447</a></td><td class="code">  refine ⟨<span class="lk">fun</span> r hr =&gt; ?_, Δ / (α * r0 ^ 2), rfl, div_pos hΔ (mul_pos hα (sq_pos_of_pos hr0))⟩</td></tr>
+<tr id="L448"><td class="ln"><a href="#L448">448</a></td><td class="code">  rw [zero_mul, sub_zero]</td></tr>
+<tr id="L449"><td class="ln"><a href="#L449">449</a></td><td class="code">  exact mul_pos hα (sq_pos_of_pos hr)</td></tr>
+<tr id="L450"><td class="ln"><a href="#L450">450</a></td><td class="code"> </td></tr>
+<tr id="L451"><td class="ln"><a href="#L451">451</a></td><td class="code"><span class="lc">/-- **Theorem 5.2 (Single-Link Continuum Contamination and Discrete–Continuous Separation)**. -/</span></td></tr>
+<tr id="L452"><td class="ln"><a href="#L452">452</a></td><td class="code"><span class="lk">theorem</span> theorem_3_6_discrete_continuous_separation :</td></tr>
+<tr id="L453"><td class="ln"><a href="#L453">453</a></td><td class="code">    (∀ (a M δ : ℝ), 0 ≤ M → 0 &lt; δ →</td></tr>
+<tr id="L454"><td class="ln"><a href="#L454">454</a></td><td class="code">      ∃ z : ℝ, |z| ≤ δ ∧ |relu z - a * z| &gt; M * z ^ 2) ∧</td></tr>
+<tr id="L455"><td class="ln"><a href="#L455">455</a></td><td class="code">    ((∀ (α M Δ r T : ℝ), 0 &lt; α → 0 &lt; M → 0 &lt; Δ → 0 &lt; r →</td></tr>
+<tr id="L456"><td class="ln"><a href="#L456">456</a></td><td class="code">      α * r ^ 2 - M * r ^ 3 &gt; 0 → Δ / (α * r ^ 2) ≤ T →</td></tr>
+<tr id="L457"><td class="ln"><a href="#L457">457</a></td><td class="code">      r &lt; α / M ∧ Δ * M ^ 2 / α ^ 3 &lt; T) ∧</td></tr>
+<tr id="L458"><td class="ln"><a href="#L458">458</a></td><td class="code">     (∀ (α M Δ r0 rd Td : ℝ) (d : ℕ), 0 &lt; α → 0 &lt; M → 0 &lt; Δ → 0 &lt; r0 → 0 &lt; rd →</td></tr>
+<tr id="L459"><td class="ln"><a href="#L459">459</a></td><td class="code">      rd ≤ (α / M) ^ d * r0 → Δ / (α * rd ^ 2) ≤ Td →</td></tr>
+<tr id="L460"><td class="ln"><a href="#L460">460</a></td><td class="code">      Δ / (α * r0 ^ 2) * (M / α) ^ (2 * d) ≤ Td)) ∧</td></tr>
+<tr id="L461"><td class="ln"><a href="#L461">461</a></td><td class="code">    (∀ (α Δ r0 : ℝ), 0 &lt; α → 0 &lt; Δ → 0 &lt; r0 →</td></tr>
+<tr id="L462"><td class="ln"><a href="#L462">462</a></td><td class="code">      (∀ r &gt; 0, 0 &lt; α * r ^ 2 - 0 * r ^ 3) ∧</td></tr>
+<tr id="L463"><td class="ln"><a href="#L463">463</a></td><td class="code">      (∃ T : ℝ, T = Δ / (α * r0 ^ 2) ∧ 0 &lt; T)) :=</td></tr>
+<tr id="L464"><td class="ln"><a href="#L464">464</a></td><td class="code">  ⟨relu_kink_zero_radius_collapse,</td></tr>
+<tr id="L465"><td class="ln"><a href="#L465">465</a></td><td class="code">    ⟨single_link_cubic_blowup, d_link_exponential_cascade⟩,</td></tr>
+<tr id="L466"><td class="ln"><a href="#L466">466</a></td><td class="code">    closed_discrete_core_scale_invariance⟩</td></tr>
+<tr id="L467"><td class="ln"><a href="#L467">467</a></td><td class="code"> </td></tr>
+<tr id="L468"><td class="ln"><a href="#L468">468</a></td><td class="code"><span class="lc">/-- Concrete `O(1)` separation witness at `α = 1`, `M = 100`, `Δ = 1`, `r0 = 1`, `d = 3`. -/</span></td></tr>
+<tr id="L469"><td class="ln"><a href="#L469">469</a></td><td class="code"><span class="lk">theorem</span> concrete_separation_contamination_witness :</td></tr>
+<tr id="L470"><td class="ln"><a href="#L470">470</a></td><td class="code">    (∀ r T : ℝ, 0 &lt; r → 1 * r ^ 2 - 100 * r ^ 3 &gt; 0 → 1 / (1 * r ^ 2) ≤ T →</td></tr>
+<tr id="L471"><td class="ln"><a href="#L471">471</a></td><td class="code">      r &lt; 1 / 100 ∧ 10000 &lt; T) ∧</td></tr>
+<tr id="L472"><td class="ln"><a href="#L472">472</a></td><td class="code">    (∀ r3 T3 : ℝ, 0 &lt; r3 → r3 ≤ (1 / 100 : ℝ) ^ 3 * 1 → 1 / (1 * r3 ^ 2) ≤ T3 →</td></tr>
+<tr id="L473"><td class="ln"><a href="#L473">473</a></td><td class="code">      (10 : ℝ) ^ 12 ≤ T3) ∧</td></tr>
+<tr id="L474"><td class="ln"><a href="#L474">474</a></td><td class="code">    ((1 : ℝ) / (1 * (1 : ℝ) ^ 2) = 1 ∧</td></tr>
+<tr id="L475"><td class="ln"><a href="#L475">475</a></td><td class="code">      ∀ r : ℝ, 0 &lt; r → 0 &lt; (1 : ℝ) * r ^ 2 - 0 * r ^ 3) := <span class="lk">by</span></td></tr>
+<tr id="L476"><td class="ln"><a href="#L476">476</a></td><td class="code">  refine ⟨?_, ?_, ?_⟩</td></tr>
+<tr id="L477"><td class="ln"><a href="#L477">477</a></td><td class="code">  · intro r T hr hnet hT</td></tr>
+<tr id="L478"><td class="ln"><a href="#L478">478</a></td><td class="code">    <span class="lk">have</span> ⟨hr_lt, hT_lt⟩ := single_link_cubic_blowup 1 100 1 r T</td></tr>
+<tr id="L479"><td class="ln"><a href="#L479">479</a></td><td class="code">      (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) hr hnet hT</td></tr>
+<tr id="L480"><td class="ln"><a href="#L480">480</a></td><td class="code">    <span class="lk">have</span> hval : (1 : ℝ) * 100 ^ 2 / 1 ^ 3 = 10000 := <span class="lk">by</span> norm_num</td></tr>
+<tr id="L481"><td class="ln"><a href="#L481">481</a></td><td class="code">    rw [hval] at hT_lt</td></tr>
+<tr id="L482"><td class="ln"><a href="#L482">482</a></td><td class="code">    exact ⟨hr_lt, hT_lt⟩</td></tr>
+<tr id="L483"><td class="ln"><a href="#L483">483</a></td><td class="code">  · intro r3 T3 hr3 hred hT3</td></tr>
+<tr id="L484"><td class="ln"><a href="#L484">484</a></td><td class="code">    <span class="lk">have</span> hT3_le := d_link_exponential_cascade 1 100 1 1 r3 T3 3</td></tr>
+<tr id="L485"><td class="ln"><a href="#L485">485</a></td><td class="code">      (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) hr3 hred hT3</td></tr>
+<tr id="L486"><td class="ln"><a href="#L486">486</a></td><td class="code">    <span class="lk">have</span> hval : (1 : ℝ) / (1 * (1 : ℝ) ^ 2) * (100 / 1) ^ (2 * 3) = (10 : ℝ) ^ 12 := <span class="lk">by</span> norm_num</td></tr>
+<tr id="L487"><td class="ln"><a href="#L487">487</a></td><td class="code">    rw [hval] at hT3_le</td></tr>
+<tr id="L488"><td class="ln"><a href="#L488">488</a></td><td class="code">    exact hT3_le</td></tr>
+<tr id="L489"><td class="ln"><a href="#L489">489</a></td><td class="code">  · refine ⟨<span class="lk">by</span> norm_num, ?_⟩</td></tr>
+<tr id="L490"><td class="ln"><a href="#L490">490</a></td><td class="code">    exact (closed_discrete_core_scale_invariance 1 1 1</td></tr>
+<tr id="L491"><td class="ln"><a href="#L491">491</a></td><td class="code">      (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num) (<span class="lk">by</span> norm_num)).1</td></tr>
+<tr id="L492"><td class="ln"><a href="#L492">492</a></td><td class="code"> </td></tr>
+<tr id="L493"><td class="ln"><a href="#L493">493</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L494"><td class="ln"><a href="#L494">494</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L495"><td class="ln"><a href="#L495">495</a></td><td class="code"><span class="lk">end</span> Paper.Ch12DiscreteSeparation</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>
