@@ -1,90 +1,226 @@
 module
 
-public import Paper.Shared
-public import Paper.Ch0JetAlgebra
-public import Paper.Ch0JetDynamics
-public import Paper.Ch2MetricJetCoupling
-public import Paper.Ch2ThirdJetCascade
-public import Paper.Ch1DualPlancherel
-public import Paper.Ch2JetWavelets
-public import Paper.Ch3Uncertainty
-public import Paper.Ch3RedundantEnergy
-public import Paper.Ch4SpectralFilter
-public import Paper.Ch5PeriodicElements
-public import Paper.Ch6FlatMinima
-public import Paper.Ch7HighDimPackets
-public import Paper.Ch8FaberSchauderScaling
-public import Paper.Ch10DataDAGBundling
-public import Paper.Ch11DiscreteUpgrades
-public import Paper.Ch12DiscreteSeparation
-public import Paper.Ch13EmergentLimitPurged
-public import Paper.Ch14StructuralResolutions
-public import Paper.JetFiltration.SingularFiltration
-public import Paper.JetFiltration.PitchforkNormalForm
-public import Paper.JetFiltration.InfoGeo
-public import Paper.HingeOptimize.HingeShared
-public import Paper.HingeOptimize.HingePoincare
-public import Paper.HingeOptimize.OrbitEquivarianceNoGo
-public import Paper.HingeOptimize.DepthNecessity
-public import Paper.HingeOptimize.MultilayerDepthCeiling
-public import Paper.HingeOptimize.FeedbackAlignmentTransition
-public import Paper.MultilayerSGD.VanillaModel
-public import Paper.MultilayerSGD.MultilayerRatioLaw
-public import Paper.MultilayerSGD.RatioDischarge
-public import Paper.MultilayerSGD.MultilayerJetBundle
-public import Paper.MultilayerSGD.MarginLockStep
-public import Paper.MultilayerSGD.BatchNormGaugePinning
-public import Paper.AntiLazy.TanhNonlinearityFloor
-public import Paper.AntiLazy.TanhTwoJetOriginBonus
-public import Paper.AntiLazy.AntiLazyBoost
-public import Paper.AntiLazy.RatchetMetric
-public import Paper.AntiLazy.UniversalTwoJetSecant
-public import Paper.AntiLazy.NonGronwallLOO
-public import Paper.RatchetFlow.GeneralDimCocycle
-public import Paper.RatchetFlow.MatrixAMGMFloor
-public import Paper.RatchetFlow.LorentzBoostBalance
-public import Paper.RatchetFlow.CocycleRankHandoff
-public import Paper.RatchetFlow.TanhKurtosisPinching
-public import Paper.JetRelativity.DiscreteADMFoliation
-public import Paper.JetRelativity.DiscreteRaychaudhuri
-public import Paper.JetRelativity.TrappedSurfaceHorizon
-public import Paper.JetRelativity.MemorizationEventHorizon
-public import Paper.JetRelativity.DiscreteRicciWeyl
-public import Paper.JetRelativity.CoherentPrivateMetricSplit
+-- Layer 1: Model & Training Axioms + Vanilla Models (Paper.Definition.*)
+public import Paper.Definition.ModelAxioms.M1_HingePrimitives
+public import Paper.Definition.ModelAxioms.M1_RedundantJetFiber
+public import Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet
+public import Paper.Definition.TrainingAxioms.T1_DataLaplacian
+public import Paper.Definition.TrainingAxioms.T2_BregmanMarginLoss
+public import Paper.Definition.TrainingAxioms.T2_CrossEntropyLosses
+public import Paper.Definition.VanillaModels.BareRandomModel
+public import Paper.Definition.VanillaModels.TwoLayerM2Model
+public import Paper.Definition.VanillaModels.VanillaModel
+
+-- Layer 2: Shared Math Utilities & Reusable Domain Libraries (Paper.Library.*)
+public import Paper.Library.AntiLazy.AntiLazyBoost
+public import Paper.Library.AntiLazy.GaussNewtonResidualContraction
+public import Paper.Library.AntiLazy.RatchetMetric
+public import Paper.Library.AntiLazy.RatchetMetricContraction
+public import Paper.Library.AntiLazy.UniversalTwoJetSecant
+public import Paper.Library.AntiLazy.WaveletNonlinearityDefect
+public import Paper.Library.AutonomousM2SGD.BareMultilayerBootstrap
+public import Paper.Library.AutonomousM2SGD.BottomUpFAPeelingCascade
+public import Paper.Library.AutonomousM2SGD.LazyNTKParityFreeze
+public import Paper.Library.AutonomousM2SGD.OverlappingTwoLayerArrival
+public import Paper.Library.AutonomousM2SGD.SimultaneousXORNonNTKEscape
+public import Paper.Library.AutonomousM2SGD.XORSimultaneousStep
+public import Paper.Library.BareRandomInit.BareMultilayerTrajectoryClosure
+public import Paper.Library.BareRandomInit.BottomUpFAPeeling
+public import Paper.Library.BareRandomInit.Closure.QuadrantHealing
+public import Paper.Library.BareRandomInit.Closure.RandomEnsembleUnion
+public import Paper.Library.BareRandomInit.Core.EpsilonNetQuantization
+public import Paper.Library.BareRandomInit.Core.KhintchineConeHit
+public import Paper.Library.BareRandomInit.Core.LargeStepCatapult
+public import Paper.Library.BareRandomInit.Core.UniformFiniteProb
+public import Paper.Library.BareRandomInit.KhintchineConeGram
+public import Paper.Library.BareRandomInit.LargeStepCatapultShear
+public import Paper.Library.BareRandomInit.RandomJetFrame
+public import Paper.Library.BareRandomInit.SquareOperatorNorm
+public import Paper.Library.BareRandomInit.Trajectory.BareLowRankRMS
+public import Paper.Library.BareRandomInit.Trajectory.BarePeelingFreeze
+public import Paper.Library.BareRandomInit.Trajectory.BarePeelingState
+public import Paper.Library.BareRandomInit.Trajectory.BarePeelingTriggers
+public import Paper.Library.BareRandomInit.Trajectory.BareRandomModel
+public import Paper.Library.BareRandomInit.Trajectory.BareStepCoordinates
+public import Paper.Library.BareRandomInit.Trajectory.Core.BareParamCoords
+public import Paper.Library.BareRandomInit.Trajectory.Core.BarePeelingLayerBounds
+public import Paper.Library.BareRandomInit.Trajectory.Core.BareStepBuildParam
+public import Paper.Library.Common.LinearAlgebra
+public import Paper.Library.DeepClosure.BulkUnsaturationAMGM
+public import Paper.Library.DeepClosure.DepthOneClosureToolkit
+public import Paper.Library.DeepClosure.FiniteGaussianConditioning
+public import Paper.Library.DeepClosure.RMSNormBulkTransfer
+public import Paper.Library.DeepClosure.SecantBregmanRidge
+public import Paper.Library.HarmonicFrames.PacketsAndDAG.ArchitecturalJetDefs
+public import Paper.Library.HarmonicFrames.PacketsAndDAG.FaberSchauderDefs
+public import Paper.Library.HarmonicFrames.PacketsAndDAG.HighDimPacketDefs
+public import Paper.Library.HarmonicFrames.PacketsAndDAG.PyramidOverlapIntegrals
+public import Paper.Library.HarmonicFrames.PacketsAndDAG.TreeDAGFiltration
+public import Paper.Library.HarmonicFrames.Plancherel.DataShellResolution
+public import Paper.Library.HarmonicFrames.Plancherel.DualBandCells
+public import Paper.Library.HarmonicFrames.Uncertainty.ActivationLipschitzTaylor
+public import Paper.Library.HarmonicFrames.Uncertainty.TensionSplitBounds
+public import Paper.Library.HarmonicFrames.Wavelets.ObliqueMomentCalculus
+public import Paper.Library.HarmonicFrames.Wavelets.ReluHaarWavelets
+public import Paper.Library.HarmonicFrames.Wavelets.SecondJetTaylor
+public import Paper.Library.HarmonicFrames.Wavelets.TanhCalculusBounds
+public import Paper.Library.HingeOptimize.DepthNecessity
+public import Paper.Library.HingeOptimize.FeedbackAlignmentTransition
+public import Paper.Library.HingeOptimize.HingePoincare
+public import Paper.Library.HingeOptimize.MultilayerDepthCeiling
+public import Paper.Library.HingeOptimize.OrbitEquivarianceNoGo
+public import Paper.Library.JetAlgebra.DiscreteDifferences
+public import Paper.Library.JetAlgebra.Jet2Monoid
+public import Paper.Library.JetAlgebra.Jet3Monoid
+public import Paper.Library.JetAlgebra.MetricCurves
+public import Paper.Library.JetAlgebra.TransportBounds
+public import Paper.Library.JetFiltration.InfoGeo
+public import Paper.Library.JetFiltration.PitchforkNormalForm
+public import Paper.Library.JetFiltration.SingularFiltration
+public import Paper.Library.JetRelativity.Curvature.CoherentPrivateCurvatureCore
+public import Paper.Library.JetRelativity.Curvature.CoherentPrivateMetricSplit
+public import Paper.Library.JetRelativity.Curvature.DiscreteRicciWeyl
+public import Paper.Library.JetRelativity.Curvature.MemorizationEventHorizon
+public import Paper.Library.JetRelativity.Curvature.RicciWeylWitnesses
+public import Paper.Library.JetRelativity.Foliation.ADMBianchiPushforward
+public import Paper.Library.JetRelativity.Foliation.DiscreteADMFoliation
+public import Paper.Library.JetRelativity.Foliation.DiscreteRaychaudhuri
+public import Paper.Library.JetRelativity.Foliation.DiscreteRiccatiTidal
+public import Paper.Library.JetRelativity.Foliation.TrappedSurfaceHorizon
+public import Paper.Library.JetWaveletClosure.Core.GateMismatchRatio
+public import Paper.Library.JetWaveletClosure.Core.GaussNewtonHarmonicDecay
+public import Paper.Library.JetWaveletClosure.Core.JetKFiniteDifference
+public import Paper.Library.JetWaveletClosure.HorizonFreeDeepClosure
+public import Paper.Library.JetWaveletClosure.OrderKMotherWavelet
+public import Paper.Library.JetWaveletClosure.RandomLabelDichotomy
+public import Paper.Library.JetWaveletClosure.TrunkDispersionRatio
+public import Paper.Library.LimitPurged.ContinuumSeparationCore
+public import Paper.Library.LimitPurged.DiscreteLevyArea
+public import Paper.Library.LimitPurged.FiniteDifferenceCore
+public import Paper.Library.LimitPurged.PolarityContagion
+public import Paper.Library.MultilayerSGD.BatchNormGaugePinning
+public import Paper.Library.MultilayerSGD.MarginLockStep
+public import Paper.Library.MultilayerSGD.MultilayerJetBundle
+public import Paper.Library.MultilayerSGD.MultilayerRatioLaw
+public import Paper.Library.MultilayerSGD.RatioDischarge
+public import Paper.Library.RatchetFlow.CocycleRankHandoff
+public import Paper.Library.RatchetFlow.GeneralDimCocycle
+public import Paper.Library.RatchetFlow.LorentzBoostBalance
+public import Paper.Library.RatchetFlow.MatrixAMGMFloor
+public import Paper.Library.RatchetFlow.Spectral.MatrixTraceDetAMGM
+public import Paper.Library.RatchetFlow.Spectral.RankBirthCholesky
+public import Paper.Library.RatchetFlow.Spectral.RelLowerSpectrum
+public import Paper.Library.RatchetFlow.WaveletKurtosisPinching
+public import Paper.Library.RedundantEnergy.MomentumFilterCore
+public import Paper.Library.RedundantEnergy.RedundantEnergyCore
+public import Paper.Library.SelfAlignmentClosure.ActiveLaplacianSchurCoercivity
+public import Paper.Library.SelfAlignmentClosure.Core.GrassmannCapacityBarriers
+public import Paper.Library.SelfAlignmentClosure.Core.SchurComplementInvariance
+public import Paper.Library.SelfAlignmentClosure.CoupledOptimizerSelfAlignment
+public import Paper.Library.SelfAlignmentClosure.RMSNormWaveletSpikeImmunity
+public import Paper.Library.SelfAlignmentClosure.WaveletAbsorbedRatchetClosure
+public import Paper.Library.SpectralFilter.BandFilterPrimitives
+public import Paper.Library.SpectralFilter.FinitePoolStopband
+public import Paper.Library.SpectralFilter.FlatMinimaPrimitives
+public import Paper.Library.SpectralFilter.SpectrogramGrid
+public import Paper.Library.StructuralGenerality.AffineBiasedReLUEuler
+public import Paper.Library.StructuralGenerality.BregmanMarginSelfRegulatingLoss
+public import Paper.Library.StructuralGenerality.Core.CompositionalL1MarginTransfer
+public import Paper.Library.StructuralGenerality.Core.PopulationValleyRisk
+public import Paper.Library.StructuralGenerality.CoupledQKAttentionAlignment
+public import Paper.Library.StructuralGenerality.CoupledQKHolonomyCore
+public import Paper.Library.StructuralGenerality.KurtosisFiberFreezingThreshold
+public import Paper.Library.StructuralGenerality.NetFreeValleyTestGeneralization
+public import Paper.Library.TrajectoryDischarge.AntiMonopolyValleyIFF
+public import Paper.Library.TrajectoryDischarge.BatchNormScheduleFreeArrival
+public import Paper.Library.TrajectoryDischarge.BorelSpikeActiveClosure
+public import Paper.Library.TrajectoryDischarge.Core.BorelActiveOracleClosure
+public import Paper.Library.TrajectoryDischarge.Core.KernelDirichletIdentities
+public import Paper.Library.TrajectoryDischarge.Core.SingleNeuronSelfQuenching
+public import Paper.Library.TrajectoryDischarge.DensityValleyGeneralization
+public import Paper.Library.TrajectoryDischarge.StoppedPredictorPopulationRisk
+public import Paper.Library.TrajectoryDischarge.TrunkDispersionDischarge
+public import Paper.Library.TrajectoryDischarge.WingThresholdTrapping
+public import Paper.Library.UnifiedClosure.Core.ContextDirichletEquilibrium
+public import Paper.Library.UnifiedClosure.Core.LogitSpaceCELossBounds
+public import Paper.Library.UnifiedClosure.Core.PowersetCardVariance
+public import Paper.Library.UnifiedClosure.FrequencyLaplacianSelfRegulation
+public import Paper.Library.UnifiedClosure.JetBaseSimplicityClosure
+public import Paper.Library.UnifiedClosure.MildEtaZeroTubeDischarge
+public import Paper.Library.UnifiedClosure.MiniBatchLaplacianVariance
+public import Paper.Library.UnifiedClosure.TwoPhaseJetRatchetClosure
+
+-- Layer 3: Chapter-by-Chapter Monograph Proofs (Paper.Chapters.*)
+public import Paper.Chapters.Ch02_JetAlgebra.SecondOrderFaaDiBruno
+public import Paper.Chapters.Ch02_JetAlgebra.FiniteTimeStageTransition
+public import Paper.Chapters.Ch02_JetAlgebra.HalfAdderStageRatchet
+public import Paper.Chapters.Ch03_SingularFiltration.IntrinsicFiltration
+public import Paper.Chapters.Ch03_SingularFiltration.PitchforkNormalForm
+public import Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization
+public import Paper.Chapters.Ch04_ThirdJetCascades.MultidimRankBirth
+public import Paper.Chapters.Ch04_ThirdJetCascades.ThirdJetCascadeFaaDiBruno
+public import Paper.Chapters.Ch05_InfoGeoDuality.DiscreteUpgrades
+public import Paper.Chapters.Ch05_InfoGeoDuality.InfoGeoPullback
+public import Paper.Chapters.Ch05_InfoGeoDuality.SingularDualConnections
+public import Paper.Chapters.Ch06_DualPlancherel.DualPlancherelSelection
+public import Paper.Chapters.Ch06_DualPlancherel.LittlewoodPaleyFrame
+public import Paper.Chapters.Ch07_MotherWavelets.ReluObliqueCurvatureLeak
+public import Paper.Chapters.Ch07_MotherWavelets.ReluWaveletsDirichletH1
+public import Paper.Chapters.Ch07_MotherWavelets.SymmetricVanishingQuartic
+public import Paper.Chapters.Ch07_MotherWavelets.TanhObliqueDichotomy
+public import Paper.Chapters.Ch07_MotherWavelets.TanhSecondJetWavelet
+public import Paper.Chapters.Ch08_Uncertainty.BernsteinDirichletGate
+public import Paper.Chapters.Ch08_Uncertainty.DipoleSaturationWitness
+public import Paper.Chapters.Ch08_Uncertainty.LipschitzSmoothUncertainty
+public import Paper.Chapters.Ch08_Uncertainty.RedundantEnergyDilution
+public import Paper.Chapters.Ch09_InverseAndPackets.FaberSchauderInverse
+public import Paper.Chapters.Ch09_InverseAndPackets.HighDimPacketReachability
+public import Paper.Chapters.Ch09_InverseAndPackets.PeriodicArchitecturalElements
+public import Paper.Chapters.Ch09_InverseAndPackets.WingThresholdArrival
+public import Paper.Chapters.Ch10_DataAndScaling.AugmentationPowerLawScaling
+public import Paper.Chapters.Ch10_DataAndScaling.FourLeafBundlingWitness
+public import Paper.Chapters.Ch10_DataAndScaling.TreeDAGSpectralCollapse
+public import Paper.Chapters.Ch11_SpectralFilterFlatMinima.FlatMinimaGaugeCarry
+public import Paper.Chapters.Ch11_SpectralFilterFlatMinima.FourQuadrantFilterLaw
+public import Paper.Chapters.Ch11_SpectralFilterFlatMinima.KurtosisFiberFreezing
+public import Paper.Chapters.Ch11_SpectralFilterFlatMinima.RandomLabelDichotomy
+public import Paper.Chapters.Ch11_SpectralFilterFlatMinima.SpectrogramStaircaseDichotomy
+public import Paper.Chapters.Ch12_HingeAndDepth.CrossHessianHinge
+public import Paper.Chapters.Ch12_HingeAndDepth.DepthThreeSpatialGating
+public import Paper.Chapters.Ch12_HingeAndDepth.OrbitEquivarianceNoGo
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.LockStepAndEuler.AffineEulerBiasCentering
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.LockStepAndEuler.InterfaceMeanVarianceCascade
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.LockStepAndEuler.MarginLockStepGramParity
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.PermeabilityAndRatio.BottomUpFAPeelingCascade
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.PermeabilityAndRatio.DepthCeilingFATransition
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.PermeabilityAndRatio.DualHyperbolicBoost
+public import Paper.Chapters.Ch13_CoherentFittingDynamics.PermeabilityAndRatio.MultilayerSensitivityRatio
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.BilateralConesCurvature
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.BulkOutlierDeepClosure
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.DiscreteADMRaychaudhuri
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.GrassmannianMatrixAMGM
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.NonlinearitySelfBoost
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.ShearFreeRatchetCocycle
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.AutonomousArrival.BareMultilayerBootstrapClosure
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.AutonomousArrival.BareRandomInitArrivalClosure
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.AutonomousArrival.OverlappingTwoLayerArrivalClosure
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.AutonomousArrival.SimultaneousXORNonNTKEscapeClosure
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.ClosureGeneralization.BaseSimplicityLaplacianVariance
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.ClosureGeneralization.BregmanValleyGeneralization
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.ClosureGeneralization.TwoPhaseRatchetValleyExclusivity
+public import Paper.Chapters.Ch14_RatchetMetricFlow.Part2_ClosureAndArrival.ClosureGeneralization.WaveletSelfAlignmentClosure
+public import Paper.Chapters.Ch15_DepthModelsOptimizers.BatchNormGaugePinning
+public import Paper.Chapters.Ch15_DepthModelsOptimizers.BatchNormScheduleFreeArrival
+public import Paper.Chapters.Ch15_DepthModelsOptimizers.BilinearAttentionHolonomy
+public import Paper.Chapters.Ch15_DepthModelsOptimizers.MomentumAdamPermeability
+public import Paper.Chapters.Ch15_DepthModelsOptimizers.NormalizationAttentionRatchet
+public import Paper.Chapters.Ch15_DepthModelsOptimizers.ResidualChannelPreservation
+public import Paper.Chapters.Ch17_LimitPurgedCalculus.ContagionOfInfinity
+public import Paper.Chapters.Ch17_LimitPurgedCalculus.DiscreteContinuousSeparation
+public import Paper.Chapters.Ch17_LimitPurgedCalculus.EmergentLimitPurged
+public import Paper.Chapters.Ch17_LimitPurgedCalculus.StructuralResolutions
 
 /-!
-# Paper — Jet Geometry and Ratchet Flow (Standalone Lean 4 Package, 51 Modules)
-
-Self-contained Lean 4 (`v4.35.0`) formalization depending solely on Mathlib `v4.35.0`
-(`0` `sorry`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only):
-- `Paper.Shared`: activation derivatives (`relu`, `Real.tanh`), CE Fisher attenuation,
-  plain SGD steps & commutators, Cancellation-Copy tension (`ccTension`), and orthogonal
-  subspace band projections (`bandProj`, Parseval & orthogonality).
-- `Paper.Ch1DualPlancherel`: Pillar 1 — Exact Dual Kronecker–Laplacian Plancherel Identity,
-  symmetry selection rules, and two-sided Littlewood–Paley tight-frame equivalences.
-- `Paper.Ch2JetWavelets`: Pillar 2 — First-Order Symmetric Vanishing Theorem, quartic
-  `O(‖Π_s θ‖⁴)` squared truncation accuracy (+ non-symmetric converse), `Real.tanh`
-  second-jet differential mother wavelets, and `relu` ramp & hat wavelets.
-- `Paper.Ch3Uncertainty`: Pillar 3 — Universal Lipschitz and smooth Heisenberg excess-tension
-  uncertainty principles, neural Bernstein–Dirichlet gate, and 2-unit dipole tightness witness.
-- `Paper.Ch4SpectralFilter`: Pillar 4 — Four-Quadrant Dual-Frequency `(s, r)` Filter Law
-  and 2D Spectrogram Propagation Dichotomy (diagonal staircase vs. memorization corner).
-- `Paper.Ch10DataDAGBundling`: Chapter 10 — Tree-like Data DAGs, Continuous Laplacian
-  Representation, Near-Leaf Label Bundling Quotient Dirichlet Form, SSL vs. Supervised
-  Transfer Error, Augmentation Commutation, and Concrete 4-Leaf Binary Tree Witness.
-- `Paper.Ch11DiscreteUpgrades`: Chapter 5 — Finite-Step Discrete Metric Evolution & 1-Step EoS,
-  Finite-Step Discrete Bregman Part A/B Information Geometry, and Discrete Graph-DAG Uncertainty.
-- `Paper.Ch12DiscreteSeparation`: Chapter 5 — The Three Laws of Contagion of Infinity,
-  Signed-Polarity Cycle Holonomy, 1-Bit Dyadic Synthesis, and Discrete–Continuous Separation.
-- `Paper.Ch13EmergentLimitPurged`: Chapter 5 — Emergent Finite-Only Phenomena of Limit-Purged
-  Calculus: Discrete Lévy Area / Epoch Permutation Holonomy and Finite-Step ReLU Kink-Crossing
-  Secant Gate & Hat Switching Carry.
-- `Paper.AntiLazy.*` (6 modules), `Paper.RatchetFlow.*` (5 modules), & `Paper.JetRelativity.*`
-  (6 modules): Chapter 14 — Box-free `tanh` cubic-rational & origin-bonus 2-jet floors, AM–GM
-  self-boosting, `2×2` and arbitrary-rank `r = C - 1` Ratchet Metric Flow cocycle, Grassmannian
-  alignment `ρ_align`, PSD Matrix AM–GM floor, signature-`(r,r)` boost balance, two-stage
-  rank-birth handoff, `tanh` `L^{2p}`/IPR pinching, horizon-free Gauss–Newton Leave-One-Out
-  stability, discrete ADM 3+1 Borel foliation, discrete Raychaudhuri kinematics & Riccati/dyadic
-  arrival times, bilateral anti-trapped cones & denominator-`C` memorization horizons, and
-  orthogonal coherent–private Ricci–Weyl curvature decomposition.
+# `Paper` — Umbrella Import for the 3-Layer Refactored Textbook Package
+Total modules: 9 Definition + 137 Library + 68 Chapters = 214 modules.
 -/

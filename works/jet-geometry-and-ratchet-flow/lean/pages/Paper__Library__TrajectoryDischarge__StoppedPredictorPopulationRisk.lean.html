@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StoppedPredictorPopulationRisk.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">215 Lean files (214 modules + root) &middot; 48,411 lines &middot; 2,568 kernel declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Library/TrajectoryDischarge/StoppedPredictorPopulationRisk.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (280)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__FiniteTimeStageTransition.lean.html">Paper/Chapters/Ch02_JetAlgebra/FiniteTimeStageTransition.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__HalfAdderStageRatchet.lean.html">Paper/Chapters/Ch02_JetAlgebra/HalfAdderStageRatchet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__SecondOrderFaaDiBruno.lean.html">Paper/Chapters/Ch02_JetAlgebra/SecondOrderFaaDiBruno.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__IntrinsicFiltration.lean.html">Paper/Chapters/Ch03_SingularFiltration/IntrinsicFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__PitchforkNormalForm.lean.html">Paper/Chapters/Ch03_SingularFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__MetricBirthStabilization.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/MetricBirthStabilization.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__MultidimRankBirth.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/MultidimRankBirth.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__ThirdJetCascadeFaaDiBruno.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/ThirdJetCascadeFaaDiBruno.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__DiscreteUpgrades.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__InfoGeoPullback.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/InfoGeoPullback.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__SingularDualConnections.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/SingularDualConnections.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__DualPlancherelSelection.lean.html">Paper/Chapters/Ch06_DualPlancherel/DualPlancherelSelection.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__LittlewoodPaleyFrame.lean.html">Paper/Chapters/Ch06_DualPlancherel/LittlewoodPaleyFrame.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__ReluObliqueCurvatureLeak.lean.html">Paper/Chapters/Ch07_MotherWavelets/ReluObliqueCurvatureLeak.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__ReluWaveletsDirichletH1.lean.html">Paper/Chapters/Ch07_MotherWavelets/ReluWaveletsDirichletH1.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__SymmetricVanishingQuartic.lean.html">Paper/Chapters/Ch07_MotherWavelets/SymmetricVanishingQuartic.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__TanhObliqueDichotomy.lean.html">Paper/Chapters/Ch07_MotherWavelets/TanhObliqueDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__TanhSecondJetWavelet.lean.html">Paper/Chapters/Ch07_MotherWavelets/TanhSecondJetWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__BernsteinDirichletGate.lean.html">Paper/Chapters/Ch08_Uncertainty/BernsteinDirichletGate.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__DipoleSaturationWitness.lean.html">Paper/Chapters/Ch08_Uncertainty/DipoleSaturationWitness.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__LipschitzSmoothUncertainty.lean.html">Paper/Chapters/Ch08_Uncertainty/LipschitzSmoothUncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__RedundantEnergyDilution.lean.html">Paper/Chapters/Ch08_Uncertainty/RedundantEnergyDilution.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__FaberSchauderInverse.lean.html">Paper/Chapters/Ch09_InverseAndPackets/FaberSchauderInverse.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__HighDimPacketReachability.lean.html">Paper/Chapters/Ch09_InverseAndPackets/HighDimPacketReachability.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__PeriodicArchitecturalElements.lean.html">Paper/Chapters/Ch09_InverseAndPackets/PeriodicArchitecturalElements.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__WingThresholdArrival.lean.html">Paper/Chapters/Ch09_InverseAndPackets/WingThresholdArrival.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__AugmentationPowerLawScaling.lean.html">Paper/Chapters/Ch10_DataAndScaling/AugmentationPowerLawScaling.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__FourLeafBundlingWitness.lean.html">Paper/Chapters/Ch10_DataAndScaling/FourLeafBundlingWitness.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__TreeDAGSpectralCollapse.lean.html">Paper/Chapters/Ch10_DataAndScaling/TreeDAGSpectralCollapse.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__FlatMinimaGaugeCarry.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/FlatMinimaGaugeCarry.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__FourQuadrantFilterLaw.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/FourQuadrantFilterLaw.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__KurtosisFiberFreezing.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/KurtosisFiberFreezing.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__RandomLabelDichotomy.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/RandomLabelDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__SpectrogramStaircaseDichotomy.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/SpectrogramStaircaseDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__CrossHessianHinge.lean.html">Paper/Chapters/Ch12_HingeAndDepth/CrossHessianHinge.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__DepthThreeSpatialGating.lean.html">Paper/Chapters/Ch12_HingeAndDepth/DepthThreeSpatialGating.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__OrbitEquivarianceNoGo.lean.html">Paper/Chapters/Ch12_HingeAndDepth/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__AffineEulerBiasCentering.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/AffineEulerBiasCentering.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__InterfaceMeanVarianceCascade.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/InterfaceMeanVarianceCascade.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__MarginLockStepGramParity.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/MarginLockStepGramParity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__BottomUpFAPeelingCascade.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/BottomUpFAPeelingCascade.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__DepthCeilingFATransition.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/DepthCeilingFATransition.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__DualHyperbolicBoost.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/DualHyperbolicBoost.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__MultilayerSensitivityRatio.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/MultilayerSensitivityRatio.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__BilateralConesCurvature.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BilateralConesCurvature.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__BulkOutlierDeepClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BulkOutlierDeepClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__DiscreteADMRaychaudhuri.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/DiscreteADMRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__GrassmannianMatrixAMGM.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/GrassmannianMatrixAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__NonlinearitySelfBoost.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/NonlinearitySelfBoost.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__ShearFreeRatchetCocycle.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/ShearFreeRatchetCocycle.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__BareMultilayerBootstrapClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/BareMultilayerBootstrapClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__BareRandomInitArrivalClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/BareRandomInitArrivalClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__OverlappingTwoLayerArrivalClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/OverlappingTwoLayerArrivalClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__SimultaneousXORNonNTKEscapeClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/SimultaneousXORNonNTKEscapeClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__BaseSimplicityLaplacianVariance.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/BaseSimplicityLaplacianVariance.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__BregmanValleyGeneralization.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/BregmanValleyGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__TwoPhaseRatchetValleyExclusivity.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/TwoPhaseRatchetValleyExclusivity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__WaveletSelfAlignmentClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/WaveletSelfAlignmentClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BatchNormGaugePinning.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BatchNormScheduleFreeArrival.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BatchNormScheduleFreeArrival.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BilinearAttentionHolonomy.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BilinearAttentionHolonomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__MomentumAdamPermeability.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/MomentumAdamPermeability.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__NormalizationAttentionRatchet.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/NormalizationAttentionRatchet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__ResidualChannelPreservation.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/ResidualChannelPreservation.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__ContagionOfInfinity.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/ContagionOfInfinity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__DiscreteContinuousSeparation.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/DiscreteContinuousSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__EmergentLimitPurged.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__StructuralResolutions.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M1_HingePrimitives.lean.html">Paper/Definition/ModelAxioms/M1_HingePrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M1_RedundantJetFiber.lean.html">Paper/Definition/ModelAxioms/M1_RedundantJetFiber.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M2_OrderKJetMotherWavelet.lean.html">Paper/Definition/ModelAxioms/M2_OrderKJetMotherWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T1_DataLaplacian.lean.html">Paper/Definition/TrainingAxioms/T1_DataLaplacian.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T2_BregmanMarginLoss.lean.html">Paper/Definition/TrainingAxioms/T2_BregmanMarginLoss.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T2_CrossEntropyLosses.lean.html">Paper/Definition/TrainingAxioms/T2_CrossEntropyLosses.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__BareRandomModel.lean.html">Paper/Definition/VanillaModels/BareRandomModel.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__TwoLayerM2Model.lean.html">Paper/Definition/VanillaModels/TwoLayerM2Model.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__VanillaModel.lean.html">Paper/Definition/VanillaModels/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__AntiLazyBoost.lean.html">Paper/Library/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__GaussNewtonResidualContraction.lean.html">Paper/Library/AntiLazy/GaussNewtonResidualContraction.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__RatchetMetric.lean.html">Paper/Library/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__RatchetMetricContraction.lean.html">Paper/Library/AntiLazy/RatchetMetricContraction.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/Library/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__WaveletNonlinearityDefect.lean.html">Paper/Library/AntiLazy/WaveletNonlinearityDefect.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__BareMultilayerBootstrap.lean.html">Paper/Library/AutonomousM2SGD/BareMultilayerBootstrap.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__BottomUpFAPeelingCascade.lean.html">Paper/Library/AutonomousM2SGD/BottomUpFAPeelingCascade.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__LazyNTKParityFreeze.lean.html">Paper/Library/AutonomousM2SGD/LazyNTKParityFreeze.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__OverlappingTwoLayerArrival.lean.html">Paper/Library/AutonomousM2SGD/OverlappingTwoLayerArrival.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__SimultaneousXORNonNTKEscape.lean.html">Paper/Library/AutonomousM2SGD/SimultaneousXORNonNTKEscape.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__XORSimultaneousStep.lean.html">Paper/Library/AutonomousM2SGD/XORSimultaneousStep.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__BareMultilayerTrajectoryClosure.lean.html">Paper/Library/BareRandomInit/BareMultilayerTrajectoryClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__BottomUpFAPeeling.lean.html">Paper/Library/BareRandomInit/BottomUpFAPeeling.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__QuadrantHealing.lean.html">Paper/Library/BareRandomInit/Closure/QuadrantHealing.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__RandomEnsembleUnion.lean.html">Paper/Library/BareRandomInit/Closure/RandomEnsembleUnion.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__EpsilonNetQuantization.lean.html">Paper/Library/BareRandomInit/Core/EpsilonNetQuantization.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__KhintchineConeHit.lean.html">Paper/Library/BareRandomInit/Core/KhintchineConeHit.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__LargeStepCatapult.lean.html">Paper/Library/BareRandomInit/Core/LargeStepCatapult.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__UniformFiniteProb.lean.html">Paper/Library/BareRandomInit/Core/UniformFiniteProb.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__KhintchineConeGram.lean.html">Paper/Library/BareRandomInit/KhintchineConeGram.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__LargeStepCatapultShear.lean.html">Paper/Library/BareRandomInit/LargeStepCatapultShear.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__RandomJetFrame.lean.html">Paper/Library/BareRandomInit/RandomJetFrame.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__SquareOperatorNorm.lean.html">Paper/Library/BareRandomInit/SquareOperatorNorm.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareLowRankRMS.lean.html">Paper/Library/BareRandomInit/Trajectory/BareLowRankRMS.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingFreeze.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingFreeze.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingState.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingState.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingTriggers.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingTriggers.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareRandomModel.lean.html">Paper/Library/BareRandomInit/Trajectory/BareRandomModel.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareStepCoordinates.lean.html">Paper/Library/BareRandomInit/Trajectory/BareStepCoordinates.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BareParamCoords.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BareParamCoords.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BarePeelingLayerBounds.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BarePeelingLayerBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BareStepBuildParam.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BareStepBuildParam.lean</a></li>
+          <li><a href="../pages/Paper__Library__Common__LinearAlgebra.lean.html">Paper/Library/Common/LinearAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/Library/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/Library/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/Library/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/Library/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__SecantBregmanRidge.lean.html">Paper/Library/DeepClosure/SecantBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__ArchitecturalJetDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/ArchitecturalJetDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__FaberSchauderDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/FaberSchauderDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__HighDimPacketDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/HighDimPacketDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__PyramidOverlapIntegrals.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/PyramidOverlapIntegrals.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__TreeDAGFiltration.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/TreeDAGFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__DataShellResolution.lean.html">Paper/Library/HarmonicFrames/Plancherel/DataShellResolution.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__DualBandCells.lean.html">Paper/Library/HarmonicFrames/Plancherel/DualBandCells.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__ActivationLipschitzTaylor.lean.html">Paper/Library/HarmonicFrames/Uncertainty/ActivationLipschitzTaylor.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__TensionSplitBounds.lean.html">Paper/Library/HarmonicFrames/Uncertainty/TensionSplitBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__ObliqueMomentCalculus.lean.html">Paper/Library/HarmonicFrames/Wavelets/ObliqueMomentCalculus.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__ReluHaarWavelets.lean.html">Paper/Library/HarmonicFrames/Wavelets/ReluHaarWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__SecondJetTaylor.lean.html">Paper/Library/HarmonicFrames/Wavelets/SecondJetTaylor.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__TanhCalculusBounds.lean.html">Paper/Library/HarmonicFrames/Wavelets/TanhCalculusBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__DepthNecessity.lean.html">Paper/Library/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/Library/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__HingePoincare.lean.html">Paper/Library/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/Library/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/Library/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__DiscreteDifferences.lean.html">Paper/Library/JetAlgebra/DiscreteDifferences.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__Jet2Monoid.lean.html">Paper/Library/JetAlgebra/Jet2Monoid.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__Jet3Monoid.lean.html">Paper/Library/JetAlgebra/Jet3Monoid.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__MetricCurves.lean.html">Paper/Library/JetAlgebra/MetricCurves.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__TransportBounds.lean.html">Paper/Library/JetAlgebra/TransportBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__InfoGeo.lean.html">Paper/Library/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__PitchforkNormalForm.lean.html">Paper/Library/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__SingularFiltration.lean.html">Paper/Library/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__CoherentPrivateCurvatureCore.lean.html">Paper/Library/JetRelativity/Curvature/CoherentPrivateCurvatureCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__CoherentPrivateMetricSplit.lean.html">Paper/Library/JetRelativity/Curvature/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__DiscreteRicciWeyl.lean.html">Paper/Library/JetRelativity/Curvature/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__MemorizationEventHorizon.lean.html">Paper/Library/JetRelativity/Curvature/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__RicciWeylWitnesses.lean.html">Paper/Library/JetRelativity/Curvature/RicciWeylWitnesses.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__ADMBianchiPushforward.lean.html">Paper/Library/JetRelativity/Foliation/ADMBianchiPushforward.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteADMFoliation.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteRaychaudhuri.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteRiccatiTidal.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteRiccatiTidal.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__TrappedSurfaceHorizon.lean.html">Paper/Library/JetRelativity/Foliation/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__GateMismatchRatio.lean.html">Paper/Library/JetWaveletClosure/Core/GateMismatchRatio.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__GaussNewtonHarmonicDecay.lean.html">Paper/Library/JetWaveletClosure/Core/GaussNewtonHarmonicDecay.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__JetKFiniteDifference.lean.html">Paper/Library/JetWaveletClosure/Core/JetKFiniteDifference.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__HorizonFreeDeepClosure.lean.html">Paper/Library/JetWaveletClosure/HorizonFreeDeepClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__OrderKMotherWavelet.lean.html">Paper/Library/JetWaveletClosure/OrderKMotherWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__RandomLabelDichotomy.lean.html">Paper/Library/JetWaveletClosure/RandomLabelDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__TrunkDispersionRatio.lean.html">Paper/Library/JetWaveletClosure/TrunkDispersionRatio.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__ContinuumSeparationCore.lean.html">Paper/Library/LimitPurged/ContinuumSeparationCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__DiscreteLevyArea.lean.html">Paper/Library/LimitPurged/DiscreteLevyArea.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__FiniteDifferenceCore.lean.html">Paper/Library/LimitPurged/FiniteDifferenceCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__PolarityContagion.lean.html">Paper/Library/LimitPurged/PolarityContagion.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/Library/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MarginLockStep.lean.html">Paper/Library/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/Library/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/Library/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__RatioDischarge.lean.html">Paper/Library/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__CocycleRankHandoff.lean.html">Paper/Library/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__GeneralDimCocycle.lean.html">Paper/Library/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__LorentzBoostBalance.lean.html">Paper/Library/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/Library/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__MatrixTraceDetAMGM.lean.html">Paper/Library/RatchetFlow/Spectral/MatrixTraceDetAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__RankBirthCholesky.lean.html">Paper/Library/RatchetFlow/Spectral/RankBirthCholesky.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__RelLowerSpectrum.lean.html">Paper/Library/RatchetFlow/Spectral/RelLowerSpectrum.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__WaveletKurtosisPinching.lean.html">Paper/Library/RatchetFlow/WaveletKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__MomentumFilterCore.lean.html">Paper/Library/RedundantEnergy/MomentumFilterCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__RedundantEnergyCore.lean.html">Paper/Library/RedundantEnergy/RedundantEnergyCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__ActiveLaplacianSchurCoercivity.lean.html">Paper/Library/SelfAlignmentClosure/ActiveLaplacianSchurCoercivity.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__GrassmannCapacityBarriers.lean.html">Paper/Library/SelfAlignmentClosure/Core/GrassmannCapacityBarriers.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__SchurComplementInvariance.lean.html">Paper/Library/SelfAlignmentClosure/Core/SchurComplementInvariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__CoupledOptimizerSelfAlignment.lean.html">Paper/Library/SelfAlignmentClosure/CoupledOptimizerSelfAlignment.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__RMSNormWaveletSpikeImmunity.lean.html">Paper/Library/SelfAlignmentClosure/RMSNormWaveletSpikeImmunity.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__WaveletAbsorbedRatchetClosure.lean.html">Paper/Library/SelfAlignmentClosure/WaveletAbsorbedRatchetClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__BandFilterPrimitives.lean.html">Paper/Library/SpectralFilter/BandFilterPrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__FinitePoolStopband.lean.html">Paper/Library/SpectralFilter/FinitePoolStopband.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__FlatMinimaPrimitives.lean.html">Paper/Library/SpectralFilter/FlatMinimaPrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__SpectrogramGrid.lean.html">Paper/Library/SpectralFilter/SpectrogramGrid.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__AffineBiasedReLUEuler.lean.html">Paper/Library/StructuralGenerality/AffineBiasedReLUEuler.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__BregmanMarginSelfRegulatingLoss.lean.html">Paper/Library/StructuralGenerality/BregmanMarginSelfRegulatingLoss.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__CompositionalL1MarginTransfer.lean.html">Paper/Library/StructuralGenerality/Core/CompositionalL1MarginTransfer.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__PopulationValleyRisk.lean.html">Paper/Library/StructuralGenerality/Core/PopulationValleyRisk.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__CoupledQKAttentionAlignment.lean.html">Paper/Library/StructuralGenerality/CoupledQKAttentionAlignment.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__CoupledQKHolonomyCore.lean.html">Paper/Library/StructuralGenerality/CoupledQKHolonomyCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__KurtosisFiberFreezingThreshold.lean.html">Paper/Library/StructuralGenerality/KurtosisFiberFreezingThreshold.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__NetFreeValleyTestGeneralization.lean.html">Paper/Library/StructuralGenerality/NetFreeValleyTestGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__AntiMonopolyValleyIFF.lean.html">Paper/Library/TrajectoryDischarge/AntiMonopolyValleyIFF.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__BatchNormScheduleFreeArrival.lean.html">Paper/Library/TrajectoryDischarge/BatchNormScheduleFreeArrival.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__BorelSpikeActiveClosure.lean.html">Paper/Library/TrajectoryDischarge/BorelSpikeActiveClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__BorelActiveOracleClosure.lean.html">Paper/Library/TrajectoryDischarge/Core/BorelActiveOracleClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__KernelDirichletIdentities.lean.html">Paper/Library/TrajectoryDischarge/Core/KernelDirichletIdentities.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__SingleNeuronSelfQuenching.lean.html">Paper/Library/TrajectoryDischarge/Core/SingleNeuronSelfQuenching.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__DensityValleyGeneralization.lean.html">Paper/Library/TrajectoryDischarge/DensityValleyGeneralization.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Library__TrajectoryDischarge__StoppedPredictorPopulationRisk.lean.html">Paper/Library/TrajectoryDischarge/StoppedPredictorPopulationRisk.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__TrunkDispersionDischarge.lean.html">Paper/Library/TrajectoryDischarge/TrunkDispersionDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__WingThresholdTrapping.lean.html">Paper/Library/TrajectoryDischarge/WingThresholdTrapping.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__ContextDirichletEquilibrium.lean.html">Paper/Library/UnifiedClosure/Core/ContextDirichletEquilibrium.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__LogitSpaceCELossBounds.lean.html">Paper/Library/UnifiedClosure/Core/LogitSpaceCELossBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__PowersetCardVariance.lean.html">Paper/Library/UnifiedClosure/Core/PowersetCardVariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__FrequencyLaplacianSelfRegulation.lean.html">Paper/Library/UnifiedClosure/FrequencyLaplacianSelfRegulation.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__JetBaseSimplicityClosure.lean.html">Paper/Library/UnifiedClosure/JetBaseSimplicityClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__MildEtaZeroTubeDischarge.lean.html">Paper/Library/UnifiedClosure/MildEtaZeroTubeDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__MiniBatchLaplacianVariance.lean.html">Paper/Library/UnifiedClosure/MiniBatchLaplacianVariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__TwoPhaseJetRatchetClosure.lean.html">Paper/Library/UnifiedClosure/TwoPhaseJetRatchetClosure.lean</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__README.md.html">Paper/Chapters/Ch02_JetAlgebra/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__README.md.html">Paper/Chapters/Ch03_SingularFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__README.md.html">Paper/Chapters/Ch04_ThirdJetCascades/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__README.md.html">Paper/Chapters/Ch05_InfoGeoDuality/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__README.md.html">Paper/Chapters/Ch06_DualPlancherel/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__README.md.html">Paper/Chapters/Ch07_MotherWavelets/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__README.md.html">Paper/Chapters/Ch08_Uncertainty/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__README.md.html">Paper/Chapters/Ch09_InverseAndPackets/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__README.md.html">Paper/Chapters/Ch10_DataAndScaling/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__README.md.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__README.md.html">Paper/Chapters/Ch12_HingeAndDepth/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__README.md.html">Paper/Chapters/Ch15_DepthModelsOptimizers/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__README.md.html">Paper/Chapters/Ch17_LimitPurgedCalculus/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__README.md.html">Paper/Definition/ModelAxioms/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__README.md.html">Paper/Definition/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__README.md.html">Paper/Definition/TrainingAxioms/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__README.md.html">Paper/Definition/VanillaModels/README.md</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__README.md.html">Paper/Library/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__README.md.html">Paper/Library/AutonomousM2SGD/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__README.md.html">Paper/Library/BareRandomInit/Closure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__README.md.html">Paper/Library/BareRandomInit/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__README.md.html">Paper/Library/BareRandomInit/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__README.md.html">Paper/Library/BareRandomInit/Trajectory/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__README.md.html">Paper/Library/BareRandomInit/Trajectory/README.md</a></li>
+          <li><a href="../pages/Paper__Library__Common__README.md.html">Paper/Library/Common/README.md</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__README.md.html">Paper/Library/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__README.md.html">Paper/Library/HarmonicFrames/PacketsAndDAG/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__README.md.html">Paper/Library/HarmonicFrames/Plancherel/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__README.md.html">Paper/Library/HarmonicFrames/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__README.md.html">Paper/Library/HarmonicFrames/Uncertainty/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__README.md.html">Paper/Library/HarmonicFrames/Wavelets/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__README.md.html">Paper/Library/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__README.md.html">Paper/Library/JetAlgebra/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__README.md.html">Paper/Library/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__README.md.html">Paper/Library/JetRelativity/Curvature/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__README.md.html">Paper/Library/JetRelativity/Foliation/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__README.md.html">Paper/Library/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__README.md.html">Paper/Library/JetWaveletClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__README.md.html">Paper/Library/JetWaveletClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__README.md.html">Paper/Library/LimitPurged/README.md</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__README.md.html">Paper/Library/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__Library__README.md.html">Paper/Library/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__README.md.html">Paper/Library/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__README.md.html">Paper/Library/RatchetFlow/Spectral/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__README.md.html">Paper/Library/RedundantEnergy/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__README.md.html">Paper/Library/SelfAlignmentClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__README.md.html">Paper/Library/SelfAlignmentClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__README.md.html">Paper/Library/SpectralFilter/README.md</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__README.md.html">Paper/Library/StructuralGenerality/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__README.md.html">Paper/Library/StructuralGenerality/README.md</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__README.md.html">Paper/Library/TrajectoryDischarge/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__README.md.html">Paper/Library/TrajectoryDischarge/README.md</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__README.md.html">Paper/Library/UnifiedClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__README.md.html">Paper/Library/UnifiedClosure/README.md</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Library/TrajectoryDischarge/StoppedPredictorPopulationRisk.lean</span>
+          <div class="code-meta">
+            <span>392 lines</span>
+            <span>16 decls</span>
+            <a href="../raw/Paper/Library/TrajectoryDischarge/StoppedPredictorPopulationRisk.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code"><span class="lk">module</span></td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Paper.Library.TrajectoryDischarge.DensityValleyGeneralization</td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code"> </td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lc">/-! # `Paper.Library.TrajectoryDischarge.StoppedPredictorPopulationRisk` — Stopped-Predictor Population Risk</span></td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lc">Pure-Mathlib (`v4.35.0`), limit-free (`0 sorry`, `0 admit`, zero `MeasureTheory`, zero concrete</span></td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lc">activations) finite product-space discharge of population and unseen test margin risk for arbitrary</span></td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lc">adaptive / stopped multi-step predictors `f = A ω`: zero-adaptivity test identities, pre-training</span></td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc">product-measure cell variance &amp; Chebyshev good-coverage probability, sharp factor-`4` cross-to-self</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc">Dirichlet transfer (+ 3-cell sharpness witness), and weight-product-free end-to-end risk ceiling. -/</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code">@[expose] <span class="lk">public</span> <span class="lk">section</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lk">namespace</span> Paper.Library.TrajectoryDischarge.StoppedPredictorPopulationRisk</td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lk">open</span> Paper.Definition.TrainingAxioms.T1_DataLaplacian</td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lk">open</span> <span class="lk">scoped</span> BigOperators Classical</td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lk">open</span> Paper.Library.TrajectoryDischarge.DensityValleyGeneralization</td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code">set_option autoImplicit false</td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"> </td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">/-! ## Section 1 — Finite Product-Measure Marginal &amp; Zero-Adaptivity Test-Side Identities -/</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"><span class="lc">/-- Product probability weight `∏_{s &lt; M} π(ω_s)` on `M`-sample draws `ω : Fin M → X`. -/</span></td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lk">def</span> prodWeight {X : Type*} {M : ℕ} (π : X → ℝ) (ω : Fin M → X) : ℝ := ∏ s : Fin M, π (ω s)</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"><span class="lc">/-- Empirical measure `(1 / M) |{s : ω_s = x}|` of an `M`-sample draw `ω : Fin M → X`. -/</span></td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">def</span> empMeasure {X : Type*} {M : ℕ} (ω : Fin M → X) (x : X) : ℝ :=</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code">  (1 / (M : ℝ)) * ((Finset.univ.filter (<span class="lk">fun</span> s : Fin M =&gt; ω s = x)).card : ℝ)</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_prod_pi {X : Type*} [Fintype X] {M : ℕ} (F : Fin M → X → ℝ) :</td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code">    (∑ ω : Fin M → X, ∏ s : Fin M, F s (ω s)) = ∏ s : Fin M, ∑ x : X, F s x := <span class="lk">by</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code">  <span class="lk">simpa</span> using (Fintype.prod_sum F).symm</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_prodWeight_eq_one {X : Type*} [Fintype X] {M : ℕ}</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code">    (π : X → ℝ) (hπ_sum : ∑ x : X, π x = 1) : ∑ ω : Fin M → X, prodWeight π ω = 1 := <span class="lk">by</span></td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code">  unfold prodWeight; <span class="lk">rw</span> [sum_prod_pi (<span class="lk">fun</span> _ x =&gt; π x)]; <span class="lk">simp</span> [hπ_sum]</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"> </td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_prodWeight_single_slot {X : Type*} [Fintype X] {M : ℕ}</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code">    (π : X → ℝ) (hπ_sum : ∑ x : X, π x = 1) (s₀ : Fin M) (g : X → ℝ) :</td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code">    ∑ ω : Fin M → X, prodWeight π ω * g (ω s₀) = ∑ x : X, π x * g x := <span class="lk">by</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code">  <span class="lk">let</span> F : Fin M → X → ℝ := <span class="lk">fun</span> s x =&gt; <span class="lk">if</span> s = s₀ <span class="lk">then</span> π x * g x <span class="lk">else</span> π x</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">  <span class="lk">have</span> hpt : ∀ ω : Fin M → X, prodWeight π ω * g (ω s₀) = ∏ s : Fin M, F s (ω s) := <span class="lk">fun</span> ω =&gt; <span class="lk">by</span></td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">    unfold prodWeight</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">    <span class="lk">rw</span> [← Finset.mul_prod_erase Finset.univ (<span class="lk">fun</span> s =&gt; π (ω s)) (Finset.mem_univ s₀),</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">      ← Finset.mul_prod_erase Finset.univ (<span class="lk">fun</span> s =&gt; F s (ω s)) (Finset.mem_univ s₀)]</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">    <span class="lk">have</span> hrest : ∏ s ∈ Finset.univ.erase s₀, F s (ω s) = ∏ s ∈ Finset.univ.erase s₀, π (ω s) :=</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">      Finset.prod_congr rfl <span class="lk">fun</span> s hs =&gt; <span class="lk">by</span></td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">        <span class="lk">have</span> hne : s ≠ s₀ := Finset.ne_of_mem_erase hs; <span class="lk">simp</span> only [F, hne, ↓reduceIte]</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    <span class="lk">rw</span> [hrest]; dsimp [F]; <span class="lk">simp</span> only [↓reduceIte]; <span class="lk">ring</span></td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">  simp_rw [hpt, sum_prod_pi F,</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">    ← Finset.mul_prod_erase Finset.univ (<span class="lk">fun</span> s =&gt; ∑ x : X, F s x) (Finset.mem_univ s₀)]</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">  <span class="lk">have</span> hones : ∏ s ∈ Finset.univ.erase s₀, (∑ x : X, F s x) = 1 :=</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    Finset.prod_eq_one <span class="lk">fun</span> s hs =&gt; <span class="lk">by</span></td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">      <span class="lk">have</span> hne : s ≠ s₀ := Finset.ne_of_mem_erase hs; <span class="lk">simp</span> only [F, hne, ↓reduceIte, hπ_sum]</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">  <span class="lk">rw</span> [hones, mul_one]; <span class="lk">simp</span> only [F, ↓reduceIte]</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code"> </td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_prodWeight_pair_slots {X : Type*} [Fintype X] {M : ℕ}</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">    (π : X → ℝ) (hπ_sum : ∑ x : X, π x = 1) {s₁ s₂ : Fin M} (hne : s₁ ≠ s₂) (g₁ g₂ : X → ℝ) :</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    ∑ ω : Fin M → X, prodWeight π ω * (g₁ (ω s₁) * g₂ (ω s₂)) =</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">      (∑ x : X, π x * g₁ x) * (∑ x : X, π x * g₂ x) := <span class="lk">by</span></td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">  <span class="lk">let</span> F : Fin M → X → ℝ := <span class="lk">fun</span> s x =&gt;</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">    <span class="lk">if</span> s = s₁ <span class="lk">then</span> π x * g₁ x <span class="lk">else</span> <span class="lk">if</span> s = s₂ <span class="lk">then</span> π x * g₂ x <span class="lk">else</span> π x</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">  <span class="lk">have</span> hmem₂ : s₂ ∈ Finset.univ.erase s₁ := Finset.mem_erase.mpr ⟨hne.symm, Finset.mem_univ s₂⟩</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">  <span class="lk">have</span> hpt : ∀ ω : Fin M → X, prodWeight π ω * (g₁ (ω s₁) * g₂ (ω s₂)) = ∏ s : Fin M, F s (ω s) := <span class="lk">fun</span> ω =&gt; <span class="lk">by</span></td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">    unfold prodWeight</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">    <span class="lk">rw</span> [← Finset.mul_prod_erase Finset.univ (<span class="lk">fun</span> s =&gt; π (ω s)) (Finset.mem_univ s₁),</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">      ← Finset.mul_prod_erase (Finset.univ.erase s₁) (<span class="lk">fun</span> s =&gt; π (ω s)) hmem₂,</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">      ← Finset.mul_prod_erase Finset.univ (<span class="lk">fun</span> s =&gt; F s (ω s)) (Finset.mem_univ s₁),</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">      ← Finset.mul_prod_erase (Finset.univ.erase s₁) (<span class="lk">fun</span> s =&gt; F s (ω s)) hmem₂]</td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">    <span class="lk">have</span> hrest : ∏ s ∈ (Finset.univ.erase s₁).erase s₂, F s (ω s) =</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">        ∏ s ∈ (Finset.univ.erase s₁).erase s₂, π (ω s) :=</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">      Finset.prod_congr rfl <span class="lk">fun</span> s hs =&gt; <span class="lk">by</span></td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">        <span class="lk">have</span> hs2 : s ≠ s₂ := (Finset.mem_erase.mp hs).1</td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">        <span class="lk">have</span> hs1 : s ≠ s₁ := (Finset.mem_erase.mp (Finset.mem_erase.mp hs).2).1</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">        <span class="lk">simp</span> only [F, hs1, hs2, ↓reduceIte]</td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">    <span class="lk">rw</span> [hrest]; <span class="lk">simp</span> only [F, ↓reduceIte, hne.symm]; <span class="lk">ring</span></td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">  simp_rw [hpt, sum_prod_pi F,</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    ← Finset.mul_prod_erase Finset.univ (<span class="lk">fun</span> s =&gt; ∑ x : X, F s x) (Finset.mem_univ s₁),</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">    ← Finset.mul_prod_erase (Finset.univ.erase s₁) (<span class="lk">fun</span> s =&gt; ∑ x : X, F s x) hmem₂]</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">  <span class="lk">have</span> hones : ∏ s ∈ (Finset.univ.erase s₁).erase s₂, (∑ x : X, F s x) = 1 :=</td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    Finset.prod_eq_one <span class="lk">fun</span> s hs =&gt; <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">      <span class="lk">have</span> hs2 : s ≠ s₂ := (Finset.mem_erase.mp hs).1</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">      <span class="lk">have</span> hs1 : s ≠ s₁ := (Finset.mem_erase.mp (Finset.mem_erase.mp hs).2).1</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">      <span class="lk">simp</span> only [F, hs1, hs2, ↓reduceIte, hπ_sum]</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">  <span class="lk">rw</span> [hones, mul_one]; <span class="lk">simp</span> only [F, ↓reduceIte, hne.symm]</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code"> </td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> sum_ite_eq_at {X : Type*} [Fintype X] (x₀ : X)</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">    (d : ∀ x : X, Decidable (x = x₀)) (f : X → ℝ) :</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    (∑ x : X, @ite ℝ (x = x₀) (d x) (f x) 0) = f x₀ := <span class="lk">by</span></td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">  <span class="lk">rw</span> [Finset.sum_eq_single x₀]</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">  · <span class="lk">exact</span> ite_eq_left_iff.mpr <span class="lk">fun</span> h =&gt; (h rfl).elim</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">  · <span class="lk">intro</span> x _ hne; <span class="lk">exact</span> ite_eq_right_iff.mpr <span class="lk">fun</span> h =&gt; (hne h).elim</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">  · <span class="lk">intro</span> hmem; <span class="lk">exact</span> (hmem (Finset.mem_univ x₀)).elim</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code"> </td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code"><span class="lk">private</span> <span class="lk">lemma</span> card_filter_eq_sum_ite {X : Type*} {M : ℕ} (ω : Fin M → X) (x : X)</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">    (d : ∀ s : Fin M, Decidable (ω s = x)) :</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">    ((@Finset.filter (Fin M) (<span class="lk">fun</span> s =&gt; ω s = x) d Finset.univ).card : ℝ) =</td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">      ∑ s : Fin M, @ite ℝ (ω s = x) (d s) 1 0 := <span class="lk">by</span></td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">  <span class="lk">rw</span> [Finset.card_filter]; push_cast; <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> s _ =&gt; ?_</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">  by_cases h : ω s = x</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">  · <span class="lk">simp</span> only [ite_eq_left_iff.mpr <span class="lk">fun</span> hn =&gt; (hn h).elim]</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">  · <span class="lk">simp</span> only [ite_eq_right_iff.mpr <span class="lk">fun</span> hp =&gt; (h hp).elim]</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code"> </td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code"><span class="lk">lemma</span> empMeasure_sum_eq_one {X : Type*} [Fintype X] {M : ℕ} (hM : 0 &lt; M) (ω : Fin M → X) :</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">    ∑ x : X, empMeasure ω x = 1 := <span class="lk">by</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">  <span class="lk">have</span> hM_pos : (0 : ℝ) &lt; (M : ℝ) := Nat.cast_pos.mpr hM</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">  unfold empMeasure; <span class="lk">rw</span> [← Finset.mul_sum]</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">  simp_rw [card_filter_eq_sum_ite ω _ _]</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">  <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">  <span class="lk">have</span> hone : ∀ s : Fin M, ∑ x : X, (<span class="lk">if</span> ω s = x <span class="lk">then</span> (1 : ℝ) <span class="lk">else</span> 0) = 1 := <span class="lk">fun</span> s =&gt; <span class="lk">by</span></td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_eq_single (ω s)]</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">    · <span class="lk">exact</span> ite_eq_left_iff.mpr <span class="lk">fun</span> h =&gt; (h rfl).elim</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">    · <span class="lk">intro</span> x _ hne; <span class="lk">exact</span> ite_eq_right_iff.mpr <span class="lk">fun</span> h =&gt; (hne h.symm).elim</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">    · <span class="lk">intro</span> hmem; <span class="lk">exact</span> (hmem (Finset.mem_univ (ω s))).elim</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">  simp_rw [hone, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, mul_one]</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">  <span class="lk">exact</span> one_div_mul_cancel hM_pos.ne&#x27;</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code"> </td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code"><span class="lc">/-- **Test-Side Zero-Adaptivity Expectation Identities**:</span></td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code"><span class="lc">Because the unseen test draw `ω&#x27; : Fin N&#x27; → X` is independent of the training draw `ω : Fin N → X`,</span></td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code"><span class="lc">for **any** arbitrary data-dependent training algorithm `A : (Fin N → X) → (X → C → ℝ)` (including</span></td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code"><span class="lc">multi-step stopped SGD `f_{θ_{τ(ω)}}`), `𝔼_{ω&#x27;}[empMeasure ω&#x27; x₀] = π x₀`,</span></td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code"><span class="lc">`𝔼_{ω&#x27;}[ℰ_{μ_ω, ν_{ω&#x27;}}(A ω)] = ℰ_{μ_ω, π}(A ω)`, and expected unseen test margin risk equals</span></td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code"><span class="lc">population margin risk identically (`0` uniform-convergence capacity penalty!). -/</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code"><span class="lk">theorem</span> test_side_zero_adaptivity_dirichlet_and_risk_identities</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">    {X C : Type*} [Fintype X] [Fintype C] [DecidableEq C]</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">    (π : X → ℝ) (hπ_sum : ∑ x : X, π x = 1) {N N&#x27; : ℕ} (hN&#x27; : 0 &lt; N&#x27;)</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    (A : (Fin N → X) → (X → C → ℝ)) (ω : Fin N → X)</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">    (K : X → X → ℝ) (y_true : X → C) (γ : ℝ) :</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">    (∀ x₀ : X, ∑ ω&#x27; : Fin N&#x27; → X, prodWeight π ω&#x27; * empMeasure ω&#x27; x₀ = π x₀) ∧</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">      (∑ ω&#x27; : Fin N&#x27; → X,</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">          prodWeight π ω&#x27; * kernelCrossDirichlet K (empMeasure ω) (empMeasure ω&#x27;) (A ω) =</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">        kernelCrossDirichlet K (empMeasure ω) π (A ω)) ∧</td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">      (∑ ω&#x27; : Fin N&#x27; → X,</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">          prodWeight π ω&#x27; * (∑ x&#x27; : X, empMeasure ω&#x27; x&#x27; * marginErrInd (A ω x&#x27;) (y_true x&#x27;) γ) =</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">        ∑ x&#x27; : X, π x&#x27; * marginErrInd (A ω x&#x27;) (y_true x&#x27;) γ) := <span class="lk">by</span></td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">  <span class="lk">have</span> hN&#x27;_pos : (0 : ℝ) &lt; (N&#x27; : ℝ) := Nat.cast_pos.mpr hN&#x27;</td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">  <span class="lk">have</span> hmarg : ∀ x₀ : X, ∑ ω&#x27; : Fin N&#x27; → X, prodWeight π ω&#x27; * empMeasure ω&#x27; x₀ = π x₀ := <span class="lk">fun</span> x₀ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">    <span class="lk">have</span> hrew : ∀ ω&#x27; : Fin N&#x27; → X, empMeasure ω&#x27; x₀ =</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">        (1 / (N&#x27; : ℝ)) * ∑ s : Fin N&#x27;, (<span class="lk">if</span> ω&#x27; s = x₀ <span class="lk">then</span> (1 : ℝ) <span class="lk">else</span> 0) := <span class="lk">fun</span> ω&#x27; =&gt; <span class="lk">by</span></td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">      unfold empMeasure; <span class="lk">rw</span> [card_filter_eq_sum_ite ω&#x27; x₀ _]</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">    simp_rw [hrew, ← mul_assoc, mul_comm _ (1 / (N&#x27; : ℝ)), mul_assoc, ← Finset.mul_sum,</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">      Finset.mul_sum]</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">    <span class="lk">have</span> hslot : ∀ s : Fin N&#x27;, ∑ ω&#x27; : Fin N&#x27; → X,</td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">        prodWeight π ω&#x27; * (<span class="lk">if</span> ω&#x27; s = x₀ <span class="lk">then</span> (1 : ℝ) <span class="lk">else</span> 0) = π x₀ := <span class="lk">fun</span> s =&gt; <span class="lk">by</span></td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">      <span class="lk">rw</span> [sum_prodWeight_single_slot π hπ_sum s (<span class="lk">fun</span> x =&gt; <span class="lk">if</span> x = x₀ <span class="lk">then</span> (1 : ℝ) <span class="lk">else</span> 0)]</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">      simp_rw [mul_ite, mul_one, mul_zero]; <span class="lk">exact</span> sum_ite_eq_at x₀ _ π</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">    simp_rw [← Finset.mul_sum]</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_congr rfl <span class="lk">fun</span> s _ =&gt; hslot s, Finset.sum_const, Finset.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">    field_simp [hN&#x27;_pos.ne&#x27;]</td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code">  <span class="lk">refine</span> ⟨hmarg, ?_, ?_⟩</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code">  · unfold kernelCrossDirichlet</td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code">    simp_rw [Finset.mul_sum]; <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> x _ =&gt; ?_</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> x&#x27; _ =&gt; ?_</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code">    <span class="lk">rw</span> [← hmarg x&#x27;]; simp_rw [Finset.mul_sum, Finset.sum_mul]</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    <span class="lk">exact</span> Finset.sum_congr rfl <span class="lk">fun</span> ω&#x27; _ =&gt; <span class="lk">by</span> <span class="lk">ring</span></td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">  · simp_rw [Finset.mul_sum]; <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> x&#x27; _ =&gt; ?_</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">    <span class="lk">rw</span> [← hmarg x&#x27;, Finset.sum_mul]</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    <span class="lk">exact</span> Finset.sum_congr rfl <span class="lk">fun</span> ω&#x27; _ =&gt; <span class="lk">by</span> <span class="lk">ring</span></td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code"> </td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code"><span class="lc">/-! ## Section 2 — Pre-Training Cell Variance, Chebyshev Good-Coverage &amp; Operator Transfer -/</span></td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code"><span class="lc">/-- Pre-training multiplicative `[1/2, 3/2]` cell-coverage event across all cells `a : A_cell`. -/</span></td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code"><span class="lk">def</span> InGoodCellCoverage {A_cell : Type*} (π μ : A_cell → ℝ) : Prop :=</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">  ∀ a : A_cell, (1 / 2 : ℝ) * π a ≤ μ a ∧ μ a ≤ (3 / 2 : ℝ) * π a</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code"> </td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code"><span class="lc">/-- **Pre-Training Cell Variance, Chebyshev Good-Coverage Probability &amp; Operator Transfer**:</span></td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code"><span class="lc">1. **(a)** Exact product-measure cell variance `π(a)(1 - π(a)) / N` and Chebyshev union-bound lower</span></td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code"><span class="lc">   bound `1 - (4 / N) ∑_a (1 - π(a)) / π(a)` on `ℙ(InGoodCellCoverage π (empMeasure ω))` (`0` `MeasureTheory`),</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code"><span class="lc">2. **(b)** Deterministic transfer on `InGoodCellCoverage π μ`: `(1/2) κ_pop` coverage, sharp factor-`4`</span></td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code"><span class="lc">   cross-to-self Dirichlet bound, and factor-`1/6` empirical Poincaré constant around empirical mean. -/</span></td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code"><span class="lk">theorem</span> pre_training_cell_chebyshev_and_operator_transfer</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">    {A_cell C : Type*} [Fintype A_cell] [DecidableEq A_cell] [Fintype C]</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">    (π : A_cell → ℝ) (hπ_pos : ∀ a : A_cell, 0 &lt; π a) (hπ_sum : ∑ a : A_cell, π a = 1)</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">    {N : ℕ} (hN : 0 &lt; N) :</td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">    (∀ a : A_cell, ∑ ω : Fin N → A_cell, prodWeight π ω * (empMeasure ω a - π a) ^ 2 =</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">        π a * (1 - π a) / (N : ℝ)) ∧</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">    (1 - (4 / (N : ℝ)) * (∑ a : A_cell, (1 - π a) / π a) ≤</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">      ∑ ω ∈ Finset.univ.filter (<span class="lk">fun</span> ω : Fin N → A_cell =&gt; InGoodCellCoverage π (empMeasure ω)),</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">        prodWeight π ω) ∧</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">    (∀ (μ : A_cell → ℝ) (K : A_cell → A_cell → ℝ) (f_bar : A_cell → C → ℝ),</td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">      InGoodCellCoverage π μ → (∀ a b : A_cell, 0 ≤ K a b) →</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">      (∀ {κ_pop : ℝ}, (∀ b : A_cell, κ_pop ≤ ∑ a : A_cell, π a * K a b) →</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">        ∀ b : A_cell, (1 / 2 : ℝ) * κ_pop ≤ ∑ a : A_cell, μ a * K a b) ∧</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">      kernelCrossDirichlet K μ π f_bar ≤ 4 * kernelSelfDirichlet K μ f_bar ∧</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">      (∑ a : A_cell, μ a = 1 → ∀ {lam_pop : ℝ}, 0 ≤ lam_pop →</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">        <span class="lk">let</span> f_mean_π : C → ℝ := <span class="lk">fun</span> c =&gt; ∑ a : A_cell, π a * f_bar a c</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">        <span class="lk">let</span> f_mean_μ : C → ℝ := <span class="lk">fun</span> c =&gt; ∑ a : A_cell, μ a * f_bar a c</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">        lam_pop * (∑ a : A_cell, π a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_π c)) ≤</td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">          kernelSelfDirichlet K π f_bar →</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">        (lam_pop / 6) * (∑ a : A_cell, μ a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_μ c)) ≤</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">          kernelSelfDirichlet K μ f_bar)) := <span class="lk">by</span></td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  <span class="lk">have</span> hN_pos : (0 : ℝ) &lt; (N : ℝ) := Nat.cast_pos.mpr hN</td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">  <span class="lk">have</span> hvar : ∀ a : A_cell, ∑ ω : Fin N → A_cell, prodWeight π ω * (empMeasure ω a - π a) ^ 2 =</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">      π a * (1 - π a) / (N : ℝ) := <span class="lk">fun</span> a =&gt; <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    <span class="lk">let</span> g : A_cell → ℝ := <span class="lk">fun</span> x =&gt; (<span class="lk">if</span> x = a <span class="lk">then</span> (1 : ℝ) <span class="lk">else</span> 0) - π a</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">    <span class="lk">have</span> hg_mean : ∑ x : A_cell, π x * g x = 0 := <span class="lk">by</span></td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">      dsimp [g]; simp_rw [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, hπ_sum, one_mul,</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">        mul_ite, mul_one, mul_zero]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">      <span class="lk">rw</span> [sum_ite_eq_at a _ π, sub_self]</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">    <span class="lk">have</span> hg_sq : ∑ x : A_cell, π x * (g x) ^ 2 = π a * (1 - π a) := <span class="lk">by</span></td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">      <span class="lk">have</span> hpt : ∀ x : A_cell, π x * (g x) ^ 2 =</td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">          (<span class="lk">if</span> x = a <span class="lk">then</span> π x * (1 - 2 * π a) <span class="lk">else</span> 0) + π x * (π a) ^ 2 := <span class="lk">fun</span> x =&gt; <span class="lk">by</span></td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">        dsimp [g]; by_cases hx : x = a</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">        · <span class="lk">rw</span> [ite_eq_left_iff.mpr <span class="lk">fun</span> hn =&gt; (hn hx).elim, ite_eq_left_iff.mpr <span class="lk">fun</span> hn =&gt; (hn hx).elim]; <span class="lk">ring</span></td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">        · <span class="lk">rw</span> [ite_eq_right_iff.mpr <span class="lk">fun</span> hp =&gt; (hx hp).elim, ite_eq_right_iff.mpr <span class="lk">fun</span> hp =&gt; (hx hp).elim]; <span class="lk">ring</span></td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">      simp_rw [hpt, Finset.sum_add_distrib, ← Finset.sum_mul, hπ_sum, one_mul]</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">      <span class="lk">rw</span> [sum_ite_eq_at a _ (<span class="lk">fun</span> x =&gt; π x * (1 - 2 * π a))]; <span class="lk">ring</span></td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    <span class="lk">have</span> hdiff : ∀ ω : Fin N → A_cell, (empMeasure ω a - π a) ^ 2 =</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">        (1 / (N : ℝ)) ^ 2 * ∑ s₁ : Fin N, ∑ s₂ : Fin N, g (ω s₁) * g (ω s₂) := <span class="lk">fun</span> ω =&gt; <span class="lk">by</span></td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">      <span class="lk">have</span> h1 : empMeasure ω a - π a = (1 / (N : ℝ)) * ∑ s : Fin N, g (ω s) := <span class="lk">by</span></td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">        unfold empMeasure; <span class="lk">rw</span> [card_filter_eq_sum_ite ω a _]; dsimp [g]</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">        <span class="lk">rw</span> [Finset.sum_sub_distrib, Finset.sum_const, Finset.card_univ, Fintype.card_fin,</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">          nsmul_eq_mul]</td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code">        <span class="lk">have</span> hsum_eq : (∑ s : Fin N, @ite ℝ (ω s = a) (Classical.propDecidable _) 1 0) =</td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code">            ∑ s : Fin N, <span class="lk">if</span> ω s = a <span class="lk">then</span> (1 : ℝ) <span class="lk">else</span> 0 :=</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">          Finset.sum_congr rfl <span class="lk">fun</span> s _ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">            by_cases h : ω s = a</td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">            · <span class="lk">rw</span> [ite_eq_left_iff.mpr <span class="lk">fun</span> hn =&gt; (hn h).elim]; <span class="lk">simp</span> [h]</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">            · <span class="lk">rw</span> [ite_eq_right_iff.mpr <span class="lk">fun</span> hp =&gt; (h hp).elim]; <span class="lk">simp</span> [h]</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">        <span class="lk">rw</span> [hsum_eq]; field_simp [hN_pos.ne&#x27;]</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">      <span class="lk">rw</span> [h1, mul_pow]; congr 1</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">      <span class="lk">rw</span> [sq, Finset.sum_mul]; <span class="lk">exact</span> Finset.sum_congr rfl <span class="lk">fun</span> s₁ _ =&gt; Finset.mul_sum _ _ _</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    simp_rw [hdiff, ← mul_assoc, mul_comm _ ((1 / (N : ℝ)) ^ 2), mul_assoc, ← Finset.mul_sum,</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">      Finset.mul_sum]</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">    <span class="lk">have</span> hinner : ∀ s₁ : Fin N, ∑ ω : Fin N → A_cell, ∑ s₂ : Fin N,</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">        prodWeight π ω * (g (ω s₁) * g (ω s₂)) = π a * (1 - π a) := <span class="lk">fun</span> s₁ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">      <span class="lk">rw</span> [Finset.sum_comm, ← Finset.add_sum_erase Finset.univ _ (Finset.mem_univ s₁)]</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      <span class="lk">have</span> hdiag : ∑ ω : Fin N → A_cell, prodWeight π ω * (g (ω s₁) * g (ω s₁)) = π a * (1 - π a) := <span class="lk">by</span></td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">        simp_rw [← sq]; <span class="lk">rw</span> [sum_prodWeight_single_slot π hπ_sum s₁ (<span class="lk">fun</span> x =&gt; (g x) ^ 2), hg_sq]</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">      <span class="lk">have</span> hoff : ∑ s₂ ∈ Finset.univ.erase s₁,</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">          ∑ ω : Fin N → A_cell, prodWeight π ω * (g (ω s₁) * g (ω s₂)) = 0 :=</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">        Finset.sum_eq_zero <span class="lk">fun</span> s₂ hs₂ =&gt; <span class="lk">by</span></td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">          <span class="lk">rw</span> [sum_prodWeight_pair_slots π hπ_sum (Finset.ne_of_mem_erase hs₂).symm g g, hg_mean, zero_mul]</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">      <span class="lk">rw</span> [hdiag, hoff, add_zero]</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">    <span class="lk">have</span> hpull : (∑ s₁ : Fin N, ∑ ω : Fin N → A_cell, ∑ s₂ : Fin N,</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">        (1 / (N : ℝ)) ^ 2 * (prodWeight π ω * (g (ω s₁) * g (ω s₂)))) =</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">        (1 / (N : ℝ)) ^ 2 * ∑ _s₁ : Fin N, (π a * (1 - π a)) := <span class="lk">by</span></td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">      <span class="lk">rw</span> [Finset.mul_sum]; <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> s₁ _ =&gt; ?_</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">      <span class="lk">rw</span> [← hinner s₁, Finset.mul_sum]; <span class="lk">exact</span> Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; (Finset.mul_sum _ _ _).symm</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">    <span class="lk">rw</span> [hpull, Finset.sum_const, Finset.card_fin, nsmul_eq_mul]; field_simp [hN_pos.ne&#x27;]</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">  <span class="lk">have</span> hcheb : 1 - (4 / (N : ℝ)) * (∑ a : A_cell, (1 - π a) / π a) ≤</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">      ∑ ω ∈ Finset.univ.filter (<span class="lk">fun</span> ω : Fin N → A_cell =&gt; InGoodCellCoverage π (empMeasure ω)),</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">        prodWeight π ω := <span class="lk">by</span></td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">    <span class="lk">have</span> hpw_nn : ∀ ω : Fin N → A_cell, 0 ≤ prodWeight π ω :=</td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">      <span class="lk">fun</span> ω =&gt; Finset.prod_nonneg <span class="lk">fun</span> s _ =&gt; (hπ_pos (ω s)).le</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">    set G := Finset.univ.filter (<span class="lk">fun</span> ω : Fin N → A_cell =&gt; InGoodCellCoverage π (empMeasure ω))</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    set B := Finset.univ.filter (<span class="lk">fun</span> ω : Fin N → A_cell =&gt; ¬ InGoodCellCoverage π (empMeasure ω))</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">    <span class="lk">have</span> hpart : (∑ ω ∈ G, prodWeight π ω) + (∑ ω ∈ B, prodWeight π ω) = 1 :=</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">      (Finset.sum_filter_add_sum_filter_not Finset.univ _ (prodWeight π)).trans</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">        (sum_prodWeight_eq_one π hπ_sum)</td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code">    <span class="lk">let</span> Ba : A_cell → Finset (Fin N → A_cell) := <span class="lk">fun</span> a =&gt;</td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code">      Finset.univ.filter (<span class="lk">fun</span> ω =&gt; ((1 / 2 : ℝ) * π a) ^ 2 ≤ (empMeasure ω a - π a) ^ 2)</td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code">    <span class="lk">have</span> hB_union : ∑ ω ∈ B, prodWeight π ω ≤ ∑ a : A_cell, ∑ ω ∈ Ba a, prodWeight π ω := <span class="lk">by</span></td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code">      <span class="lk">have</span> hpt : ∀ ω ∈ B, prodWeight π ω ≤</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">          ∑ a : A_cell, <span class="lk">if</span> ω ∈ Ba a <span class="lk">then</span> prodWeight π ω <span class="lk">else</span> 0 := <span class="lk">fun</span> ω hω =&gt; <span class="lk">by</span></td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">        <span class="lk">have</span> hnot : ¬ InGoodCellCoverage π (empMeasure ω) := (Finset.mem_filter.mp hω).2</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">        unfold InGoodCellCoverage at hnot; push Not at hnot</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">        <span class="lk">obtain</span> ⟨a₀, ha₀⟩ := hnot</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">        <span class="lk">have</span> hmem : ω ∈ Ba a₀ := Finset.mem_filter.mpr ⟨Finset.mem_univ ω, <span class="lk">by</span></td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">          by_cases hlo : (1 / 2 : ℝ) * π a₀ ≤ empMeasure ω a₀</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">          · <span class="lk">have</span> hhi := ha₀ hlo; <span class="lk">nlinarith</span> [hπ_pos a₀]</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">          · <span class="lk">nlinarith</span> [hπ_pos a₀]⟩</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">        <span class="lk">exact</span> (<span class="lk">by</span> <span class="lk">simp</span> [hmem] : prodWeight π ω = <span class="lk">if</span> ω ∈ Ba a₀ <span class="lk">then</span> prodWeight π ω <span class="lk">else</span> 0).le.trans</td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">          (Finset.single_le_sum</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">            (f := <span class="lk">fun</span> a : A_cell =&gt; <span class="lk">if</span> ω ∈ Ba a <span class="lk">then</span> prodWeight π ω <span class="lk">else</span> 0)</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">            (<span class="lk">fun</span> a _ =&gt; <span class="lk">by</span> by_cases h : ω ∈ Ba a &lt;;&gt; <span class="lk">simp</span> [h, hpw_nn ω])</td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">            (Finset.mem_univ a₀))</td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">      <span class="lk">refine</span> (Finset.sum_le_sum hpt).trans ?_</td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">      <span class="lk">refine</span> (Finset.sum_le_univ_sum_of_nonneg <span class="lk">fun</span> ω =&gt;</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">        Finset.sum_nonneg <span class="lk">fun</span> a _ =&gt; <span class="lk">by</span> by_cases h : ω ∈ Ba a &lt;;&gt; <span class="lk">simp</span> [h, hpw_nn ω]).trans_eq ?_</td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">      <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">      <span class="lk">exact</span> Finset.sum_congr rfl <span class="lk">fun</span> a _ =&gt; <span class="lk">by</span> <span class="lk">rw</span> [← Finset.sum_filter]; <span class="lk">simp</span> [Ba]</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">    <span class="lk">have</span> hBa_ub : ∀ a : A_cell, ∑ ω ∈ Ba a, prodWeight π ω ≤ (4 / (N : ℝ)) * ((1 - π a) / π a) := <span class="lk">fun</span> a =&gt; <span class="lk">by</span></td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">      <span class="lk">have</span> hπa := hπ_pos a</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">      <span class="lk">have</span> hmarkov : ((1 / 2 : ℝ) * π a) ^ 2 * (∑ ω ∈ Ba a, prodWeight π ω) ≤</td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">          π a * (1 - π a) / (N : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">        <span class="lk">rw</span> [← hvar a, Finset.mul_sum]</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">        <span class="lk">refine</span> (Finset.sum_le_sum <span class="lk">fun</span> ω hω =&gt; ?_).trans</td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code">          (Finset.sum_le_univ_sum_of_nonneg <span class="lk">fun</span> ω =&gt; mul_nonneg (hpw_nn ω) (sq_nonneg _))</td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code">        <span class="lk">exact</span> (mul_comm _ _).le.trans</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code">          (mul_le_mul_of_nonneg_left (Finset.mem_filter.mp hω).2 (hpw_nn ω))</td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code">      <span class="lk">have</span> hsq_pos : 0 &lt; ((1 / 2 : ℝ) * π a) ^ 2 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L281"><td class="ln"><a href="#L281">281</a></td><td class="code">      <span class="lk">rw</span> [← le_div_iff₀&#x27; hsq_pos] at hmarkov</td></tr>
+<tr id="L282"><td class="ln"><a href="#L282">282</a></td><td class="code">      <span class="lk">exact</span> hmarkov.trans_eq (<span class="lk">by</span> field_simp [hπa.ne&#x27;, hN_pos.ne&#x27;]; <span class="lk">ring</span>)</td></tr>
+<tr id="L283"><td class="ln"><a href="#L283">283</a></td><td class="code">    <span class="lk">have</span> hB_ub : ∑ ω ∈ B, prodWeight π ω ≤ (4 / (N : ℝ)) * ∑ a : A_cell, (1 - π a) / π a :=</td></tr>
+<tr id="L284"><td class="ln"><a href="#L284">284</a></td><td class="code">      hB_union.trans ((Finset.sum_le_sum <span class="lk">fun</span> a _ =&gt; hBa_ub a).trans_eq (Finset.mul_sum _ _ _).symm)</td></tr>
+<tr id="L285"><td class="ln"><a href="#L285">285</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L286"><td class="ln"><a href="#L286">286</a></td><td class="code">  <span class="lk">refine</span> ⟨hvar, hcheb, <span class="lk">fun</span> μ K f_bar hgood hK_nn =&gt; ?_⟩</td></tr>
+<tr id="L287"><td class="ln"><a href="#L287">287</a></td><td class="code">  <span class="lk">have</span> hμ_nn : ∀ a : A_cell, 0 ≤ μ a := <span class="lk">fun</span> a =&gt; (mul_nonneg (<span class="lk">by</span> <span class="lk">norm_num</span>) (hπ_pos a).le).trans (hgood a).1</td></tr>
+<tr id="L288"><td class="ln"><a href="#L288">288</a></td><td class="code">  <span class="lk">have</span> hπ_le_2μ : ∀ a : A_cell, π a ≤ 2 * μ a := <span class="lk">fun</span> a =&gt; <span class="lk">by</span> <span class="lk">linarith</span> [(hgood a).1]</td></tr>
+<tr id="L289"><td class="ln"><a href="#L289">289</a></td><td class="code">  <span class="lk">have</span> hcov_tr : ∀ {κ_pop : ℝ}, (∀ b : A_cell, κ_pop ≤ ∑ a : A_cell, π a * K a b) →</td></tr>
+<tr id="L290"><td class="ln"><a href="#L290">290</a></td><td class="code">      ∀ b : A_cell, (1 / 2 : ℝ) * κ_pop ≤ ∑ a : A_cell, μ a * K a b := <span class="lk">fun</span> {κ_pop} hcov b =&gt; <span class="lk">by</span></td></tr>
+<tr id="L291"><td class="ln"><a href="#L291">291</a></td><td class="code">    <span class="lk">calc</span> (1 / 2 : ℝ) * κ_pop</td></tr>
+<tr id="L292"><td class="ln"><a href="#L292">292</a></td><td class="code">        ≤ (1 / 2 : ℝ) * ∑ a : A_cell, π a * K a b := mul_le_mul_of_nonneg_left (hcov b) (<span class="lk">by</span> <span class="lk">norm_num</span>)</td></tr>
+<tr id="L293"><td class="ln"><a href="#L293">293</a></td><td class="code">      _ = ∑ a : A_cell, ((1 / 2 : ℝ) * π a) * K a b := <span class="lk">by</span> <span class="lk">rw</span> [Finset.mul_sum]; <span class="lk">exact</span> Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> <span class="lk">ring</span></td></tr>
+<tr id="L294"><td class="ln"><a href="#L294">294</a></td><td class="code">      _ ≤ ∑ a : A_cell, μ a * K a b := Finset.sum_le_sum <span class="lk">fun</span> a _ =&gt; mul_le_mul_of_nonneg_right (hgood a).1 (hK_nn a b)</td></tr>
+<tr id="L295"><td class="ln"><a href="#L295">295</a></td><td class="code">  <span class="lk">have</span> hcross4 : kernelCrossDirichlet K μ π f_bar ≤ 4 * kernelSelfDirichlet K μ f_bar := <span class="lk">by</span></td></tr>
+<tr id="L296"><td class="ln"><a href="#L296">296</a></td><td class="code">    <span class="lk">have</span> h2 := (kernelDirichlet_density_ratio_bounds K hK_nn f_bar).2 μ π hμ_nn hπ_le_2μ</td></tr>
+<tr id="L297"><td class="ln"><a href="#L297">297</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L298"><td class="ln"><a href="#L298">298</a></td><td class="code">  <span class="lk">refine</span> ⟨hcov_tr, hcross4, ?_⟩</td></tr>
+<tr id="L299"><td class="ln"><a href="#L299">299</a></td><td class="code">  <span class="lk">intro</span> hμ_sum lam_pop hlam_nn f_mean_π f_mean_μ hPoinc_pop</td></tr>
+<tr id="L300"><td class="ln"><a href="#L300">300</a></td><td class="code">  <span class="lk">have</span> hvar_min : ∑ a : A_cell, μ a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_μ c) ≤</td></tr>
+<tr id="L301"><td class="ln"><a href="#L301">301</a></td><td class="code">      ∑ a : A_cell, μ a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_π c) := <span class="lk">by</span></td></tr>
+<tr id="L302"><td class="ln"><a href="#L302">302</a></td><td class="code">    unfold vecSq; simp_rw [Finset.mul_sum]</td></tr>
+<tr id="L303"><td class="ln"><a href="#L303">303</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_comm]; conv_rhs =&gt; <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L304"><td class="ln"><a href="#L304">304</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_le_sum <span class="lk">fun</span> c _ =&gt; ?_</td></tr>
+<tr id="L305"><td class="ln"><a href="#L305">305</a></td><td class="code">    <span class="lk">have</span> hzero : ∑ a : A_cell, μ a * (f_bar a c - f_mean_μ c) = 0 := <span class="lk">by</span></td></tr>
+<tr id="L306"><td class="ln"><a href="#L306">306</a></td><td class="code">      dsimp [f_mean_μ]; simp_rw [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, hμ_sum, one_mul, sub_self]</td></tr>
+<tr id="L307"><td class="ln"><a href="#L307">307</a></td><td class="code">    <span class="lk">have</span> hexp : ∑ a : A_cell, μ a * (f_bar a c - f_mean_π c) ^ 2 =</td></tr>
+<tr id="L308"><td class="ln"><a href="#L308">308</a></td><td class="code">        (∑ a : A_cell, μ a * (f_bar a c - f_mean_μ c) ^ 2) + (f_mean_μ c - f_mean_π c) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L309"><td class="ln"><a href="#L309">309</a></td><td class="code">      simp_rw [<span class="lk">show</span> ∀ a : A_cell, μ a * (f_bar a c - f_mean_π c) ^ 2 =</td></tr>
+<tr id="L310"><td class="ln"><a href="#L310">310</a></td><td class="code">        μ a * (f_bar a c - f_mean_μ c) ^ 2 +</td></tr>
+<tr id="L311"><td class="ln"><a href="#L311">311</a></td><td class="code">          2 * (f_mean_μ c - f_mean_π c) * (μ a * (f_bar a c - f_mean_μ c)) +</td></tr>
+<tr id="L312"><td class="ln"><a href="#L312">312</a></td><td class="code">          μ a * (f_mean_μ c - f_mean_π c) ^ 2 <span class="lk">from</span> <span class="lk">fun</span> _ =&gt; <span class="lk">by</span> <span class="lk">ring</span>,</td></tr>
+<tr id="L313"><td class="ln"><a href="#L313">313</a></td><td class="code">        Finset.sum_add_distrib, ← Finset.mul_sum, hzero, mul_zero, add_zero,</td></tr>
+<tr id="L314"><td class="ln"><a href="#L314">314</a></td><td class="code">        ← Finset.sum_mul, hμ_sum, one_mul]</td></tr>
+<tr id="L315"><td class="ln"><a href="#L315">315</a></td><td class="code">    <span class="lk">nlinarith</span> [sq_nonneg (f_mean_μ c - f_mean_π c)]</td></tr>
+<tr id="L316"><td class="ln"><a href="#L316">316</a></td><td class="code">  <span class="lk">have</span> h32 : ∑ a : A_cell, μ a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_π c) ≤</td></tr>
+<tr id="L317"><td class="ln"><a href="#L317">317</a></td><td class="code">      (3 / 2 : ℝ) * ∑ a : A_cell, π a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_π c) := <span class="lk">by</span></td></tr>
+<tr id="L318"><td class="ln"><a href="#L318">318</a></td><td class="code">    <span class="lk">rw</span> [Finset.mul_sum]</td></tr>
+<tr id="L319"><td class="ln"><a href="#L319">319</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_le_sum <span class="lk">fun</span> a _ =&gt; ?_</td></tr>
+<tr id="L320"><td class="ln"><a href="#L320">320</a></td><td class="code">    <span class="lk">have</span> hm := mul_le_mul_of_nonneg_right (hgood a).2 (vecSq_nonneg (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_π c))</td></tr>
+<tr id="L321"><td class="ln"><a href="#L321">321</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L322"><td class="ln"><a href="#L322">322</a></td><td class="code">  <span class="lk">have</span> hself4 : kernelSelfDirichlet K π f_bar ≤ 4 * kernelSelfDirichlet K μ f_bar := <span class="lk">by</span></td></tr>
+<tr id="L323"><td class="ln"><a href="#L323">323</a></td><td class="code">    <span class="lk">have</span> hbd := ((kernelDirichlet_density_ratio_bounds K hK_nn f_bar).1 μ π π hμ_nn</td></tr>
+<tr id="L324"><td class="ln"><a href="#L324">324</a></td><td class="code">      (c₁ := 0) (C₁ := 2) (c₂ := 0) (C₂ := 2) le_rfl le_rfl</td></tr>
+<tr id="L325"><td class="ln"><a href="#L325">325</a></td><td class="code">      (<span class="lk">fun</span> a =&gt; ⟨<span class="lk">by</span> <span class="lk">simp</span> [(hπ_pos a).le], hπ_le_2μ a⟩)</td></tr>
+<tr id="L326"><td class="ln"><a href="#L326">326</a></td><td class="code">      (<span class="lk">fun</span> b =&gt; ⟨<span class="lk">by</span> <span class="lk">simp</span> [(hπ_pos b).le], hπ_le_2μ b⟩)).2</td></tr>
+<tr id="L327"><td class="ln"><a href="#L327">327</a></td><td class="code">    unfold kernelSelfDirichlet; <span class="lk">linarith</span></td></tr>
+<tr id="L328"><td class="ln"><a href="#L328">328</a></td><td class="code">  <span class="lk">have</span> hchain : lam_pop * (∑ a : A_cell, μ a * vecSq (<span class="lk">fun</span> c =&gt; f_bar a c - f_mean_μ c)) ≤</td></tr>
+<tr id="L329"><td class="ln"><a href="#L329">329</a></td><td class="code">      6 * kernelSelfDirichlet K μ f_bar := <span class="lk">by</span></td></tr>
+<tr id="L330"><td class="ln"><a href="#L330">330</a></td><td class="code">    <span class="lk">have</span> h1 := mul_le_mul_of_nonneg_left (hvar_min.trans h32) hlam_nn</td></tr>
+<tr id="L331"><td class="ln"><a href="#L331">331</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L332"><td class="ln"><a href="#L332">332</a></td><td class="code">  <span class="lk">linarith</span></td></tr>
+<tr id="L333"><td class="ln"><a href="#L333">333</a></td><td class="code"> </td></tr>
+<tr id="L334"><td class="ln"><a href="#L334">334</a></td><td class="code"><span class="lc">/-! ## Section 3 — 3-Cell Sharpness Witness for the Factor-`4` Cross-to-Self Dirichlet Bound -/</span></td></tr>
+<tr id="L335"><td class="ln"><a href="#L335">335</a></td><td class="code"><span class="lc">/-- **3-Cell Factor-`4` Cross-to-Self Dirichlet Sharpness Witness**:</span></td></tr>
+<tr id="L336"><td class="ln"><a href="#L336">336</a></td><td class="code"><span class="lc">On `Fin 3` with `π = ![1/4, 1/4, 1/2]`, `μ = ![1/8, 1/8, 3/4]`, symmetric nonnegative kernel `K`</span></td></tr>
+<tr id="L337"><td class="ln"><a href="#L337">337</a></td><td class="code"><span class="lc">linking cells `0` and `1`, and `f_bar = ![1, 0, 0]`, `InGoodCellCoverage π μ`, `∑ π = 1`, `∑ μ = 1`,</span></td></tr>
+<tr id="L338"><td class="ln"><a href="#L338">338</a></td><td class="code"><span class="lc">and `0 &lt; kernelSelfDirichlet K μ f_bar` all hold, while `kernelCrossDirichlet K μ π f_bar` achieves</span></td></tr>
+<tr id="L339"><td class="ln"><a href="#L339">339</a></td><td class="code"><span class="lc">exact factor `4 * kernelSelfDirichlet K μ f_bar &gt; 3 * kernelSelfDirichlet K μ f_bar`! -/</span></td></tr>
+<tr id="L340"><td class="ln"><a href="#L340">340</a></td><td class="code"><span class="lk">theorem</span> cell_cross_to_self_factor_four_sharpness_witness :</td></tr>
+<tr id="L341"><td class="ln"><a href="#L341">341</a></td><td class="code">    <span class="lk">let</span> π : Fin 3 → ℝ := ![1 / 4, 1 / 4, 1 / 2]</td></tr>
+<tr id="L342"><td class="ln"><a href="#L342">342</a></td><td class="code">    <span class="lk">let</span> μ : Fin 3 → ℝ := ![1 / 8, 1 / 8, 3 / 4]</td></tr>
+<tr id="L343"><td class="ln"><a href="#L343">343</a></td><td class="code">    <span class="lk">let</span> K : Fin 3 → Fin 3 → ℝ := <span class="lk">fun</span> a b =&gt; <span class="lk">if</span> (a = 0 ∧ b = 1) ∨ (a = 1 ∧ b = 0) <span class="lk">then</span> 1 <span class="lk">else</span> 0</td></tr>
+<tr id="L344"><td class="ln"><a href="#L344">344</a></td><td class="code">    <span class="lk">let</span> f_bar : Fin 3 → Fin 1 → ℝ := <span class="lk">fun</span> a _ =&gt; <span class="lk">if</span> a = 0 <span class="lk">then</span> 1 <span class="lk">else</span> 0</td></tr>
+<tr id="L345"><td class="ln"><a href="#L345">345</a></td><td class="code">    InGoodCellCoverage π μ ∧</td></tr>
+<tr id="L346"><td class="ln"><a href="#L346">346</a></td><td class="code">      (∀ a b : Fin 3, 0 ≤ K a b ∧ K a b = K b a) ∧</td></tr>
+<tr id="L347"><td class="ln"><a href="#L347">347</a></td><td class="code">      (∑ a : Fin 3, π a = 1) ∧</td></tr>
+<tr id="L348"><td class="ln"><a href="#L348">348</a></td><td class="code">      (∑ a : Fin 3, μ a = 1) ∧</td></tr>
+<tr id="L349"><td class="ln"><a href="#L349">349</a></td><td class="code">      0 &lt; kernelSelfDirichlet K μ f_bar ∧</td></tr>
+<tr id="L350"><td class="ln"><a href="#L350">350</a></td><td class="code">      kernelCrossDirichlet K μ π f_bar = 4 * kernelSelfDirichlet K μ f_bar ∧</td></tr>
+<tr id="L351"><td class="ln"><a href="#L351">351</a></td><td class="code">      kernelCrossDirichlet K μ π f_bar &gt; 3 * kernelSelfDirichlet K μ f_bar := <span class="lk">by</span></td></tr>
+<tr id="L352"><td class="ln"><a href="#L352">352</a></td><td class="code">  dsimp only</td></tr>
+<tr id="L353"><td class="ln"><a href="#L353">353</a></td><td class="code">  <span class="lk">refine</span> ⟨<span class="lk">fun</span> a =&gt; <span class="lk">by</span> fin_cases a &lt;;&gt; <span class="lk">norm_num</span>,</td></tr>
+<tr id="L354"><td class="ln"><a href="#L354">354</a></td><td class="code">    <span class="lk">fun</span> a b =&gt; <span class="lk">by</span> fin_cases a &lt;;&gt; fin_cases b &lt;;&gt; <span class="lk">norm_num</span>,</td></tr>
+<tr id="L355"><td class="ln"><a href="#L355">355</a></td><td class="code">    <span class="lk">by</span> <span class="lk">norm_num</span> [Fin.sum_univ_three],</td></tr>
+<tr id="L356"><td class="ln"><a href="#L356">356</a></td><td class="code">    <span class="lk">by</span> <span class="lk">norm_num</span> [Fin.sum_univ_three],</td></tr>
+<tr id="L357"><td class="ln"><a href="#L357">357</a></td><td class="code">    <span class="lk">by</span> <span class="lk">norm_num</span> [kernelSelfDirichlet, kernelCrossDirichlet, vecSq, Fin.sum_univ_three],</td></tr>
+<tr id="L358"><td class="ln"><a href="#L358">358</a></td><td class="code">    <span class="lk">by</span> <span class="lk">norm_num</span> [kernelSelfDirichlet, kernelCrossDirichlet, vecSq, Fin.sum_univ_three],</td></tr>
+<tr id="L359"><td class="ln"><a href="#L359">359</a></td><td class="code">    <span class="lk">by</span> <span class="lk">norm_num</span> [kernelSelfDirichlet, kernelCrossDirichlet, vecSq, Fin.sum_univ_three]⟩</td></tr>
+<tr id="L360"><td class="ln"><a href="#L360">360</a></td><td class="code"> </td></tr>
+<tr id="L361"><td class="ln"><a href="#L361">361</a></td><td class="code"><span class="lc">/-! ## Section 4 — End-to-End Weight-Product-Free Population &amp; Unseen Test Risk of Stopped Predictors -/</span></td></tr>
+<tr id="L362"><td class="ln"><a href="#L362">362</a></td><td class="code"><span class="lc">/-- Pushforward cell distribution `π_cell(a) = ∑_{cellOf x = a} π_X(x)` of `π_X : X → ℝ`. -/</span></td></tr>
+<tr id="L363"><td class="ln"><a href="#L363">363</a></td><td class="code"><span class="lk">def</span> pushCellDist {X A_cell : Type*} [Fintype X] [DecidableEq A_cell]</td></tr>
+<tr id="L364"><td class="ln"><a href="#L364">364</a></td><td class="code">    (cellOf : X → A_cell) (π_X : X → ℝ) (a : A_cell) : ℝ :=</td></tr>
+<tr id="L365"><td class="ln"><a href="#L365">365</a></td><td class="code">  ∑ x ∈ Finset.univ.filter (<span class="lk">fun</span> x : X =&gt; cellOf x = a), π_X x</td></tr>
+<tr id="L366"><td class="ln"><a href="#L366">366</a></td><td class="code"> </td></tr>
+<tr id="L367"><td class="ln"><a href="#L367">367</a></td><td class="code"><span class="lk">lemma</span> pushCellDist_sum {X A_cell : Type*} [Fintype X] [Fintype A_cell] [DecidableEq A_cell]</td></tr>
+<tr id="L368"><td class="ln"><a href="#L368">368</a></td><td class="code">    (cellOf : X → A_cell) (π_X : X → ℝ) :</td></tr>
+<tr id="L369"><td class="ln"><a href="#L369">369</a></td><td class="code">    ∑ a : A_cell, pushCellDist cellOf π_X a = ∑ x : X, π_X x := <span class="lk">by</span></td></tr>
+<tr id="L370"><td class="ln"><a href="#L370">370</a></td><td class="code">  unfold pushCellDist</td></tr>
+<tr id="L371"><td class="ln"><a href="#L371">371</a></td><td class="code">  <span class="lk">simpa</span> using (Finset.sum_fiberwise_of_maps_to (<span class="lk">fun</span> x _ =&gt; Finset.mem_univ (cellOf x)) π_X)</td></tr>
+<tr id="L372"><td class="ln"><a href="#L372">372</a></td><td class="code"> </td></tr>
+<tr id="L373"><td class="ln"><a href="#L373">373</a></td><td class="code"><span class="lk">lemma</span> strictMargin_transfer_of_l2 {C : Type*} [Fintype C] [DecidableEq C]</td></tr>
+<tr id="L374"><td class="ln"><a href="#L374">374</a></td><td class="code">    (z z&#x27; : C → ℝ) (y : C) {γ_test Δ : ℝ} (hΔ : 0 ≤ Δ)</td></tr>
+<tr id="L375"><td class="ln"><a href="#L375">375</a></td><td class="code">    (hbd : 2 * vecSq (z&#x27; - z) ≤ Δ ^ 2)</td></tr>
+<tr id="L376"><td class="ln"><a href="#L376">376</a></td><td class="code">    (hs : HasStrictClassMargin z y (γ_test + Δ)) :</td></tr>
+<tr id="L377"><td class="ln"><a href="#L377">377</a></td><td class="code">    HasStrictClassMargin z&#x27; y γ_test := <span class="lk">by</span></td></tr>
+<tr id="L378"><td class="ln"><a href="#L378">378</a></td><td class="code">  <span class="lk">let</span> S : Finset C := Finset.univ.erase y</td></tr>
+<tr id="L379"><td class="ln"><a href="#L379">379</a></td><td class="code">  by_cases hSne : S.Nonempty</td></tr>
+<tr id="L380"><td class="ln"><a href="#L380">380</a></td><td class="code">  · <span class="lk">let</span> img : Finset ℝ := S.image (<span class="lk">fun</span> c =&gt; z y - z c)</td></tr>
+<tr id="L381"><td class="ln"><a href="#L381">381</a></td><td class="code">    <span class="lk">let</span> γ₀ : ℝ := img.min&#x27; (hSne.image _)</td></tr>
+<tr id="L382"><td class="ln"><a href="#L382">382</a></td><td class="code">    <span class="lk">obtain</span> ⟨c₀, hc₀, hc₀_eq⟩ := Finset.mem_image.mp (Finset.min&#x27;_mem img (hSne.image _))</td></tr>
+<tr id="L383"><td class="ln"><a href="#L383">383</a></td><td class="code">    <span class="lk">have</span> hγ₀_gt : γ_test + Δ &lt; γ₀ := <span class="lk">by</span> dsimp [γ₀]; <span class="lk">rw</span> [← hc₀_eq]; <span class="lk">exact</span> hs c₀ (Finset.ne_of_mem_erase hc₀)</td></tr>
+<tr id="L384"><td class="ln"><a href="#L384">384</a></td><td class="code">    <span class="lk">have</span> hM : HasClassMargin z y γ₀ := <span class="lk">fun</span> c hcy =&gt;</td></tr>
+<tr id="L385"><td class="ln"><a href="#L385">385</a></td><td class="code">      Finset.min&#x27;_le img _ (Finset.mem_image_of_mem _ (Finset.mem_erase.mpr ⟨hcy, Finset.mem_univ c⟩))</td></tr>
+<tr id="L386"><td class="ln"><a href="#L386">386</a></td><td class="code">    <span class="lk">have</span> hM&#x27; := (l2_logit_perturbation_sqrt_two_margin_transfer z z&#x27; y).1 hΔ hM hbd</td></tr>
+<tr id="L387"><td class="ln"><a href="#L387">387</a></td><td class="code">    <span class="lk">exact</span> <span class="lk">fun</span> c hcy =&gt; lt_of_lt_of_le (<span class="lk">by</span> <span class="lk">linarith</span>) (hM&#x27; c hcy)</td></tr>
+<tr id="L388"><td class="ln"><a href="#L388">388</a></td><td class="code">  · <span class="lk">intro</span> c hcy</td></tr>
+<tr id="L389"><td class="ln"><a href="#L389">389</a></td><td class="code">    <span class="lk">exact</span> (hSne ⟨c, Finset.mem_erase.mpr ⟨hcy, Finset.mem_univ c⟩⟩).elim</td></tr>
+<tr id="L390"><td class="ln"><a href="#L390">390</a></td><td class="code"> </td></tr>
+<tr id="L391"><td class="ln"><a href="#L391">391</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L392"><td class="ln"><a href="#L392">392</a></td><td class="code"><span class="lk">end</span> Paper.Library.TrajectoryDischarge.StoppedPredictorPopulationRisk</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

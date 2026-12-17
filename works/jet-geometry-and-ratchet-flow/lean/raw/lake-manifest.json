@@ -1,6 +1,6 @@
 {
  "version": "1.3.0",
- "packagesDir": "/Users/takuo-h/.local/share/orbit/store/258e547bdcfef2775051ba1d1a21e0f2ae0440700139edbde902e4afe2980d0d/.lake/packages",
+ "packagesDir": ".lake/packages",
  "packages": [
   {
    "url": "https://github.com/leanprover-community/mathlib4",

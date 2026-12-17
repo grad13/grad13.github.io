@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BilateralConesCurvature.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">215 Lean files (214 modules + root) &middot; 48,411 lines &middot; 2,568 kernel declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BilateralConesCurvature.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (280)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__FiniteTimeStageTransition.lean.html">Paper/Chapters/Ch02_JetAlgebra/FiniteTimeStageTransition.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__HalfAdderStageRatchet.lean.html">Paper/Chapters/Ch02_JetAlgebra/HalfAdderStageRatchet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__SecondOrderFaaDiBruno.lean.html">Paper/Chapters/Ch02_JetAlgebra/SecondOrderFaaDiBruno.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__IntrinsicFiltration.lean.html">Paper/Chapters/Ch03_SingularFiltration/IntrinsicFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__PitchforkNormalForm.lean.html">Paper/Chapters/Ch03_SingularFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__MetricBirthStabilization.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/MetricBirthStabilization.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__MultidimRankBirth.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/MultidimRankBirth.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__ThirdJetCascadeFaaDiBruno.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/ThirdJetCascadeFaaDiBruno.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__DiscreteUpgrades.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__InfoGeoPullback.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/InfoGeoPullback.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__SingularDualConnections.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/SingularDualConnections.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__DualPlancherelSelection.lean.html">Paper/Chapters/Ch06_DualPlancherel/DualPlancherelSelection.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__LittlewoodPaleyFrame.lean.html">Paper/Chapters/Ch06_DualPlancherel/LittlewoodPaleyFrame.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__ReluObliqueCurvatureLeak.lean.html">Paper/Chapters/Ch07_MotherWavelets/ReluObliqueCurvatureLeak.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__ReluWaveletsDirichletH1.lean.html">Paper/Chapters/Ch07_MotherWavelets/ReluWaveletsDirichletH1.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__SymmetricVanishingQuartic.lean.html">Paper/Chapters/Ch07_MotherWavelets/SymmetricVanishingQuartic.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__TanhObliqueDichotomy.lean.html">Paper/Chapters/Ch07_MotherWavelets/TanhObliqueDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__TanhSecondJetWavelet.lean.html">Paper/Chapters/Ch07_MotherWavelets/TanhSecondJetWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__BernsteinDirichletGate.lean.html">Paper/Chapters/Ch08_Uncertainty/BernsteinDirichletGate.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__DipoleSaturationWitness.lean.html">Paper/Chapters/Ch08_Uncertainty/DipoleSaturationWitness.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__LipschitzSmoothUncertainty.lean.html">Paper/Chapters/Ch08_Uncertainty/LipschitzSmoothUncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__RedundantEnergyDilution.lean.html">Paper/Chapters/Ch08_Uncertainty/RedundantEnergyDilution.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__FaberSchauderInverse.lean.html">Paper/Chapters/Ch09_InverseAndPackets/FaberSchauderInverse.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__HighDimPacketReachability.lean.html">Paper/Chapters/Ch09_InverseAndPackets/HighDimPacketReachability.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__PeriodicArchitecturalElements.lean.html">Paper/Chapters/Ch09_InverseAndPackets/PeriodicArchitecturalElements.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__WingThresholdArrival.lean.html">Paper/Chapters/Ch09_InverseAndPackets/WingThresholdArrival.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__AugmentationPowerLawScaling.lean.html">Paper/Chapters/Ch10_DataAndScaling/AugmentationPowerLawScaling.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__FourLeafBundlingWitness.lean.html">Paper/Chapters/Ch10_DataAndScaling/FourLeafBundlingWitness.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__TreeDAGSpectralCollapse.lean.html">Paper/Chapters/Ch10_DataAndScaling/TreeDAGSpectralCollapse.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__FlatMinimaGaugeCarry.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/FlatMinimaGaugeCarry.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__FourQuadrantFilterLaw.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/FourQuadrantFilterLaw.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__KurtosisFiberFreezing.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/KurtosisFiberFreezing.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__RandomLabelDichotomy.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/RandomLabelDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__SpectrogramStaircaseDichotomy.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/SpectrogramStaircaseDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__CrossHessianHinge.lean.html">Paper/Chapters/Ch12_HingeAndDepth/CrossHessianHinge.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__DepthThreeSpatialGating.lean.html">Paper/Chapters/Ch12_HingeAndDepth/DepthThreeSpatialGating.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__OrbitEquivarianceNoGo.lean.html">Paper/Chapters/Ch12_HingeAndDepth/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__AffineEulerBiasCentering.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/AffineEulerBiasCentering.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__InterfaceMeanVarianceCascade.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/InterfaceMeanVarianceCascade.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__MarginLockStepGramParity.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/MarginLockStepGramParity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__BottomUpFAPeelingCascade.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/BottomUpFAPeelingCascade.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__DepthCeilingFATransition.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/DepthCeilingFATransition.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__DualHyperbolicBoost.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/DualHyperbolicBoost.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__MultilayerSensitivityRatio.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/MultilayerSensitivityRatio.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__BilateralConesCurvature.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BilateralConesCurvature.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__BulkOutlierDeepClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BulkOutlierDeepClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__DiscreteADMRaychaudhuri.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/DiscreteADMRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__GrassmannianMatrixAMGM.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/GrassmannianMatrixAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__NonlinearitySelfBoost.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/NonlinearitySelfBoost.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__ShearFreeRatchetCocycle.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/ShearFreeRatchetCocycle.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__BareMultilayerBootstrapClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/BareMultilayerBootstrapClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__BareRandomInitArrivalClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/BareRandomInitArrivalClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__OverlappingTwoLayerArrivalClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/OverlappingTwoLayerArrivalClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__SimultaneousXORNonNTKEscapeClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/SimultaneousXORNonNTKEscapeClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__BaseSimplicityLaplacianVariance.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/BaseSimplicityLaplacianVariance.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__BregmanValleyGeneralization.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/BregmanValleyGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__TwoPhaseRatchetValleyExclusivity.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/TwoPhaseRatchetValleyExclusivity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__WaveletSelfAlignmentClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/WaveletSelfAlignmentClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BatchNormGaugePinning.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BatchNormScheduleFreeArrival.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BatchNormScheduleFreeArrival.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BilinearAttentionHolonomy.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BilinearAttentionHolonomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__MomentumAdamPermeability.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/MomentumAdamPermeability.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__NormalizationAttentionRatchet.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/NormalizationAttentionRatchet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__ResidualChannelPreservation.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/ResidualChannelPreservation.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__ContagionOfInfinity.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/ContagionOfInfinity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__DiscreteContinuousSeparation.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/DiscreteContinuousSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__EmergentLimitPurged.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__StructuralResolutions.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M1_HingePrimitives.lean.html">Paper/Definition/ModelAxioms/M1_HingePrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M1_RedundantJetFiber.lean.html">Paper/Definition/ModelAxioms/M1_RedundantJetFiber.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M2_OrderKJetMotherWavelet.lean.html">Paper/Definition/ModelAxioms/M2_OrderKJetMotherWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T1_DataLaplacian.lean.html">Paper/Definition/TrainingAxioms/T1_DataLaplacian.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T2_BregmanMarginLoss.lean.html">Paper/Definition/TrainingAxioms/T2_BregmanMarginLoss.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T2_CrossEntropyLosses.lean.html">Paper/Definition/TrainingAxioms/T2_CrossEntropyLosses.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__BareRandomModel.lean.html">Paper/Definition/VanillaModels/BareRandomModel.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__TwoLayerM2Model.lean.html">Paper/Definition/VanillaModels/TwoLayerM2Model.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__VanillaModel.lean.html">Paper/Definition/VanillaModels/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__AntiLazyBoost.lean.html">Paper/Library/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__GaussNewtonResidualContraction.lean.html">Paper/Library/AntiLazy/GaussNewtonResidualContraction.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__RatchetMetric.lean.html">Paper/Library/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__RatchetMetricContraction.lean.html">Paper/Library/AntiLazy/RatchetMetricContraction.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/Library/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__WaveletNonlinearityDefect.lean.html">Paper/Library/AntiLazy/WaveletNonlinearityDefect.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__BareMultilayerBootstrap.lean.html">Paper/Library/AutonomousM2SGD/BareMultilayerBootstrap.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__BottomUpFAPeelingCascade.lean.html">Paper/Library/AutonomousM2SGD/BottomUpFAPeelingCascade.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__LazyNTKParityFreeze.lean.html">Paper/Library/AutonomousM2SGD/LazyNTKParityFreeze.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__OverlappingTwoLayerArrival.lean.html">Paper/Library/AutonomousM2SGD/OverlappingTwoLayerArrival.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__SimultaneousXORNonNTKEscape.lean.html">Paper/Library/AutonomousM2SGD/SimultaneousXORNonNTKEscape.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__XORSimultaneousStep.lean.html">Paper/Library/AutonomousM2SGD/XORSimultaneousStep.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__BareMultilayerTrajectoryClosure.lean.html">Paper/Library/BareRandomInit/BareMultilayerTrajectoryClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__BottomUpFAPeeling.lean.html">Paper/Library/BareRandomInit/BottomUpFAPeeling.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__QuadrantHealing.lean.html">Paper/Library/BareRandomInit/Closure/QuadrantHealing.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__RandomEnsembleUnion.lean.html">Paper/Library/BareRandomInit/Closure/RandomEnsembleUnion.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__EpsilonNetQuantization.lean.html">Paper/Library/BareRandomInit/Core/EpsilonNetQuantization.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__KhintchineConeHit.lean.html">Paper/Library/BareRandomInit/Core/KhintchineConeHit.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__LargeStepCatapult.lean.html">Paper/Library/BareRandomInit/Core/LargeStepCatapult.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__UniformFiniteProb.lean.html">Paper/Library/BareRandomInit/Core/UniformFiniteProb.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__KhintchineConeGram.lean.html">Paper/Library/BareRandomInit/KhintchineConeGram.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__LargeStepCatapultShear.lean.html">Paper/Library/BareRandomInit/LargeStepCatapultShear.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__RandomJetFrame.lean.html">Paper/Library/BareRandomInit/RandomJetFrame.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__SquareOperatorNorm.lean.html">Paper/Library/BareRandomInit/SquareOperatorNorm.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareLowRankRMS.lean.html">Paper/Library/BareRandomInit/Trajectory/BareLowRankRMS.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingFreeze.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingFreeze.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingState.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingState.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingTriggers.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingTriggers.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareRandomModel.lean.html">Paper/Library/BareRandomInit/Trajectory/BareRandomModel.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareStepCoordinates.lean.html">Paper/Library/BareRandomInit/Trajectory/BareStepCoordinates.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BareParamCoords.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BareParamCoords.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BarePeelingLayerBounds.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BarePeelingLayerBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BareStepBuildParam.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BareStepBuildParam.lean</a></li>
+          <li><a href="../pages/Paper__Library__Common__LinearAlgebra.lean.html">Paper/Library/Common/LinearAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/Library/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/Library/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/Library/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/Library/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__SecantBregmanRidge.lean.html">Paper/Library/DeepClosure/SecantBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__ArchitecturalJetDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/ArchitecturalJetDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__FaberSchauderDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/FaberSchauderDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__HighDimPacketDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/HighDimPacketDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__PyramidOverlapIntegrals.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/PyramidOverlapIntegrals.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__TreeDAGFiltration.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/TreeDAGFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__DataShellResolution.lean.html">Paper/Library/HarmonicFrames/Plancherel/DataShellResolution.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__DualBandCells.lean.html">Paper/Library/HarmonicFrames/Plancherel/DualBandCells.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__ActivationLipschitzTaylor.lean.html">Paper/Library/HarmonicFrames/Uncertainty/ActivationLipschitzTaylor.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__TensionSplitBounds.lean.html">Paper/Library/HarmonicFrames/Uncertainty/TensionSplitBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__ObliqueMomentCalculus.lean.html">Paper/Library/HarmonicFrames/Wavelets/ObliqueMomentCalculus.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__ReluHaarWavelets.lean.html">Paper/Library/HarmonicFrames/Wavelets/ReluHaarWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__SecondJetTaylor.lean.html">Paper/Library/HarmonicFrames/Wavelets/SecondJetTaylor.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__TanhCalculusBounds.lean.html">Paper/Library/HarmonicFrames/Wavelets/TanhCalculusBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__DepthNecessity.lean.html">Paper/Library/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/Library/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__HingePoincare.lean.html">Paper/Library/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/Library/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/Library/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__DiscreteDifferences.lean.html">Paper/Library/JetAlgebra/DiscreteDifferences.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__Jet2Monoid.lean.html">Paper/Library/JetAlgebra/Jet2Monoid.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__Jet3Monoid.lean.html">Paper/Library/JetAlgebra/Jet3Monoid.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__MetricCurves.lean.html">Paper/Library/JetAlgebra/MetricCurves.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__TransportBounds.lean.html">Paper/Library/JetAlgebra/TransportBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__InfoGeo.lean.html">Paper/Library/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__PitchforkNormalForm.lean.html">Paper/Library/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__SingularFiltration.lean.html">Paper/Library/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__CoherentPrivateCurvatureCore.lean.html">Paper/Library/JetRelativity/Curvature/CoherentPrivateCurvatureCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__CoherentPrivateMetricSplit.lean.html">Paper/Library/JetRelativity/Curvature/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__DiscreteRicciWeyl.lean.html">Paper/Library/JetRelativity/Curvature/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__MemorizationEventHorizon.lean.html">Paper/Library/JetRelativity/Curvature/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__RicciWeylWitnesses.lean.html">Paper/Library/JetRelativity/Curvature/RicciWeylWitnesses.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__ADMBianchiPushforward.lean.html">Paper/Library/JetRelativity/Foliation/ADMBianchiPushforward.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteADMFoliation.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteRaychaudhuri.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteRiccatiTidal.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteRiccatiTidal.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__TrappedSurfaceHorizon.lean.html">Paper/Library/JetRelativity/Foliation/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__GateMismatchRatio.lean.html">Paper/Library/JetWaveletClosure/Core/GateMismatchRatio.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__GaussNewtonHarmonicDecay.lean.html">Paper/Library/JetWaveletClosure/Core/GaussNewtonHarmonicDecay.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__JetKFiniteDifference.lean.html">Paper/Library/JetWaveletClosure/Core/JetKFiniteDifference.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__HorizonFreeDeepClosure.lean.html">Paper/Library/JetWaveletClosure/HorizonFreeDeepClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__OrderKMotherWavelet.lean.html">Paper/Library/JetWaveletClosure/OrderKMotherWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__RandomLabelDichotomy.lean.html">Paper/Library/JetWaveletClosure/RandomLabelDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__TrunkDispersionRatio.lean.html">Paper/Library/JetWaveletClosure/TrunkDispersionRatio.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__ContinuumSeparationCore.lean.html">Paper/Library/LimitPurged/ContinuumSeparationCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__DiscreteLevyArea.lean.html">Paper/Library/LimitPurged/DiscreteLevyArea.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__FiniteDifferenceCore.lean.html">Paper/Library/LimitPurged/FiniteDifferenceCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__PolarityContagion.lean.html">Paper/Library/LimitPurged/PolarityContagion.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/Library/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MarginLockStep.lean.html">Paper/Library/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/Library/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/Library/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__RatioDischarge.lean.html">Paper/Library/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__CocycleRankHandoff.lean.html">Paper/Library/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__GeneralDimCocycle.lean.html">Paper/Library/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__LorentzBoostBalance.lean.html">Paper/Library/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/Library/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__MatrixTraceDetAMGM.lean.html">Paper/Library/RatchetFlow/Spectral/MatrixTraceDetAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__RankBirthCholesky.lean.html">Paper/Library/RatchetFlow/Spectral/RankBirthCholesky.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__RelLowerSpectrum.lean.html">Paper/Library/RatchetFlow/Spectral/RelLowerSpectrum.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__WaveletKurtosisPinching.lean.html">Paper/Library/RatchetFlow/WaveletKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__MomentumFilterCore.lean.html">Paper/Library/RedundantEnergy/MomentumFilterCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__RedundantEnergyCore.lean.html">Paper/Library/RedundantEnergy/RedundantEnergyCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__ActiveLaplacianSchurCoercivity.lean.html">Paper/Library/SelfAlignmentClosure/ActiveLaplacianSchurCoercivity.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__GrassmannCapacityBarriers.lean.html">Paper/Library/SelfAlignmentClosure/Core/GrassmannCapacityBarriers.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__SchurComplementInvariance.lean.html">Paper/Library/SelfAlignmentClosure/Core/SchurComplementInvariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__CoupledOptimizerSelfAlignment.lean.html">Paper/Library/SelfAlignmentClosure/CoupledOptimizerSelfAlignment.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__RMSNormWaveletSpikeImmunity.lean.html">Paper/Library/SelfAlignmentClosure/RMSNormWaveletSpikeImmunity.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__WaveletAbsorbedRatchetClosure.lean.html">Paper/Library/SelfAlignmentClosure/WaveletAbsorbedRatchetClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__BandFilterPrimitives.lean.html">Paper/Library/SpectralFilter/BandFilterPrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__FinitePoolStopband.lean.html">Paper/Library/SpectralFilter/FinitePoolStopband.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__FlatMinimaPrimitives.lean.html">Paper/Library/SpectralFilter/FlatMinimaPrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__SpectrogramGrid.lean.html">Paper/Library/SpectralFilter/SpectrogramGrid.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__AffineBiasedReLUEuler.lean.html">Paper/Library/StructuralGenerality/AffineBiasedReLUEuler.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__BregmanMarginSelfRegulatingLoss.lean.html">Paper/Library/StructuralGenerality/BregmanMarginSelfRegulatingLoss.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__CompositionalL1MarginTransfer.lean.html">Paper/Library/StructuralGenerality/Core/CompositionalL1MarginTransfer.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__PopulationValleyRisk.lean.html">Paper/Library/StructuralGenerality/Core/PopulationValleyRisk.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__CoupledQKAttentionAlignment.lean.html">Paper/Library/StructuralGenerality/CoupledQKAttentionAlignment.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__CoupledQKHolonomyCore.lean.html">Paper/Library/StructuralGenerality/CoupledQKHolonomyCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__KurtosisFiberFreezingThreshold.lean.html">Paper/Library/StructuralGenerality/KurtosisFiberFreezingThreshold.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__NetFreeValleyTestGeneralization.lean.html">Paper/Library/StructuralGenerality/NetFreeValleyTestGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__AntiMonopolyValleyIFF.lean.html">Paper/Library/TrajectoryDischarge/AntiMonopolyValleyIFF.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__BatchNormScheduleFreeArrival.lean.html">Paper/Library/TrajectoryDischarge/BatchNormScheduleFreeArrival.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__BorelSpikeActiveClosure.lean.html">Paper/Library/TrajectoryDischarge/BorelSpikeActiveClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__BorelActiveOracleClosure.lean.html">Paper/Library/TrajectoryDischarge/Core/BorelActiveOracleClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__KernelDirichletIdentities.lean.html">Paper/Library/TrajectoryDischarge/Core/KernelDirichletIdentities.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__SingleNeuronSelfQuenching.lean.html">Paper/Library/TrajectoryDischarge/Core/SingleNeuronSelfQuenching.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__DensityValleyGeneralization.lean.html">Paper/Library/TrajectoryDischarge/DensityValleyGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__StoppedPredictorPopulationRisk.lean.html">Paper/Library/TrajectoryDischarge/StoppedPredictorPopulationRisk.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__TrunkDispersionDischarge.lean.html">Paper/Library/TrajectoryDischarge/TrunkDispersionDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__WingThresholdTrapping.lean.html">Paper/Library/TrajectoryDischarge/WingThresholdTrapping.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__ContextDirichletEquilibrium.lean.html">Paper/Library/UnifiedClosure/Core/ContextDirichletEquilibrium.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__LogitSpaceCELossBounds.lean.html">Paper/Library/UnifiedClosure/Core/LogitSpaceCELossBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__PowersetCardVariance.lean.html">Paper/Library/UnifiedClosure/Core/PowersetCardVariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__FrequencyLaplacianSelfRegulation.lean.html">Paper/Library/UnifiedClosure/FrequencyLaplacianSelfRegulation.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__JetBaseSimplicityClosure.lean.html">Paper/Library/UnifiedClosure/JetBaseSimplicityClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__MildEtaZeroTubeDischarge.lean.html">Paper/Library/UnifiedClosure/MildEtaZeroTubeDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__MiniBatchLaplacianVariance.lean.html">Paper/Library/UnifiedClosure/MiniBatchLaplacianVariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__TwoPhaseJetRatchetClosure.lean.html">Paper/Library/UnifiedClosure/TwoPhaseJetRatchetClosure.lean</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__README.md.html">Paper/Chapters/Ch02_JetAlgebra/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__README.md.html">Paper/Chapters/Ch03_SingularFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__README.md.html">Paper/Chapters/Ch04_ThirdJetCascades/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__README.md.html">Paper/Chapters/Ch05_InfoGeoDuality/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__README.md.html">Paper/Chapters/Ch06_DualPlancherel/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__README.md.html">Paper/Chapters/Ch07_MotherWavelets/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__README.md.html">Paper/Chapters/Ch08_Uncertainty/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__README.md.html">Paper/Chapters/Ch09_InverseAndPackets/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__README.md.html">Paper/Chapters/Ch10_DataAndScaling/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__README.md.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__README.md.html">Paper/Chapters/Ch12_HingeAndDepth/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__README.md.html">Paper/Chapters/Ch15_DepthModelsOptimizers/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__README.md.html">Paper/Chapters/Ch17_LimitPurgedCalculus/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__README.md.html">Paper/Definition/ModelAxioms/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__README.md.html">Paper/Definition/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__README.md.html">Paper/Definition/TrainingAxioms/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__README.md.html">Paper/Definition/VanillaModels/README.md</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__README.md.html">Paper/Library/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__README.md.html">Paper/Library/AutonomousM2SGD/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__README.md.html">Paper/Library/BareRandomInit/Closure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__README.md.html">Paper/Library/BareRandomInit/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__README.md.html">Paper/Library/BareRandomInit/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__README.md.html">Paper/Library/BareRandomInit/Trajectory/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__README.md.html">Paper/Library/BareRandomInit/Trajectory/README.md</a></li>
+          <li><a href="../pages/Paper__Library__Common__README.md.html">Paper/Library/Common/README.md</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__README.md.html">Paper/Library/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__README.md.html">Paper/Library/HarmonicFrames/PacketsAndDAG/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__README.md.html">Paper/Library/HarmonicFrames/Plancherel/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__README.md.html">Paper/Library/HarmonicFrames/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__README.md.html">Paper/Library/HarmonicFrames/Uncertainty/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__README.md.html">Paper/Library/HarmonicFrames/Wavelets/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__README.md.html">Paper/Library/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__README.md.html">Paper/Library/JetAlgebra/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__README.md.html">Paper/Library/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__README.md.html">Paper/Library/JetRelativity/Curvature/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__README.md.html">Paper/Library/JetRelativity/Foliation/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__README.md.html">Paper/Library/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__README.md.html">Paper/Library/JetWaveletClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__README.md.html">Paper/Library/JetWaveletClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__README.md.html">Paper/Library/LimitPurged/README.md</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__README.md.html">Paper/Library/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__Library__README.md.html">Paper/Library/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__README.md.html">Paper/Library/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__README.md.html">Paper/Library/RatchetFlow/Spectral/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__README.md.html">Paper/Library/RedundantEnergy/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__README.md.html">Paper/Library/SelfAlignmentClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__README.md.html">Paper/Library/SelfAlignmentClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__README.md.html">Paper/Library/SpectralFilter/README.md</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__README.md.html">Paper/Library/StructuralGenerality/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__README.md.html">Paper/Library/StructuralGenerality/README.md</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__README.md.html">Paper/Library/TrajectoryDischarge/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__README.md.html">Paper/Library/TrajectoryDischarge/README.md</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__README.md.html">Paper/Library/UnifiedClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__README.md.html">Paper/Library/UnifiedClosure/README.md</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BilateralConesCurvature.lean</span>
+          <div class="code-meta">
+            <span>255 lines</span>
+            <span>3 decls</span>
+            <a href="../raw/Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BilateralConesCurvature.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code"><span class="lk">module</span></td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Paper.Library.JetRelativity.Curvature.MemorizationEventHorizon</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Paper.Library.JetRelativity.Curvature.DiscreteRicciWeyl</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Paper.Library.JetRelativity.Curvature.CoherentPrivateMetricSplit</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Mathlib.Analysis.Matrix.PosDef</td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"> </td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"><span class="lc"># Chapter 14 Part 1 — Coherent Generalization Cone, Ricci–Weyl Pythagoras &amp; 5-Way Metric Split</span></td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code"><span class="lc"> </span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"><span class="lc">Assembles the Sec 14.5 generalization-cone and curvature-decomposition monograph theorems from</span></td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lc">`Paper.Library.JetRelativity.Curvature`:</span></td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"><span class="lc">- `coherent_generalization_cone_vs_memorization_horizon`</span></td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code"><span class="lc">- `ricci_weyl_orthogonal_pythagoras`</span></td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"><span class="lc">- `blockSymMat_five_way_orthogonal_pythagoras`</span></td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lk">namespace</span> Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.BilateralConesCurvature</td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"> </td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lk">open</span> Matrix</td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">open</span> <span class="lk">scoped</span> BigOperators Matrix</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code"> </td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code">@[expose] <span class="lk">public</span> <span class="lk">section</span></td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">section</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code">set_option autoImplicit false</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code"> </td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"><span class="lk">section</span> Cone</td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lk">open</span> Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet</td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">open</span> Paper.Library.JetRelativity.Curvature.MemorizationEventHorizon</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code"> </td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"><span class="lc">/-- **Thm L4 (`S3-GR-1` fixed)**: Coherent Generalization Interior vs. Tight Denominator-`C`</span></td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">Memorization Event Horizon. -/</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">theorem</span> coherent_generalization_cone_vs_memorization_horizon</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">    (C : ℕ) (hC : 2 ≤ C)</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">    (C_clean P_priv M_cl r_cl r_priv θ_clean θ_priv θ_priv_low : ℕ → ℝ)</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code">    {η w_cl ρ_noise K_cl_max K_priv_min r_priv_min γ_mem δ_gap θ_max τ_mem : ℝ}</td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code">    (hη : 0 &lt; η) (hw : 0 &lt; w_cl) (hρ : 0 &lt; ρ_noise)</td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code">    (hKcl : 0 &lt; K_cl_max) (hKpriv : 0 &lt; K_priv_min) (hrN : 0 &lt; r_priv_min)</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">    (hClean_decay : ∀ t, r_cl t ≤ Real.sqrt 2 * ((C - 1 : ℕ) : ℝ) * Real.exp (-M_cl t))</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">    (hPriv_floor : ∀ t, r_priv_min ≤ r_priv t)</td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">    (hClean_cap : ∀ t, θ_clean t ≤ K_cl_max * η * (w_cl / (C : ℝ)) * r_cl t)</td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">    (hPriv_low : ∀ t, K_priv_min * η * ρ_noise * r_priv t ≤ θ_priv_low t)</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">    (hθ_pos : ∀ t, 0 &lt; 1 + θ_clean t) (hθ_le : ∀ t, θ_clean t ≤ θ_max)</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">    (hP_nn : ∀ t, 0 ≤ P_priv t) (hC_pos : ∀ t, 0 &lt; C_clean t) :</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">    (∀ t₀ t₁ : ℕ, t₀ ≤ t₁ →</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">      (∀ t, t₀ ≤ t → t &lt; t₁ → 0 ≤ 1 + θ_priv t ∧ θ_priv t ≤ θ_clean t - δ_gap ∧</td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">        (1 + θ_clean t) * C_clean t ≤ C_clean (t + 1) ∧ P_priv (t + 1) ≤ (1 + θ_priv t) * P_priv t) →</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">      0 ≤ δ_gap →</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">      P_priv t₁ / C_clean t₁ ≤</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">        Real.exp (-((t₁ - t₀ : ℕ) : ℝ) * δ_gap / (1 + θ_max)) * (P_priv t₀ / C_clean t₀)) ∧</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    (∀ t : ℕ,</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">      Real.log (Real.sqrt 2 * ((C - 1 : ℕ) : ℝ) * K_cl_max * w_cl /</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">        ((C : ℝ) * K_priv_min * ρ_noise * r_priv_min)) &lt; M_cl t →</td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">      θ_clean t &lt; θ_priv_low t) ∧</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">    (∀ T_sat K : ℕ, 0 &lt; γ_mem → 0 &lt; P_priv T_sat → 0 &lt; τ_mem →</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">      (∀ t, T_sat ≤ t → t &lt; T_sat + K →</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">        C_clean (t + 1) ≤ (1 + θ_clean t) * C_clean t ∧</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">        (1 + θ_priv_low t) * P_priv t ≤ P_priv (t + 1) ∧</td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">        (1 + γ_mem) * (1 + θ_clean t) ≤ 1 + θ_priv_low t) →</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">      Real.log (τ_mem / (P_priv T_sat / C_clean T_sat)) / Real.log (1 + γ_mem) ≤ (K : ℝ) →</td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code">      τ_mem ≤ P_priv (T_sat + K) / C_clean (T_sat + K)) := <span class="lk">by</span></td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code">  <span class="lk">refine</span> ⟨?_, ?_, ?_⟩</td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code">  · <span class="lk">intro</span> t₀ t₁ ht01 hstep hδ</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    <span class="lk">have</span> hind : ∀ k : ℕ, t₀ + k ≤ t₁ → P_priv (t₀ + k) / C_clean (t₀ + k) ≤</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">        Real.exp (-(k : ℝ) * δ_gap / (1 + θ_max)) * (P_priv t₀ / C_clean t₀) := <span class="lk">fun</span> k hk =&gt; <span class="lk">by</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">      induction k <span class="lk">with</span></td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code">      | zero =&gt; <span class="lk">simp</span></td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code">      | succ k ih =&gt;</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">        <span class="lk">have</span> hlt := Nat.lt_of_lt_of_le (Nat.lt_succ_self _) hk</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">        <span class="lk">obtain</span> ⟨hpriv_nn, hgap, hC_step, hP_step⟩ := hstep (t₀ + k) (Nat.le_add_right t₀ k) hlt</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">        <span class="lk">have</span> hα := hθ_pos (t₀ + k)</td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">        <span class="lk">have</span> hratio : (1 + θ_priv (t₀ + k)) / (1 + θ_clean (t₀ + k)) ≤ Real.exp (-δ_gap / (1 + θ_max)) := <span class="lk">by</span></td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">          <span class="lk">have</span> h1 : (1 + θ_priv (t₀ + k)) / (1 + θ_clean (t₀ + k)) ≤ 1 - δ_gap / (1 + θ_clean (t₀ + k)) := <span class="lk">by</span></td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">            <span class="lk">rw</span> [div_le_iff₀ hα]; field_simp [hα.ne&#x27;]; <span class="lk">linarith</span></td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code">          <span class="lk">have</span> h2 : δ_gap / (1 + θ_max) ≤ δ_gap / (1 + θ_clean (t₀ + k)) :=</td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code">            div_le_div_of_nonneg_left hδ hα (<span class="lk">by</span> <span class="lk">linarith</span> [hθ_le (t₀ + k)])</td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code">          <span class="lk">have</span> h3 := Real.add_one_le_exp (-δ_gap / (1 + θ_max)); nth_rw 1 [neg_div] at h3; <span class="lk">linarith</span></td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">        <span class="lk">have</span> hdiv : P_priv (t₀ + k + 1) / C_clean (t₀ + k + 1) ≤</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">            ((1 + θ_priv (t₀ + k)) / (1 + θ_clean (t₀ + k))) * (P_priv (t₀ + k) / C_clean (t₀ + k)) := <span class="lk">by</span></td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">          <span class="lk">have</span> hle := div_le_div₀ (mul_nonneg hpriv_nn (hP_nn _)) hP_step (mul_pos hα (hC_pos _)) hC_step</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">          rwa [mul_div_mul_comm] at hle</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">        <span class="lk">calc</span> P_priv (t₀ + k + 1) / C_clean (t₀ + k + 1)</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">            ≤ Real.exp (-δ_gap / (1 + θ_max)) *</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">                (Real.exp (-(k : ℝ) * δ_gap / (1 + θ_max)) * (P_priv t₀ / C_clean t₀)) :=</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">              le_trans hdiv (mul_le_mul hratio (ih (Nat.le_of_lt hlt)) (div_nonneg (hP_nn _) (hC_pos _).le)</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">                (Real.exp_pos _).le)</td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">          _ = Real.exp (-((k + 1 : ℕ) : ℝ) * δ_gap / (1 + θ_max)) * (P_priv t₀ / C_clean t₀) := <span class="lk">by</span></td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">              <span class="lk">rw</span> [← mul_assoc, ← Real.exp_add]</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">              congr 2; push_cast; <span class="lk">ring</span></td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">    <span class="lk">have</span> hfin := hind (t₁ - t₀) (Nat.add_sub_of_le ht01).le; rwa [Nat.add_sub_of_le ht01] at hfin</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">  · <span class="lk">intro</span> t hM</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    <span class="lk">have</span> hCm1 : (0 : ℝ) &lt; ((C - 1 : ℕ) : ℝ) := Nat.cast_pos.mpr (Nat.sub_pos_of_lt hC)</td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">    <span class="lk">have</span> hCpos : (0 : ℝ) &lt; (C : ℝ) := <span class="lk">by</span> positivity</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">    <span class="lk">let</span> X : ℝ := Real.sqrt 2 * ((C - 1 : ℕ) : ℝ) * K_cl_max * w_cl /</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">      ((C : ℝ) * K_priv_min * ρ_noise * r_priv_min)</td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code">    <span class="lk">have</span> hX : 0 &lt; X := <span class="lk">by</span> positivity</td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code">    <span class="lk">have</span> hexp_lt : Real.exp (-M_cl t) &lt; X⁻¹ := <span class="lk">by</span></td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">      <span class="lk">calc</span> Real.exp (-M_cl t) &lt; Real.exp (-Real.log X) := Real.exp_lt_exp.mpr (<span class="lk">by</span> <span class="lk">linarith</span>)</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">        _ = X⁻¹ := <span class="lk">by</span> <span class="lk">rw</span> [Real.exp_neg, Real.exp_log hX]</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">    <span class="lk">have</span> hclean_lt : K_cl_max * η * (w_cl / (C : ℝ)) * r_cl t &lt; K_priv_min * η * ρ_noise * r_priv_min := <span class="lk">by</span></td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">      <span class="lk">have</span> hpre : 0 &lt; K_cl_max * η * (w_cl / (C : ℝ)) * (Real.sqrt 2 * ((C - 1 : ℕ) : ℝ)) := <span class="lk">by</span> positivity</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">      <span class="lk">calc</span> K_cl_max * η * (w_cl / (C : ℝ)) * r_cl t</td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">          ≤ (K_cl_max * η * (w_cl / (C : ℝ)) * (Real.sqrt 2 * ((C - 1 : ℕ) : ℝ))) * Real.exp (-M_cl t) := <span class="lk">by</span></td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">            <span class="lk">nlinarith</span> [hClean_decay t, <span class="lk">show</span> 0 ≤ K_cl_max * η * (w_cl / (C : ℝ)) <span class="lk">by</span> positivity]</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">        _ &lt; (K_cl_max * η * (w_cl / (C : ℝ)) * (Real.sqrt 2 * ((C - 1 : ℕ) : ℝ))) * X⁻¹ :=</td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">            mul_lt_mul_of_pos_left hexp_lt hpre</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">        _ = K_priv_min * η * ρ_noise * r_priv_min := <span class="lk">by</span></td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">            dsimp [X]; field_simp [hCpos.ne&#x27;, hCm1.ne&#x27;, hKcl.ne&#x27;, hw.ne&#x27;, hKpriv.ne&#x27;, hρ.ne&#x27;, hrN.ne&#x27;]</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">    <span class="lk">have</span> hpriv := le_trans (mul_le_mul_of_nonneg_left (hPriv_floor t) (<span class="lk">by</span> positivity)) (hPriv_low t)</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    <span class="lk">linarith</span> [hClean_cap t]</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">  · <span class="lk">intro</span> T_sat K hγ hP0 hτ hstep hK</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">    <span class="lk">have</span> hind : ∀ j : ℕ, j ≤ K → (1 + γ_mem) ^ j * (P_priv T_sat / C_clean T_sat) ≤</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">        P_priv (T_sat + j) / C_clean (T_sat + j) := <span class="lk">fun</span> j hj =&gt; <span class="lk">by</span></td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code">      induction j <span class="lk">with</span></td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code">      | zero =&gt; <span class="lk">simp</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code">      | succ j ih =&gt;</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">        <span class="lk">have</span> hlt := Nat.add_lt_add_left (Nat.lt_of_lt_of_le (Nat.lt_succ_self _) hj) T_sat</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">        <span class="lk">obtain</span> ⟨hC_step, hP_step, hγ_step⟩ := hstep (T_sat + j) (Nat.le_add_right T_sat j) hlt</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">        <span class="lk">have</span> hα := hθ_pos (T_sat + j)</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">        <span class="lk">have</span> hP_mul : (1 + γ_mem) * ((1 + θ_clean (T_sat + j)) * P_priv (T_sat + j)) ≤</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">            P_priv (T_sat + j + 1) := <span class="lk">by</span></td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">          <span class="lk">have</span> := mul_le_mul_of_nonneg_right hγ_step (hP_nn (T_sat + j)); <span class="lk">linarith</span></td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">        <span class="lk">have</span> hdiv : (1 + γ_mem) * (P_priv (T_sat + j) / C_clean (T_sat + j)) ≤</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">            P_priv (T_sat + j + 1) / C_clean (T_sat + j + 1) := <span class="lk">by</span></td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">          <span class="lk">have</span> hle := div_le_div₀ (hP_nn (T_sat + j + 1)) hP_mul (hC_pos (T_sat + j + 1)) hC_step</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">          <span class="lk">calc</span> (1 + γ_mem) * (P_priv (T_sat + j) / C_clean (T_sat + j))</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">              = (1 + γ_mem) * ((1 + θ_clean (T_sat + j)) * P_priv (T_sat + j)) /</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">                  ((1 + θ_clean (T_sat + j)) * C_clean (T_sat + j)) := <span class="lk">by</span></td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code">                field_simp [hα.ne&#x27;, (hC_pos (T_sat + j)).ne&#x27;]</td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code">            _ ≤ P_priv (T_sat + j + 1) / C_clean (T_sat + j + 1) := hle</td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code">        <span class="lk">calc</span> (1 + γ_mem) ^ (j + 1) * (P_priv T_sat / C_clean T_sat)</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">            = (1 + γ_mem) * ((1 + γ_mem) ^ j * (P_priv T_sat / C_clean T_sat)) := <span class="lk">by</span> <span class="lk">rw</span> [pow_succ&#x27;]; <span class="lk">ring</span></td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">          _ ≤ P_priv (T_sat + j + 1) / C_clean (T_sat + j + 1) :=</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">              le_trans (mul_le_mul_of_nonneg_left (ih (Nat.le_of_lt hj)) (<span class="lk">by</span> <span class="lk">linarith</span>)) hdiv</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">    <span class="lk">have</span> hr0 : 0 &lt; P_priv T_sat / C_clean T_sat := div_pos hP0 (hC_pos T_sat)</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">    <span class="lk">have</span> hlog_le : Real.log (τ_mem / (P_priv T_sat / C_clean T_sat)) ≤ Real.log ((1 + γ_mem) ^ K) := <span class="lk">by</span></td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">      <span class="lk">rw</span> [Real.log_pow]; <span class="lk">exact</span> (div_le_iff₀ (Real.log_pos (<span class="lk">by</span> <span class="lk">linarith</span>))).mp hK</td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">    <span class="lk">have</span> hexp_le := Real.exp_le_exp.mpr hlog_le</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">    <span class="lk">rw</span> [Real.exp_log (div_pos hτ hr0), Real.exp_log (pow_pos (<span class="lk">by</span> <span class="lk">linarith</span>) K)] at hexp_le</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">    <span class="lk">exact</span> le_trans ((div_le_iff₀ hr0).mp hexp_le) (hind K le_rfl)</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code"> </td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code"> </td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"><span class="lk">end</span> Cone</td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"> </td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"><span class="lk">section</span> RicciWeyl</td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lk">open</span> Paper.Library.JetRelativity.Curvature.DiscreteRicciWeyl</td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"> </td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code"><span class="lc">/-- **Thm 3**: Exact Orthogonal Ricci–Weyl Decomposition &amp; Frobenius Pythagoras (`n ≥ 3`). -/</span></td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code"><span class="lk">theorem</span> ricci_weyl_orthogonal_pythagoras {n : ℕ} (hn : 3 ≤ n) (R : AlgCurvTensor n) :</td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code">    (R.val = <span class="lk">fun</span> i j k l =&gt;</td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code">      (scalarPart R).val i j k l + (tracelessRicciPart R).val i j k l + (weylPart R).val i j k l) ∧</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">    (∀ j l, (ricci (weylPart R).toSym2Bivector).val j l = 0) ∧</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code">    bivFrobInner (scalarPart R).toSym2Bivector (tracelessRicciPart R).toSym2Bivector = 0 ∧</td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code">    bivFrobInner (scalarPart R).toSym2Bivector (weylPart R).toSym2Bivector = 0 ∧</td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code">    bivFrobInner (tracelessRicciPart R).toSym2Bivector (weylPart R).toSym2Bivector = 0 ∧</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">    bivFrobNormSq R.toSym2Bivector =</td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">      2 * (scalarCurv R.toSym2Bivector) ^ 2 / ((n : ℝ) * ((n : ℝ) - 1)) +</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">      4 * matFrobNormSq (tracelessMat (ricci R.toSym2Bivector)) / ((n : ℝ) - 2) +</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">      bivFrobNormSq (weylPart R).toSym2Bivector := <span class="lk">by</span></td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">  <span class="lk">have</span> hn_pos : 0 &lt; n := <span class="lk">by</span> <span class="lk">omega</span></td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">  <span class="lk">have</span> hnr : (3 : ℝ) ≤ (n : ℝ) := <span class="lk">by</span> exact_mod_cast hn</td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code">  <span class="lk">have</span> hn0 : (n : ℝ) ≠ 0 := <span class="lk">by</span> <span class="lk">linarith</span></td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code">  <span class="lk">have</span> hn1 : (n : ℝ) - 1 ≠ 0 := <span class="lk">by</span> <span class="lk">linarith</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code">  <span class="lk">have</span> hn2 : (n : ℝ) - 2 ≠ 0 := <span class="lk">by</span> <span class="lk">linarith</span></td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">  <span class="lk">let</span> s := scalarCurv R.toSym2Bivector; <span class="lk">let</span> Ric₀ := tracelessMat (ricci R.toSym2Bivector)</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">  <span class="lk">have</span> hdecomp : R.val = <span class="lk">fun</span> i j k l =&gt;</td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">      (scalarPart R).val i j k l + (tracelessRicciPart R).val i j k l + (weylPart R).val i j k l := <span class="lk">by</span></td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">    funext i j k l; dsimp [weylPart, subCurv]; <span class="lk">ring</span></td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">  <span class="lk">have</span> hRicW : ∀ j l, (ricci (weylPart R).toSym2Bivector).val j l = 0 := <span class="lk">by</span></td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">    <span class="lk">intro</span> j l; dsimp [weylPart, scalarPart, tracelessRicciPart]</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">    <span class="lk">rw</span> [ricci_sub, ricci_sub, ricci_smul, ricci_smul, ricci_kulkarni_id_right (SymMat.id n),</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">      ricci_kulkarni_id_right Ric₀, matTrace_id, matTrace_tracelessMat hn_pos]</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">    dsimp [Ric₀, tracelessMat, subSymMat, smulSymMat, scalarCurv]; field_simp; <span class="lk">ring</span></td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code">  <span class="lk">have</span> hRicI : ∀ j l, (ricci (kulkarniNomizu (SymMat.id n) (SymMat.id n)).toSym2Bivector).val j l =</td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code">      2 * ((n : ℝ) - 1) * (SymMat.id n).val j l := <span class="lk">fun</span> j l =&gt; <span class="lk">by</span></td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code">    <span class="lk">rw</span> [ricci_kulkarni_id_right, matTrace_id]; <span class="lk">ring</span></td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">  <span class="lk">have</span> hUZ : bivFrobInner (scalarPart R).toSym2Bivector (tracelessRicciPart R).toSym2Bivector = 0 := <span class="lk">by</span></td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    <span class="lk">rw</span> [bivFrobInner_comm]; dsimp [tracelessRicciPart, scalarPart]; <span class="lk">rw</span> [bivFrobInner_smul_kulkarni_id_left]</td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">    <span class="lk">have</span> htr : matFrobInner (ricci (smulCurv (s / (2 * (n : ℝ) * ((n : ℝ) - 1)))</td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">        (kulkarniNomizu (SymMat.id n) (SymMat.id n))).toSym2Bivector) Ric₀ = 0 := <span class="lk">by</span></td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">      dsimp [matFrobInner]; simp_rw [ricci_smul, hRicI, mul_assoc, ← Finset.mul_sum]</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">      <span class="lk">rw</span> [<span class="lk">show</span> (∑ i, ∑ j, (SymMat.id n).val i j * Ric₀.val i j) = matFrobInner (SymMat.id n) Ric₀ <span class="lk">from</span> rfl,</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">        matFrobInner_id_left, matTrace_tracelessMat hn_pos]; <span class="lk">ring</span></td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">    <span class="lk">rw</span> [htr, mul_zero]</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">  <span class="lk">have</span> hUW : bivFrobInner (scalarPart R).toSym2Bivector (weylPart R).toSym2Bivector = 0 := <span class="lk">by</span></td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">    dsimp [scalarPart]; <span class="lk">rw</span> [bivFrobInner_smul_kulkarni_id_left]; <span class="lk">simp</span> [matFrobInner, hRicW]</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  <span class="lk">have</span> hZW : bivFrobInner (tracelessRicciPart R).toSym2Bivector (weylPart R).toSym2Bivector = 0 := <span class="lk">by</span></td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">    dsimp [tracelessRicciPart]; <span class="lk">rw</span> [bivFrobInner_smul_kulkarni_id_left]; <span class="lk">simp</span> [matFrobInner, hRicW]</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">  <span class="lk">have</span> hnormU : bivFrobNormSq (scalarPart R).toSym2Bivector = 2 * s ^ 2 / ((n : ℝ) * ((n : ℝ) - 1)) := <span class="lk">by</span></td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">    dsimp [bivFrobNormSq, scalarPart]; <span class="lk">rw</span> [bivFrobInner_smul_kulkarni_id_left]</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">    <span class="lk">have</span> hric : matFrobInner (ricci (smulCurv (s / (2 * (n : ℝ) * ((n : ℝ) - 1)))</td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">        (kulkarniNomizu (SymMat.id n) (SymMat.id n))).toSym2Bivector) (SymMat.id n) = s := <span class="lk">by</span></td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">      <span class="lk">rw</span> [matFrobInner_id_right]; dsimp [matTrace]; simp_rw [ricci_smul, hRicI, ← Finset.mul_sum]</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">      change _ * (2 * ((n : ℝ) - 1) * matTrace (SymMat.id n)) = _; <span class="lk">rw</span> [matTrace_id]; field_simp</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">    <span class="lk">rw</span> [hric]; field_simp; <span class="lk">ring</span></td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">  <span class="lk">have</span> hnormZ : bivFrobNormSq (tracelessRicciPart R).toSym2Bivector = 4 * matFrobNormSq Ric₀ / ((n : ℝ) - 2) := <span class="lk">by</span></td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">    dsimp [bivFrobNormSq, tracelessRicciPart]; <span class="lk">rw</span> [bivFrobInner_smul_kulkarni_id_left]</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">    <span class="lk">have</span> hric : matFrobInner (ricci (smulCurv (1 / ((n : ℝ) - 2))</td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">        (kulkarniNomizu Ric₀ (SymMat.id n))).toSym2Bivector) Ric₀ = matFrobNormSq Ric₀ := <span class="lk">by</span></td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">      dsimp [matFrobInner, matFrobNormSq]</td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">      simp_rw [ricci_smul, ricci_kulkarni_id_right Ric₀]; <span class="lk">rw</span> [matTrace_tracelessMat hn_pos]</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">      <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; <span class="lk">by</span> field_simp; <span class="lk">ring</span></td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    <span class="lk">rw</span> [hric]; field_simp</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">  <span class="lk">have</span> hsplit : R = addCurv (addCurv (scalarPart R) (tracelessRicciPart R)) (weylPart R) := <span class="lk">by</span></td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">    <span class="lk">ext</span> i j k l; dsimp [addCurv, weylPart, subCurv]; <span class="lk">ring</span></td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">  <span class="lk">refine</span> ⟨hdecomp, hRicW, hUZ, hUW, hZW, ?_⟩</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">  conv_lhs =&gt; <span class="lk">rw</span> [hsplit]</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code">  <span class="lk">rw</span> [bivFrobNormSq_add, bivFrobInner_add_left, hUW, hZW, zero_add, bivFrobNormSq_add, hUZ, hnormU, hnormZ]; <span class="lk">ring</span></td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code"> </td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code"> </td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code"><span class="lk">end</span> RicciWeyl</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code"> </td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code"><span class="lk">section</span> FiveWaySplit</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code"><span class="lk">open</span> Paper.Library.JetRelativity.Curvature.CoherentPrivateMetricSplit</td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code"> </td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code"><span class="lc">/-- **Thm 8 (`S3-GR-4` upgraded)**: Genuine 5-Way Orthogonal Decomposition Inside `SymMat (r + p)` (`r, p ≥ 1`). -/</span></td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code"><span class="lk">theorem</span> blockSymMat_five_way_orthogonal_pythagoras {r p : ℕ} (hr : 0 &lt; r) (hp : 0 &lt; p)</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">    (Mcc : SymMat r) (Mpp : SymMat p) (Mcp : Fin p → Fin r → ℝ) :</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">    <span class="lk">let</span> M := blockSymMat Mcc Mpp Mcp; <span class="lk">let</span> totTr := matTrace Mcc + matTrace Mpp</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">    (∀ i j, M.val i j = (blockScalar Mcc Mpp).val i j + (blockGap Mcc Mpp).val i j +</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">      (blockHier Mcc (p := p)).val i j + (blockMix Mcp).val i j + (blockPriv0 (r := r) Mpp).val i j) ∧</td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">    matFrobNormSq M = totTr ^ 2 / ((r : ℝ) + p) +</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">      ((p : ℝ) * matTrace Mcc - (r : ℝ) * matTrace Mpp) ^ 2 / ((r : ℝ) * p * ((r : ℝ) + p)) +</td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      matFrobNormSq (tracelessMat Mcc) + 2 * (∑ a : Fin p, ∑ b : Fin r, Mcp a b ^ 2) +</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">      matFrobNormSq (tracelessMat Mpp) := <span class="lk">by</span></td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">  <span class="lk">have</span> hr0 : (r : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr hr.ne&#x27;</td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">  <span class="lk">have</span> hp0 : (p : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr hp.ne&#x27;</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">  <span class="lk">have</span> hrp0 : (r : ℝ) + (p : ℝ) ≠ 0 := <span class="lk">by</span> positivity</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">  <span class="lk">constructor</span></td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">  · <span class="lk">intro</span> i j</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">    <span class="lk">refine</span> Fin.addCases (<span class="lk">fun</span> i&#x27; =&gt; ?_) (<span class="lk">fun</span> i&#x27; =&gt; ?_) i &lt;;&gt;</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">    <span class="lk">refine</span> Fin.addCases (<span class="lk">fun</span> j&#x27; =&gt; ?_) (<span class="lk">fun</span> j&#x27; =&gt; ?_) j</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    all_goals</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code">      dsimp [blockSymMat, blockScalar, blockGap, blockHier, blockMix, blockPriv0, blockMat,</td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code">        smulSymMat, tracelessMat, subSymMat, zeroSymMat]</td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code">      <span class="lk">simp</span> only [Fin.addCases_left, Fin.addCases_right]</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">    · field_simp; <span class="lk">ring</span></td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">    · <span class="lk">simp</span></td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    · <span class="lk">simp</span></td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">    · field_simp; <span class="lk">ring</span></td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">  · <span class="lk">rw</span> [<span class="lk">show</span> matFrobNormSq (blockSymMat Mcc Mpp Mcp) =</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">        matFrobInner (blockSymMat Mcc Mpp Mcp) (blockSymMat Mcc Mpp Mcp) <span class="lk">from</span> rfl, matFrobInner_blockSymMat]</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    <span class="lk">have</span> hMcp : (∑ a : Fin p, ∑ b : Fin r, Mcp a b * Mcp a b) = ∑ a : Fin p, ∑ b : Fin r, Mcp a b ^ 2 :=</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">      Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; Finset.sum_congr rfl <span class="lk">fun</span> _ _ =&gt; (sq _).symm</td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">    change matFrobNormSq Mcc + 2 * (∑ a : Fin p, ∑ b : Fin r, Mcp a b * Mcp a b) + matFrobNormSq Mpp = _</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code">    <span class="lk">rw</span> [hMcp, matFrobNormSq_decomp hr Mcc, matFrobNormSq_decomp hp Mpp]; field_simp; <span class="lk">ring</span></td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code"> </td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code"> </td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code"><span class="lk">end</span> FiveWaySplit</td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code"> </td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code"><span class="lk">end</span></td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code"><span class="lk">end</span> Paper.Chapters.Ch14_RatchetMetricFlow.Part1_FlowAndRelativity.BilateralConesCurvature</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>

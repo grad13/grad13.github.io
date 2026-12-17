@@ -1,9 +1,9 @@
 name = "Paper"
 version = "0.1.0"
 defaultTargets = ["Paper"]
-# Reuse the shared local Orbit package store Mathlib v4.35.0 checkout and builds.
-packagesDir = "/Users/takuo-h/.local/share/orbit/store/258e547bdcfef2775051ba1d1a21e0f2ae0440700139edbde902e4afe2980d0d/.lake/packages"
 
+# Standalone Mathlib v4.35.0 build for external / GitHub reproduction:
+#   lake exe cache get && lake --fail-fast build Paper
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"

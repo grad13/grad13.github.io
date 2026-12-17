@@ -1,0 +1,11 @@
+# `Paper.UnifiedClosure` — Unified Five-Module `0-P10` & Pure-`(M2)` Jet–Ratchet Closure
+
+Standalone `Mathlib v4.35.0` formalization (`0 sorry`, `0 admit`, `0` calculus/MVT/Taylor `P10` dependencies) closing the base-space simplicity bias, Data-Laplacian frequency self-regulation, finite-population without-replacement mini-batch variance, two-phase Stein/bulk-outlier Ratchet retention, and mild-step zero-tube trajectory discharge.
+
+## Modules (5 files)
+
+1. `JetBaseSimplicityClosure.lean` — Neuron-free logit base-space Softmax CE residual sandwich, derivative-free zero-subdivision `0-P10` sub-Gaussian `(u_max - u_min)^2 / 2` and `‖u‖_2^2` smoothness (`exp_avg_le_exp_half_sq`), one-step base descent, Simplicity-Bias finite-horizon stopping dichotomy, and division-free singular-fiber 2-jet Metric Birth.
+2. `FrequencyLaplacianSelfRegulation.lean` — Data-Laplacian two-sided Rayleigh cancellation bracket, monosemous Poincaré coherence vs. polysemous reverse-Poincaré cancellation, weight-decay-free (`λ_w = 0`) centered log-odds KL equilibrium, `p`-cancelled mini-batch variance ceiling, discrete realizable CE logarithmic sandwich, and inverted-U frequency–norm peak.
+3. `TwoPhaseJetRatchetClosure.lean` — Mild-step secant injectivity, finite-`m` Stein `16/5` quartic root and pure-`(M2)` discrete Rademacher Stein identity, `L^4`-Markov bulk active-ball secant floor (`derived_active_ball_secant_floor`), arbitrary-rank outlier determinant floor `(1 - θ_out)^r |det F|`, `μP` `ε_out^(3/4)` `(M2)`-secant outlier pairing bound, and unbundled two-phase Jet-Ratchet closure.
+4. `MildEtaZeroTubeDischarge.lean` — Surjectivity-free mild-`η` orthogonal-projector invariant-subspace distance floor `(1 - η L_lip)^(2t) ‖Π_⊥ θ_0‖^2`, and finite-step two-batch linear holonomy commutator with `2×2` witness (Section 3 `LONO` tube discharge retired and superseded by `HorizonFreeDeepClosure`).
+5. `MiniBatchLaplacianVariance.lean` — Exact finite-population without-replacement (`powersetCard B`, `1 ≤ B < N`) mini-batch gradient variance floor `(N - B)/(B(N - 1))` eliminating critical fixed points below `log C`, unbiased mini-batch mean, and Data-Laplacian Poincaré within-valley variance attenuation.

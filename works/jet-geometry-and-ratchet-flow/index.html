@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jet Geometry and Ratchet Flow — Takuo Hamaguchi</title>
-  <meta name="description" content="Jet Geometry and Ratchet Flow: The Native Geometry and Generalized Lorentzian Dynamics of Neural Networks — Monograph by Takuo Hamaguchi (2026), machine-checked in Lean 4.">
+  <meta name="description" content="Jet Geometry and Ratchet Flow: Where Neural Networks Live and How They Act — Monograph by Takuo Hamaguchi (2026), machine-checked in Lean 4 (214 modules, 0 sorry).">
   <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
@@ -13,13 +13,15 @@
 
     <header>
       <span class="paper-kicker">Monograph &middot; 2026</span>
-      <h1 class="page-title">Jet Geometry and Ratchet Flow: The Native Geometry and Generalized Lorentzian Dynamics of Neural Networks</h1>
-      <p class="paper-authors"><strong>Takuo Hamaguchi</strong> &middot; 2026 (Preprint &mdash; arXiv &amp; Zenodo forthcoming)</p>
+      <h1 class="page-title">Jet Geometry and Ratchet Flow: Where Neural Networks Live and How They Act</h1>
+      <p class="paper-authors"><strong>Takuo Hamaguchi</strong> &middot; 2026 &middot; <a href="https://github.com/grad13/jet-geometry-and-ratchet-flow">GitHub</a></p>
       <div class="pills">
-        <a class="pill primary" href="../../papers/jet-geometry-and-ratchet-flow.pdf">Monograph PDF (1.8 MB)</a>
-        <a class="pill" href="../../papers/jet-geometry-and-ratchet-flow-lean.pdf">Lean 4 Correspondence PDF</a>
+        <a class="pill primary" href="../../papers/jet-geometry-and-ratchet-flow.pdf">Monograph PDF (186 pp., 1.6 MB)</a>
+        <a class="pill" href="../../papers/jet-geometry-and-ratchet-flow-proofs.pdf">Appendix A: Proofs PDF (22 pp.)</a>
+        <a class="pill" href="../../papers/jet-geometry-and-ratchet-flow-lean.pdf">Appendix B: Lean 4 Ledger PDF (10 pp.)</a>
         <a class="pill" href="lean/">Browse Lean 4 Online</a>
-        <a class="pill" href="../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Lean 4 Source (ZIP, 396 KB)</a>
+        <a class="pill" href="../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Lean 4 Source (ZIP, 858 KB)</a>
+        <a class="pill" href="https://github.com/grad13/jet-geometry-and-ratchet-flow">GitHub Repository</a>
       </div>
     </header>
 
@@ -27,10 +29,10 @@
       <h2>Abstract</h2>
       <div class="card">
         <p>
-          This monograph presents a self-contained mathematical theory of where neural networks live and how learning acts on them under ordinary finite-step stochastic gradient descent. Classical information geometry treats parameter space as a smooth Riemannian manifold, but neural networks live on singular fibers (<em>K</em><sub>1</sub>&nbsp;=&nbsp;ker&nbsp;<em>D</em>&Phi;&nbsp;&ne;&nbsp;{0}) where the Fisher metric degenerates and manifold theory goes blind.
+          What is an actual neural network as a mathematical object, and how does learning unfold inside it before it memorizes noise? Rather than approximating neural networks as smooth maps on Euclidean manifolds, linearizing around initialization, or taking infinite-width and continuous-time limits, this monograph develops a finite-scale mathematical theory in their native habitat: <em>Jet Geometry</em> and <em>Ratchet Flow</em>.
         </p>
         <p style="margin-bottom:0;">
-          Working directly in finite dimensions without artificial infinite-width or continuous-time limits, the monograph unifies <em>Limit-Purged Calculus</em>, <em>Jet Geometry</em>, <em>The Cross-Hessian</em> and Data Laplacians, and the <em>Mean&ndash;Variance Ratchet Flow</em> into a single discrete-geometric framework—deriving generalized Lorentzian dynamics, metric birth, depth trade-offs, normalization effects, and explicit design principles for both human researchers and AI systems. Every core theorem is machine-checked in standalone Lean&nbsp;4 (<code>0 sorry</code>).
+          Across five parts and eighteen chapters, generalization from random initialization is derived by separating where a network lives from how training acts upon it: <em>Model Axioms</em>—redundant Kronecker symmetry fibers <code>(M1)</code> and the graded <em>k</em>-jet mother-wavelet activation family <em>JM</em>&nbsp;=&nbsp;{<em>JM</em><sub>k</sub>}<sub>k&ge;2</sub> unifying smooth <em>C</em><sup>2</sup> steps (such as <code>tanh</code>) with piecewise-linear ramps (such as <code>ReLU</code>) purely in finite differences <code>(M2)</code>—paired with <em>Training Axioms</em>—an intrinsic observer-side data Laplacian <em>L<sub>U</sub></em> separating shared task valleys from private scatter <code>(T1)</code> and finite-step mini-batch updates under self-quenching Bregman&ndash;margin losses such as cross-entropy <code>(T2)</code>. Coupled across the mixed input&ndash;parameter Cross-Hessian, these four ingredients form a discrete Ratchet Flow that drives <em>mean elevation</em>—allowing even bare, unnormalized finite-width networks to align layer by layer, self-silence sparse pre-activation outliers via wavelet tails, and quench clean gradients ahead of memorization, from which residual channels, RMSNorm, BatchNorm, attention holonomy, and optimizer trade-offs emerge deductively.
         </p>
       </div>
     </section>
@@ -39,11 +41,22 @@
       <h2>Scope &amp; Verification</h2>
       <div class="card">
         <ul class="highlights">
-          <li><strong>5 Parts, 18 Chapters, 22 vector figures</strong> unifying the 2026 foundational preprints into a single reference text.</li>
-          <li><strong>Standalone Lean&nbsp;4 formalization</strong>: 58 modular files, 1,268 kernel declarations, <code>0 sorry</code>, standard axioms only.</li>
-          <li><strong>Companion index</strong>: theorem-by-theorem mapping between monograph pages and Lean&nbsp;4 declarations in the <a href="../../papers/jet-geometry-and-ratchet-flow-lean.pdf">Lean 4 Correspondence PDF</a>.</li>
+          <li><strong>5 Parts, 18 Chapters, 22 vector figures</strong> (186-page main monograph) unifying <em>Jet Geometry</em> (Part&nbsp;I), <em>Nonlinear Harmonic Analysis</em> (Part&nbsp;II), <em>Ratchet Flow</em> (Part&nbsp;III), <em>Applications</em> (Part&nbsp;IV), and <em>Limit-Purged Calculus</em> (Part&nbsp;V).</li>
+          <li><strong>Companion Appendices A &amp; B (32 pp.)</strong>: self-contained mathematical proofs for human readers (<a href="../../papers/jet-geometry-and-ratchet-flow-proofs.pdf">Appendix A</a>) and chapter-by-chapter 1:1 theorem ledger (<a href="../../papers/jet-geometry-and-ratchet-flow-lean.pdf">Appendix B</a>).</li>
+          <li><strong>3-Layer Standalone Lean&nbsp;4 Formalization (<code>Mathlib v4.35.0</code>)</strong>: 214 modules (<code>Paper.Definition</code> &rarr; <code>Paper.Library</code> &rarr; <code>Paper.Chapters</code>), 2,568 kernel declarations, <code>0 sorry</code>, standard foundational axioms only.</li>
         </ul>
       </div>
+    </section>
+
+    <section>
+      <h2>Citation</h2>
+      <pre class="bibtex">@book{hamaguchi2026jetratchet,
+  author = {Hamaguchi, Takuo},
+  title  = {Jet Geometry and Ratchet Flow: Where Neural Networks Live and How They Act},
+  year   = {2026},
+  url    = {https://github.com/grad13/jet-geometry-and-ratchet-flow},
+  note   = {Monograph (186 pp. + 32 pp. Companion Appendices A--B) and standalone 214-module Lean 4 / Mathlib v4.35.0 formalization (0 sorry)}
+}</pre>
     </section>
 
     <nav class="related-nav">

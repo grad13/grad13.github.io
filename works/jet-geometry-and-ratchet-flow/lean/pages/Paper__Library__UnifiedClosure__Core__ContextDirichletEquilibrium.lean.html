@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ContextDirichletEquilibrium.lean — Jet Geometry and Ratchet Flow (Lean 4)</title>
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <div class="viewer-wrap">
+    <a class="back-link" href="../../">&larr; Back to Jet Geometry and Ratchet Flow</a>
+    <div class="viewer-head">
+      <div>
+        <span class="paper-kicker">Lean 4 Source &middot; 0 sorry</span>
+        <h1>Jet Geometry and Ratchet Flow</h1>
+        <div class="paper-authors" style="margin:0;">215 Lean files (214 modules + root) &middot; 48,411 lines &middot; 2,568 kernel declarations</div>
+      </div>
+      <div class="pills">
+        <a class="pill primary" href="../../../../lean/jet-geometry-and-ratchet-flow-lean4.zip">Download All (ZIP)</a>
+        <a class="pill" href="../raw/Paper/Library/UnifiedClosure/Core/ContextDirichletEquilibrium.lean">Raw File</a>
+      </div>
+    </div>
+    <div class="viewer-grid">
+      <aside class="tree-panel">
+        <div class="tree-title">Files (280)</div>
+        <ul class="tree-list">
+          <li><a href="../pages/Paper.lean.html">Paper.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__FiniteTimeStageTransition.lean.html">Paper/Chapters/Ch02_JetAlgebra/FiniteTimeStageTransition.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__HalfAdderStageRatchet.lean.html">Paper/Chapters/Ch02_JetAlgebra/HalfAdderStageRatchet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__SecondOrderFaaDiBruno.lean.html">Paper/Chapters/Ch02_JetAlgebra/SecondOrderFaaDiBruno.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__IntrinsicFiltration.lean.html">Paper/Chapters/Ch03_SingularFiltration/IntrinsicFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__PitchforkNormalForm.lean.html">Paper/Chapters/Ch03_SingularFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__MetricBirthStabilization.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/MetricBirthStabilization.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__MultidimRankBirth.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/MultidimRankBirth.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__ThirdJetCascadeFaaDiBruno.lean.html">Paper/Chapters/Ch04_ThirdJetCascades/ThirdJetCascadeFaaDiBruno.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__DiscreteUpgrades.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/DiscreteUpgrades.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__InfoGeoPullback.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/InfoGeoPullback.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__SingularDualConnections.lean.html">Paper/Chapters/Ch05_InfoGeoDuality/SingularDualConnections.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__DualPlancherelSelection.lean.html">Paper/Chapters/Ch06_DualPlancherel/DualPlancherelSelection.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__LittlewoodPaleyFrame.lean.html">Paper/Chapters/Ch06_DualPlancherel/LittlewoodPaleyFrame.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__ReluObliqueCurvatureLeak.lean.html">Paper/Chapters/Ch07_MotherWavelets/ReluObliqueCurvatureLeak.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__ReluWaveletsDirichletH1.lean.html">Paper/Chapters/Ch07_MotherWavelets/ReluWaveletsDirichletH1.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__SymmetricVanishingQuartic.lean.html">Paper/Chapters/Ch07_MotherWavelets/SymmetricVanishingQuartic.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__TanhObliqueDichotomy.lean.html">Paper/Chapters/Ch07_MotherWavelets/TanhObliqueDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__TanhSecondJetWavelet.lean.html">Paper/Chapters/Ch07_MotherWavelets/TanhSecondJetWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__BernsteinDirichletGate.lean.html">Paper/Chapters/Ch08_Uncertainty/BernsteinDirichletGate.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__DipoleSaturationWitness.lean.html">Paper/Chapters/Ch08_Uncertainty/DipoleSaturationWitness.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__LipschitzSmoothUncertainty.lean.html">Paper/Chapters/Ch08_Uncertainty/LipschitzSmoothUncertainty.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__RedundantEnergyDilution.lean.html">Paper/Chapters/Ch08_Uncertainty/RedundantEnergyDilution.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__FaberSchauderInverse.lean.html">Paper/Chapters/Ch09_InverseAndPackets/FaberSchauderInverse.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__HighDimPacketReachability.lean.html">Paper/Chapters/Ch09_InverseAndPackets/HighDimPacketReachability.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__PeriodicArchitecturalElements.lean.html">Paper/Chapters/Ch09_InverseAndPackets/PeriodicArchitecturalElements.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__WingThresholdArrival.lean.html">Paper/Chapters/Ch09_InverseAndPackets/WingThresholdArrival.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__AugmentationPowerLawScaling.lean.html">Paper/Chapters/Ch10_DataAndScaling/AugmentationPowerLawScaling.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__FourLeafBundlingWitness.lean.html">Paper/Chapters/Ch10_DataAndScaling/FourLeafBundlingWitness.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__TreeDAGSpectralCollapse.lean.html">Paper/Chapters/Ch10_DataAndScaling/TreeDAGSpectralCollapse.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__FlatMinimaGaugeCarry.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/FlatMinimaGaugeCarry.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__FourQuadrantFilterLaw.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/FourQuadrantFilterLaw.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__KurtosisFiberFreezing.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/KurtosisFiberFreezing.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__RandomLabelDichotomy.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/RandomLabelDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__SpectrogramStaircaseDichotomy.lean.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/SpectrogramStaircaseDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__CrossHessianHinge.lean.html">Paper/Chapters/Ch12_HingeAndDepth/CrossHessianHinge.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__DepthThreeSpatialGating.lean.html">Paper/Chapters/Ch12_HingeAndDepth/DepthThreeSpatialGating.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__OrbitEquivarianceNoGo.lean.html">Paper/Chapters/Ch12_HingeAndDepth/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__AffineEulerBiasCentering.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/AffineEulerBiasCentering.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__InterfaceMeanVarianceCascade.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/InterfaceMeanVarianceCascade.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__MarginLockStepGramParity.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/MarginLockStepGramParity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__BottomUpFAPeelingCascade.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/BottomUpFAPeelingCascade.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__DepthCeilingFATransition.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/DepthCeilingFATransition.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__DualHyperbolicBoost.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/DualHyperbolicBoost.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__MultilayerSensitivityRatio.lean.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/MultilayerSensitivityRatio.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__BilateralConesCurvature.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BilateralConesCurvature.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__BulkOutlierDeepClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/BulkOutlierDeepClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__DiscreteADMRaychaudhuri.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/DiscreteADMRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__GrassmannianMatrixAMGM.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/GrassmannianMatrixAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__NonlinearitySelfBoost.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/NonlinearitySelfBoost.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__ShearFreeRatchetCocycle.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/ShearFreeRatchetCocycle.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__BareMultilayerBootstrapClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/BareMultilayerBootstrapClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__BareRandomInitArrivalClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/BareRandomInitArrivalClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__OverlappingTwoLayerArrivalClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/OverlappingTwoLayerArrivalClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__SimultaneousXORNonNTKEscapeClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/SimultaneousXORNonNTKEscapeClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__BaseSimplicityLaplacianVariance.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/BaseSimplicityLaplacianVariance.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__BregmanValleyGeneralization.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/BregmanValleyGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__TwoPhaseRatchetValleyExclusivity.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/TwoPhaseRatchetValleyExclusivity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__WaveletSelfAlignmentClosure.lean.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/WaveletSelfAlignmentClosure.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BatchNormGaugePinning.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BatchNormScheduleFreeArrival.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BatchNormScheduleFreeArrival.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__BilinearAttentionHolonomy.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/BilinearAttentionHolonomy.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__MomentumAdamPermeability.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/MomentumAdamPermeability.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__NormalizationAttentionRatchet.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/NormalizationAttentionRatchet.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__ResidualChannelPreservation.lean.html">Paper/Chapters/Ch15_DepthModelsOptimizers/ResidualChannelPreservation.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__ContagionOfInfinity.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/ContagionOfInfinity.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__DiscreteContinuousSeparation.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/DiscreteContinuousSeparation.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__EmergentLimitPurged.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/EmergentLimitPurged.lean</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__StructuralResolutions.lean.html">Paper/Chapters/Ch17_LimitPurgedCalculus/StructuralResolutions.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M1_HingePrimitives.lean.html">Paper/Definition/ModelAxioms/M1_HingePrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M1_RedundantJetFiber.lean.html">Paper/Definition/ModelAxioms/M1_RedundantJetFiber.lean</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__M2_OrderKJetMotherWavelet.lean.html">Paper/Definition/ModelAxioms/M2_OrderKJetMotherWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T1_DataLaplacian.lean.html">Paper/Definition/TrainingAxioms/T1_DataLaplacian.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T2_BregmanMarginLoss.lean.html">Paper/Definition/TrainingAxioms/T2_BregmanMarginLoss.lean</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__T2_CrossEntropyLosses.lean.html">Paper/Definition/TrainingAxioms/T2_CrossEntropyLosses.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__BareRandomModel.lean.html">Paper/Definition/VanillaModels/BareRandomModel.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__TwoLayerM2Model.lean.html">Paper/Definition/VanillaModels/TwoLayerM2Model.lean</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__VanillaModel.lean.html">Paper/Definition/VanillaModels/VanillaModel.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__AntiLazyBoost.lean.html">Paper/Library/AntiLazy/AntiLazyBoost.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__GaussNewtonResidualContraction.lean.html">Paper/Library/AntiLazy/GaussNewtonResidualContraction.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__RatchetMetric.lean.html">Paper/Library/AntiLazy/RatchetMetric.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__RatchetMetricContraction.lean.html">Paper/Library/AntiLazy/RatchetMetricContraction.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__UniversalTwoJetSecant.lean.html">Paper/Library/AntiLazy/UniversalTwoJetSecant.lean</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__WaveletNonlinearityDefect.lean.html">Paper/Library/AntiLazy/WaveletNonlinearityDefect.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__BareMultilayerBootstrap.lean.html">Paper/Library/AutonomousM2SGD/BareMultilayerBootstrap.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__BottomUpFAPeelingCascade.lean.html">Paper/Library/AutonomousM2SGD/BottomUpFAPeelingCascade.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__LazyNTKParityFreeze.lean.html">Paper/Library/AutonomousM2SGD/LazyNTKParityFreeze.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__OverlappingTwoLayerArrival.lean.html">Paper/Library/AutonomousM2SGD/OverlappingTwoLayerArrival.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__SimultaneousXORNonNTKEscape.lean.html">Paper/Library/AutonomousM2SGD/SimultaneousXORNonNTKEscape.lean</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__XORSimultaneousStep.lean.html">Paper/Library/AutonomousM2SGD/XORSimultaneousStep.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__BareMultilayerTrajectoryClosure.lean.html">Paper/Library/BareRandomInit/BareMultilayerTrajectoryClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__BottomUpFAPeeling.lean.html">Paper/Library/BareRandomInit/BottomUpFAPeeling.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__QuadrantHealing.lean.html">Paper/Library/BareRandomInit/Closure/QuadrantHealing.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__RandomEnsembleUnion.lean.html">Paper/Library/BareRandomInit/Closure/RandomEnsembleUnion.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__EpsilonNetQuantization.lean.html">Paper/Library/BareRandomInit/Core/EpsilonNetQuantization.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__KhintchineConeHit.lean.html">Paper/Library/BareRandomInit/Core/KhintchineConeHit.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__LargeStepCatapult.lean.html">Paper/Library/BareRandomInit/Core/LargeStepCatapult.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__UniformFiniteProb.lean.html">Paper/Library/BareRandomInit/Core/UniformFiniteProb.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__KhintchineConeGram.lean.html">Paper/Library/BareRandomInit/KhintchineConeGram.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__LargeStepCatapultShear.lean.html">Paper/Library/BareRandomInit/LargeStepCatapultShear.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__RandomJetFrame.lean.html">Paper/Library/BareRandomInit/RandomJetFrame.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__SquareOperatorNorm.lean.html">Paper/Library/BareRandomInit/SquareOperatorNorm.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareLowRankRMS.lean.html">Paper/Library/BareRandomInit/Trajectory/BareLowRankRMS.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingFreeze.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingFreeze.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingState.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingState.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BarePeelingTriggers.lean.html">Paper/Library/BareRandomInit/Trajectory/BarePeelingTriggers.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareRandomModel.lean.html">Paper/Library/BareRandomInit/Trajectory/BareRandomModel.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__BareStepCoordinates.lean.html">Paper/Library/BareRandomInit/Trajectory/BareStepCoordinates.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BareParamCoords.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BareParamCoords.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BarePeelingLayerBounds.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BarePeelingLayerBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__BareStepBuildParam.lean.html">Paper/Library/BareRandomInit/Trajectory/Core/BareStepBuildParam.lean</a></li>
+          <li><a href="../pages/Paper__Library__Common__LinearAlgebra.lean.html">Paper/Library/Common/LinearAlgebra.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__BulkUnsaturationAMGM.lean.html">Paper/Library/DeepClosure/BulkUnsaturationAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__DepthOneClosureToolkit.lean.html">Paper/Library/DeepClosure/DepthOneClosureToolkit.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__FiniteGaussianConditioning.lean.html">Paper/Library/DeepClosure/FiniteGaussianConditioning.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__RMSNormBulkTransfer.lean.html">Paper/Library/DeepClosure/RMSNormBulkTransfer.lean</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__SecantBregmanRidge.lean.html">Paper/Library/DeepClosure/SecantBregmanRidge.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__ArchitecturalJetDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/ArchitecturalJetDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__FaberSchauderDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/FaberSchauderDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__HighDimPacketDefs.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/HighDimPacketDefs.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__PyramidOverlapIntegrals.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/PyramidOverlapIntegrals.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__TreeDAGFiltration.lean.html">Paper/Library/HarmonicFrames/PacketsAndDAG/TreeDAGFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__DataShellResolution.lean.html">Paper/Library/HarmonicFrames/Plancherel/DataShellResolution.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__DualBandCells.lean.html">Paper/Library/HarmonicFrames/Plancherel/DualBandCells.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__ActivationLipschitzTaylor.lean.html">Paper/Library/HarmonicFrames/Uncertainty/ActivationLipschitzTaylor.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__TensionSplitBounds.lean.html">Paper/Library/HarmonicFrames/Uncertainty/TensionSplitBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__ObliqueMomentCalculus.lean.html">Paper/Library/HarmonicFrames/Wavelets/ObliqueMomentCalculus.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__ReluHaarWavelets.lean.html">Paper/Library/HarmonicFrames/Wavelets/ReluHaarWavelets.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__SecondJetTaylor.lean.html">Paper/Library/HarmonicFrames/Wavelets/SecondJetTaylor.lean</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__TanhCalculusBounds.lean.html">Paper/Library/HarmonicFrames/Wavelets/TanhCalculusBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__DepthNecessity.lean.html">Paper/Library/HingeOptimize/DepthNecessity.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__FeedbackAlignmentTransition.lean.html">Paper/Library/HingeOptimize/FeedbackAlignmentTransition.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__HingePoincare.lean.html">Paper/Library/HingeOptimize/HingePoincare.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__MultilayerDepthCeiling.lean.html">Paper/Library/HingeOptimize/MultilayerDepthCeiling.lean</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__OrbitEquivarianceNoGo.lean.html">Paper/Library/HingeOptimize/OrbitEquivarianceNoGo.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__DiscreteDifferences.lean.html">Paper/Library/JetAlgebra/DiscreteDifferences.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__Jet2Monoid.lean.html">Paper/Library/JetAlgebra/Jet2Monoid.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__Jet3Monoid.lean.html">Paper/Library/JetAlgebra/Jet3Monoid.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__MetricCurves.lean.html">Paper/Library/JetAlgebra/MetricCurves.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__TransportBounds.lean.html">Paper/Library/JetAlgebra/TransportBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__InfoGeo.lean.html">Paper/Library/JetFiltration/InfoGeo.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__PitchforkNormalForm.lean.html">Paper/Library/JetFiltration/PitchforkNormalForm.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__SingularFiltration.lean.html">Paper/Library/JetFiltration/SingularFiltration.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__CoherentPrivateCurvatureCore.lean.html">Paper/Library/JetRelativity/Curvature/CoherentPrivateCurvatureCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__CoherentPrivateMetricSplit.lean.html">Paper/Library/JetRelativity/Curvature/CoherentPrivateMetricSplit.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__DiscreteRicciWeyl.lean.html">Paper/Library/JetRelativity/Curvature/DiscreteRicciWeyl.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__MemorizationEventHorizon.lean.html">Paper/Library/JetRelativity/Curvature/MemorizationEventHorizon.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__RicciWeylWitnesses.lean.html">Paper/Library/JetRelativity/Curvature/RicciWeylWitnesses.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__ADMBianchiPushforward.lean.html">Paper/Library/JetRelativity/Foliation/ADMBianchiPushforward.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteADMFoliation.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteADMFoliation.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteRaychaudhuri.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteRaychaudhuri.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__DiscreteRiccatiTidal.lean.html">Paper/Library/JetRelativity/Foliation/DiscreteRiccatiTidal.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__TrappedSurfaceHorizon.lean.html">Paper/Library/JetRelativity/Foliation/TrappedSurfaceHorizon.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__GateMismatchRatio.lean.html">Paper/Library/JetWaveletClosure/Core/GateMismatchRatio.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__GaussNewtonHarmonicDecay.lean.html">Paper/Library/JetWaveletClosure/Core/GaussNewtonHarmonicDecay.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__JetKFiniteDifference.lean.html">Paper/Library/JetWaveletClosure/Core/JetKFiniteDifference.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__HorizonFreeDeepClosure.lean.html">Paper/Library/JetWaveletClosure/HorizonFreeDeepClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__OrderKMotherWavelet.lean.html">Paper/Library/JetWaveletClosure/OrderKMotherWavelet.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__RandomLabelDichotomy.lean.html">Paper/Library/JetWaveletClosure/RandomLabelDichotomy.lean</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__TrunkDispersionRatio.lean.html">Paper/Library/JetWaveletClosure/TrunkDispersionRatio.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__ContinuumSeparationCore.lean.html">Paper/Library/LimitPurged/ContinuumSeparationCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__DiscreteLevyArea.lean.html">Paper/Library/LimitPurged/DiscreteLevyArea.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__FiniteDifferenceCore.lean.html">Paper/Library/LimitPurged/FiniteDifferenceCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__PolarityContagion.lean.html">Paper/Library/LimitPurged/PolarityContagion.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__BatchNormGaugePinning.lean.html">Paper/Library/MultilayerSGD/BatchNormGaugePinning.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MarginLockStep.lean.html">Paper/Library/MultilayerSGD/MarginLockStep.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MultilayerJetBundle.lean.html">Paper/Library/MultilayerSGD/MultilayerJetBundle.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__MultilayerRatioLaw.lean.html">Paper/Library/MultilayerSGD/MultilayerRatioLaw.lean</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__RatioDischarge.lean.html">Paper/Library/MultilayerSGD/RatioDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__CocycleRankHandoff.lean.html">Paper/Library/RatchetFlow/CocycleRankHandoff.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__GeneralDimCocycle.lean.html">Paper/Library/RatchetFlow/GeneralDimCocycle.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__LorentzBoostBalance.lean.html">Paper/Library/RatchetFlow/LorentzBoostBalance.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__MatrixAMGMFloor.lean.html">Paper/Library/RatchetFlow/MatrixAMGMFloor.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__MatrixTraceDetAMGM.lean.html">Paper/Library/RatchetFlow/Spectral/MatrixTraceDetAMGM.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__RankBirthCholesky.lean.html">Paper/Library/RatchetFlow/Spectral/RankBirthCholesky.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__RelLowerSpectrum.lean.html">Paper/Library/RatchetFlow/Spectral/RelLowerSpectrum.lean</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__WaveletKurtosisPinching.lean.html">Paper/Library/RatchetFlow/WaveletKurtosisPinching.lean</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__MomentumFilterCore.lean.html">Paper/Library/RedundantEnergy/MomentumFilterCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__RedundantEnergyCore.lean.html">Paper/Library/RedundantEnergy/RedundantEnergyCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__ActiveLaplacianSchurCoercivity.lean.html">Paper/Library/SelfAlignmentClosure/ActiveLaplacianSchurCoercivity.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__GrassmannCapacityBarriers.lean.html">Paper/Library/SelfAlignmentClosure/Core/GrassmannCapacityBarriers.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__SchurComplementInvariance.lean.html">Paper/Library/SelfAlignmentClosure/Core/SchurComplementInvariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__CoupledOptimizerSelfAlignment.lean.html">Paper/Library/SelfAlignmentClosure/CoupledOptimizerSelfAlignment.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__RMSNormWaveletSpikeImmunity.lean.html">Paper/Library/SelfAlignmentClosure/RMSNormWaveletSpikeImmunity.lean</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__WaveletAbsorbedRatchetClosure.lean.html">Paper/Library/SelfAlignmentClosure/WaveletAbsorbedRatchetClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__BandFilterPrimitives.lean.html">Paper/Library/SpectralFilter/BandFilterPrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__FinitePoolStopband.lean.html">Paper/Library/SpectralFilter/FinitePoolStopband.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__FlatMinimaPrimitives.lean.html">Paper/Library/SpectralFilter/FlatMinimaPrimitives.lean</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__SpectrogramGrid.lean.html">Paper/Library/SpectralFilter/SpectrogramGrid.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__AffineBiasedReLUEuler.lean.html">Paper/Library/StructuralGenerality/AffineBiasedReLUEuler.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__BregmanMarginSelfRegulatingLoss.lean.html">Paper/Library/StructuralGenerality/BregmanMarginSelfRegulatingLoss.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__CompositionalL1MarginTransfer.lean.html">Paper/Library/StructuralGenerality/Core/CompositionalL1MarginTransfer.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__PopulationValleyRisk.lean.html">Paper/Library/StructuralGenerality/Core/PopulationValleyRisk.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__CoupledQKAttentionAlignment.lean.html">Paper/Library/StructuralGenerality/CoupledQKAttentionAlignment.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__CoupledQKHolonomyCore.lean.html">Paper/Library/StructuralGenerality/CoupledQKHolonomyCore.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__KurtosisFiberFreezingThreshold.lean.html">Paper/Library/StructuralGenerality/KurtosisFiberFreezingThreshold.lean</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__NetFreeValleyTestGeneralization.lean.html">Paper/Library/StructuralGenerality/NetFreeValleyTestGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__AntiMonopolyValleyIFF.lean.html">Paper/Library/TrajectoryDischarge/AntiMonopolyValleyIFF.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__BatchNormScheduleFreeArrival.lean.html">Paper/Library/TrajectoryDischarge/BatchNormScheduleFreeArrival.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__BorelSpikeActiveClosure.lean.html">Paper/Library/TrajectoryDischarge/BorelSpikeActiveClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__BorelActiveOracleClosure.lean.html">Paper/Library/TrajectoryDischarge/Core/BorelActiveOracleClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__KernelDirichletIdentities.lean.html">Paper/Library/TrajectoryDischarge/Core/KernelDirichletIdentities.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__SingleNeuronSelfQuenching.lean.html">Paper/Library/TrajectoryDischarge/Core/SingleNeuronSelfQuenching.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__DensityValleyGeneralization.lean.html">Paper/Library/TrajectoryDischarge/DensityValleyGeneralization.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__StoppedPredictorPopulationRisk.lean.html">Paper/Library/TrajectoryDischarge/StoppedPredictorPopulationRisk.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__TrunkDispersionDischarge.lean.html">Paper/Library/TrajectoryDischarge/TrunkDispersionDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__WingThresholdTrapping.lean.html">Paper/Library/TrajectoryDischarge/WingThresholdTrapping.lean</a></li>
+          <li><a class="active" href="../pages/Paper__Library__UnifiedClosure__Core__ContextDirichletEquilibrium.lean.html">Paper/Library/UnifiedClosure/Core/ContextDirichletEquilibrium.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__LogitSpaceCELossBounds.lean.html">Paper/Library/UnifiedClosure/Core/LogitSpaceCELossBounds.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__PowersetCardVariance.lean.html">Paper/Library/UnifiedClosure/Core/PowersetCardVariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__FrequencyLaplacianSelfRegulation.lean.html">Paper/Library/UnifiedClosure/FrequencyLaplacianSelfRegulation.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__JetBaseSimplicityClosure.lean.html">Paper/Library/UnifiedClosure/JetBaseSimplicityClosure.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__MildEtaZeroTubeDischarge.lean.html">Paper/Library/UnifiedClosure/MildEtaZeroTubeDischarge.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__MiniBatchLaplacianVariance.lean.html">Paper/Library/UnifiedClosure/MiniBatchLaplacianVariance.lean</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__TwoPhaseJetRatchetClosure.lean.html">Paper/Library/UnifiedClosure/TwoPhaseJetRatchetClosure.lean</a></li>
+          <li><a href="../pages/README.md.html">README.md</a></li>
+          <li><a href="../pages/lakefile.toml.html">lakefile.toml</a></li>
+          <li><a href="../pages/lean-toolchain.html">lean-toolchain</a></li>
+          <li><a href="../pages/lake-manifest.json.html">lake-manifest.json</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch02_JetAlgebra__README.md.html">Paper/Chapters/Ch02_JetAlgebra/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch03_SingularFiltration__README.md.html">Paper/Chapters/Ch03_SingularFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch04_ThirdJetCascades__README.md.html">Paper/Chapters/Ch04_ThirdJetCascades/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch05_InfoGeoDuality__README.md.html">Paper/Chapters/Ch05_InfoGeoDuality/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch06_DualPlancherel__README.md.html">Paper/Chapters/Ch06_DualPlancherel/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch07_MotherWavelets__README.md.html">Paper/Chapters/Ch07_MotherWavelets/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch08_Uncertainty__README.md.html">Paper/Chapters/Ch08_Uncertainty/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch09_InverseAndPackets__README.md.html">Paper/Chapters/Ch09_InverseAndPackets/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch10_DataAndScaling__README.md.html">Paper/Chapters/Ch10_DataAndScaling/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch11_SpectralFilterFlatMinima__README.md.html">Paper/Chapters/Ch11_SpectralFilterFlatMinima/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch12_HingeAndDepth__README.md.html">Paper/Chapters/Ch12_HingeAndDepth/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__LockStepAndEuler__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/LockStepAndEuler/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__PermeabilityAndRatio__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/PermeabilityAndRatio/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch13_CoherentFittingDynamics__README.md.html">Paper/Chapters/Ch13_CoherentFittingDynamics/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part1_FlowAndRelativity__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part1_FlowAndRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__AutonomousArrival__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/AutonomousArrival/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__ClosureGeneralization__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/ClosureGeneralization/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch14_RatchetMetricFlow__Part2_ClosureAndArrival__README.md.html">Paper/Chapters/Ch14_RatchetMetricFlow/Part2_ClosureAndArrival/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch15_DepthModelsOptimizers__README.md.html">Paper/Chapters/Ch15_DepthModelsOptimizers/README.md</a></li>
+          <li><a href="../pages/Paper__Chapters__Ch17_LimitPurgedCalculus__README.md.html">Paper/Chapters/Ch17_LimitPurgedCalculus/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__ModelAxioms__README.md.html">Paper/Definition/ModelAxioms/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__README.md.html">Paper/Definition/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__TrainingAxioms__README.md.html">Paper/Definition/TrainingAxioms/README.md</a></li>
+          <li><a href="../pages/Paper__Definition__VanillaModels__README.md.html">Paper/Definition/VanillaModels/README.md</a></li>
+          <li><a href="../pages/Paper__Library__AntiLazy__README.md.html">Paper/Library/AntiLazy/README.md</a></li>
+          <li><a href="../pages/Paper__Library__AutonomousM2SGD__README.md.html">Paper/Library/AutonomousM2SGD/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Closure__README.md.html">Paper/Library/BareRandomInit/Closure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Core__README.md.html">Paper/Library/BareRandomInit/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__README.md.html">Paper/Library/BareRandomInit/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__Core__README.md.html">Paper/Library/BareRandomInit/Trajectory/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__BareRandomInit__Trajectory__README.md.html">Paper/Library/BareRandomInit/Trajectory/README.md</a></li>
+          <li><a href="../pages/Paper__Library__Common__README.md.html">Paper/Library/Common/README.md</a></li>
+          <li><a href="../pages/Paper__Library__DeepClosure__README.md.html">Paper/Library/DeepClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__PacketsAndDAG__README.md.html">Paper/Library/HarmonicFrames/PacketsAndDAG/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Plancherel__README.md.html">Paper/Library/HarmonicFrames/Plancherel/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__README.md.html">Paper/Library/HarmonicFrames/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Uncertainty__README.md.html">Paper/Library/HarmonicFrames/Uncertainty/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HarmonicFrames__Wavelets__README.md.html">Paper/Library/HarmonicFrames/Wavelets/README.md</a></li>
+          <li><a href="../pages/Paper__Library__HingeOptimize__README.md.html">Paper/Library/HingeOptimize/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetAlgebra__README.md.html">Paper/Library/JetAlgebra/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetFiltration__README.md.html">Paper/Library/JetFiltration/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Curvature__README.md.html">Paper/Library/JetRelativity/Curvature/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__Foliation__README.md.html">Paper/Library/JetRelativity/Foliation/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetRelativity__README.md.html">Paper/Library/JetRelativity/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__Core__README.md.html">Paper/Library/JetWaveletClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__JetWaveletClosure__README.md.html">Paper/Library/JetWaveletClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__LimitPurged__README.md.html">Paper/Library/LimitPurged/README.md</a></li>
+          <li><a href="../pages/Paper__Library__MultilayerSGD__README.md.html">Paper/Library/MultilayerSGD/README.md</a></li>
+          <li><a href="../pages/Paper__Library__README.md.html">Paper/Library/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__README.md.html">Paper/Library/RatchetFlow/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RatchetFlow__Spectral__README.md.html">Paper/Library/RatchetFlow/Spectral/README.md</a></li>
+          <li><a href="../pages/Paper__Library__RedundantEnergy__README.md.html">Paper/Library/RedundantEnergy/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__Core__README.md.html">Paper/Library/SelfAlignmentClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SelfAlignmentClosure__README.md.html">Paper/Library/SelfAlignmentClosure/README.md</a></li>
+          <li><a href="../pages/Paper__Library__SpectralFilter__README.md.html">Paper/Library/SpectralFilter/README.md</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__Core__README.md.html">Paper/Library/StructuralGenerality/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__StructuralGenerality__README.md.html">Paper/Library/StructuralGenerality/README.md</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__Core__README.md.html">Paper/Library/TrajectoryDischarge/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__TrajectoryDischarge__README.md.html">Paper/Library/TrajectoryDischarge/README.md</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__Core__README.md.html">Paper/Library/UnifiedClosure/Core/README.md</a></li>
+          <li><a href="../pages/Paper__Library__UnifiedClosure__README.md.html">Paper/Library/UnifiedClosure/README.md</a></li>
+        </ul>
+      </aside>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="code-path">Paper/Library/UnifiedClosure/Core/ContextDirichletEquilibrium.lean</span>
+          <div class="code-meta">
+            <span>280 lines</span>
+            <span>19 decls</span>
+            <a href="../raw/Paper/Library/UnifiedClosure/Core/ContextDirichletEquilibrium.lean">Raw</a>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <table class="src"><tbody>
+<tr id="L1"><td class="ln"><a href="#L1">1</a></td><td class="code"><span class="lk">module</span></td></tr>
+<tr id="L2"><td class="ln"><a href="#L2">2</a></td><td class="code"> </td></tr>
+<tr id="L3"><td class="ln"><a href="#L3">3</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Log.Basic</td></tr>
+<tr id="L4"><td class="ln"><a href="#L4">4</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Mathlib.Analysis.SpecialFunctions.Pow.Real</td></tr>
+<tr id="L5"><td class="ln"><a href="#L5">5</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Mathlib.Algebra.Order.BigOperators.Group.Finset</td></tr>
+<tr id="L6"><td class="ln"><a href="#L6">6</a></td><td class="code"><span class="lk">public</span> <span class="lk">import</span> Mathlib.Tactic</td></tr>
+<tr id="L7"><td class="ln"><a href="#L7">7</a></td><td class="code"> </td></tr>
+<tr id="L8"><td class="ln"><a href="#L8">8</a></td><td class="code"><span class="lc">/-!</span></td></tr>
+<tr id="L9"><td class="ln"><a href="#L9">9</a></td><td class="code"><span class="lc"># UnifiedClosure.Core: Context Dirichlet Energy &amp; Polysemous CE Equilibrium</span></td></tr>
+<tr id="L10"><td class="ln"><a href="#L10">10</a></td><td class="code"><span class="lc">-/</span></td></tr>
+<tr id="L11"><td class="ln"><a href="#L11">11</a></td><td class="code"> </td></tr>
+<tr id="L12"><td class="ln"><a href="#L12">12</a></td><td class="code">@[expose] <span class="lk">public</span> <span class="lk">section</span></td></tr>
+<tr id="L13"><td class="ln"><a href="#L13">13</a></td><td class="code"> </td></tr>
+<tr id="L14"><td class="ln"><a href="#L14">14</a></td><td class="code"><span class="lk">namespace</span> Paper.Library.UnifiedClosure.FrequencyLaplacianSelfRegulation</td></tr>
+<tr id="L15"><td class="ln"><a href="#L15">15</a></td><td class="code"> </td></tr>
+<tr id="L16"><td class="ln"><a href="#L16">16</a></td><td class="code">set_option autoImplicit false</td></tr>
+<tr id="L17"><td class="ln"><a href="#L17">17</a></td><td class="code"> </td></tr>
+<tr id="L18"><td class="ln"><a href="#L18">18</a></td><td class="code"><span class="lk">open</span> <span class="lk">scoped</span> BigOperators</td></tr>
+<tr id="L19"><td class="ln"><a href="#L19">19</a></td><td class="code"> </td></tr>
+<tr id="L20"><td class="ln"><a href="#L20">20</a></td><td class="code"><span class="lc">/-! ### Section 1: Data-Laplacian Context Cancellation &amp; Two-Sided Spectral Bracket -/</span></td></tr>
+<tr id="L21"><td class="ln"><a href="#L21">21</a></td><td class="code"> </td></tr>
+<tr id="L22"><td class="ln"><a href="#L22">22</a></td><td class="code"><span class="lc">/-- Context-weighted mean gradient `E_π[g]` over a finite context set `V`. -/</span></td></tr>
+<tr id="L23"><td class="ln"><a href="#L23">23</a></td><td class="code"><span class="lk">def</span> ctxMean {V : Type*} [Fintype V] {d : ℕ} (π : V → ℝ) (g : V → Fin d → ℝ) : Fin d → ℝ :=</td></tr>
+<tr id="L24"><td class="ln"><a href="#L24">24</a></td><td class="code">  <span class="lk">fun</span> j =&gt; ∑ c : V, π c * g c j</td></tr>
+<tr id="L25"><td class="ln"><a href="#L25">25</a></td><td class="code"> </td></tr>
+<tr id="L26"><td class="ln"><a href="#L26">26</a></td><td class="code"><span class="lc">/-- Context-weighted second moment `E_π[‖g‖₂²]` over `V`. -/</span></td></tr>
+<tr id="L27"><td class="ln"><a href="#L27">27</a></td><td class="code"><span class="lk">def</span> ctxSecondMoment {V : Type*} [Fintype V] {d : ℕ} (π : V → ℝ) (g : V → Fin d → ℝ) : ℝ :=</td></tr>
+<tr id="L28"><td class="ln"><a href="#L28">28</a></td><td class="code">  ∑ c : V, π c * ∑ j : Fin d, (g c j) ^ 2</td></tr>
+<tr id="L29"><td class="ln"><a href="#L29">29</a></td><td class="code"> </td></tr>
+<tr id="L30"><td class="ln"><a href="#L30">30</a></td><td class="code"><span class="lc">/-- Context-weighted gradient variance `E_π[‖g - E_π[g]‖₂²]` over `V`. -/</span></td></tr>
+<tr id="L31"><td class="ln"><a href="#L31">31</a></td><td class="code"><span class="lk">def</span> ctxVariance {V : Type*} [Fintype V] {d : ℕ} (π : V → ℝ) (g : V → Fin d → ℝ) : ℝ :=</td></tr>
+<tr id="L32"><td class="ln"><a href="#L32">32</a></td><td class="code">  ∑ c : V, π c * ∑ j : Fin d, (g c j - ctxMean π g j) ^ 2</td></tr>
+<tr id="L33"><td class="ln"><a href="#L33">33</a></td><td class="code"> </td></tr>
+<tr id="L34"><td class="ln"><a href="#L34">34</a></td><td class="code"><span class="lc">/-- Graph Dirichlet energy `(1 / 2) ∑_{c, c&#x27;} W(c, c&#x27;) ‖g(c) - g(c&#x27;)‖₂²`. -/</span></td></tr>
+<tr id="L35"><td class="ln"><a href="#L35">35</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">def</span> dirichletEnergy {V : Type*} [Fintype V] {d : ℕ}</td></tr>
+<tr id="L36"><td class="ln"><a href="#L36">36</a></td><td class="code">    (W : V → V → ℝ) (g : V → Fin d → ℝ) : ℝ :=</td></tr>
+<tr id="L37"><td class="ln"><a href="#L37">37</a></td><td class="code">  (1 / 2 : ℝ) * ∑ c : V, ∑ c&#x27; : V, W c c&#x27; * ∑ j : Fin d, (g c j - g c&#x27; j) ^ 2</td></tr>
+<tr id="L38"><td class="ln"><a href="#L38">38</a></td><td class="code"> </td></tr>
+<tr id="L39"><td class="ln"><a href="#L39">39</a></td><td class="code"><span class="lc">/-- Exact Pythagorean variance decomposition `E_π[‖g‖₂²] = ‖E_π[g]‖₂² + Var_π(g)`. -/</span></td></tr>
+<tr id="L40"><td class="ln"><a href="#L40">40</a></td><td class="code"><span class="lk">theorem</span> ctx_pythagorean_variance_identity {V : Type*} [Fintype V] {d : ℕ}</td></tr>
+<tr id="L41"><td class="ln"><a href="#L41">41</a></td><td class="code">    (π : V → ℝ) (hπ_sum : ∑ c : V, π c = 1) (g : V → Fin d → ℝ) :</td></tr>
+<tr id="L42"><td class="ln"><a href="#L42">42</a></td><td class="code">    ctxSecondMoment π g = (∑ j : Fin d, (ctxMean π g j) ^ 2) + ctxVariance π g := <span class="lk">by</span></td></tr>
+<tr id="L43"><td class="ln"><a href="#L43">43</a></td><td class="code">  <span class="lk">have</span> hSecond : ctxSecondMoment π g = ∑ j : Fin d, ∑ c : V, π c * (g c j) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L44"><td class="ln"><a href="#L44">44</a></td><td class="code">    unfold ctxSecondMoment</td></tr>
+<tr id="L45"><td class="ln"><a href="#L45">45</a></td><td class="code">    simp_rw [Finset.mul_sum]</td></tr>
+<tr id="L46"><td class="ln"><a href="#L46">46</a></td><td class="code">    <span class="lk">exact</span> Finset.sum_comm</td></tr>
+<tr id="L47"><td class="ln"><a href="#L47">47</a></td><td class="code">  <span class="lk">have</span> hVar : ctxVariance π g =</td></tr>
+<tr id="L48"><td class="ln"><a href="#L48">48</a></td><td class="code">      ∑ j : Fin d, ((∑ c : V, π c * (g c j) ^ 2) - (ctxMean π g j) ^ 2) := <span class="lk">by</span></td></tr>
+<tr id="L49"><td class="ln"><a href="#L49">49</a></td><td class="code">    unfold ctxVariance</td></tr>
+<tr id="L50"><td class="ln"><a href="#L50">50</a></td><td class="code">    simp_rw [Finset.mul_sum]</td></tr>
+<tr id="L51"><td class="ln"><a href="#L51">51</a></td><td class="code">    <span class="lk">rw</span> [Finset.sum_comm]</td></tr>
+<tr id="L52"><td class="ln"><a href="#L52">52</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_congr rfl <span class="lk">fun</span> j _ =&gt; ?_</td></tr>
+<tr id="L53"><td class="ln"><a href="#L53">53</a></td><td class="code">    <span class="lk">have</span> hexpand : ∀ c : V, π c * (g c j - ctxMean π g j) ^ 2 =</td></tr>
+<tr id="L54"><td class="ln"><a href="#L54">54</a></td><td class="code">        (π c * (g c j) ^ 2 - 2 * ctxMean π g j * (π c * g c j)) +</td></tr>
+<tr id="L55"><td class="ln"><a href="#L55">55</a></td><td class="code">          π c * (ctxMean π g j) ^ 2 := <span class="lk">fun</span> _ =&gt; <span class="lk">by</span> <span class="lk">ring</span></td></tr>
+<tr id="L56"><td class="ln"><a href="#L56">56</a></td><td class="code">    simp_rw [hexpand, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum,</td></tr>
+<tr id="L57"><td class="ln"><a href="#L57">57</a></td><td class="code">      ← Finset.sum_mul]</td></tr>
+<tr id="L58"><td class="ln"><a href="#L58">58</a></td><td class="code">    <span class="lk">rw</span> [hπ_sum]</td></tr>
+<tr id="L59"><td class="ln"><a href="#L59">59</a></td><td class="code">    unfold ctxMean</td></tr>
+<tr id="L60"><td class="ln"><a href="#L60">60</a></td><td class="code">    <span class="lk">ring</span></td></tr>
+<tr id="L61"><td class="ln"><a href="#L61">61</a></td><td class="code">  <span class="lk">rw</span> [hSecond, hVar, Finset.sum_sub_distrib]</td></tr>
+<tr id="L62"><td class="ln"><a href="#L62">62</a></td><td class="code">  <span class="lk">ring</span></td></tr>
+<tr id="L63"><td class="ln"><a href="#L63">63</a></td><td class="code"> </td></tr>
+<tr id="L64"><td class="ln"><a href="#L64">64</a></td><td class="code"><span class="lc">/-- Translation invariance of the graph Dirichlet energy (`L 1 = 0`). -/</span></td></tr>
+<tr id="L65"><td class="ln"><a href="#L65">65</a></td><td class="code"><span class="lk">theorem</span> dirichletEnergy_shift_invariant {V : Type*} [Fintype V] {d : ℕ}</td></tr>
+<tr id="L66"><td class="ln"><a href="#L66">66</a></td><td class="code">    (W : V → V → ℝ) (g : V → Fin d → ℝ) (v : Fin d → ℝ) :</td></tr>
+<tr id="L67"><td class="ln"><a href="#L67">67</a></td><td class="code">    dirichletEnergy W (<span class="lk">fun</span> c j =&gt; g c j - v j) = dirichletEnergy W g := <span class="lk">by</span></td></tr>
+<tr id="L68"><td class="ln"><a href="#L68">68</a></td><td class="code">  <span class="lk">simp</span> only [dirichletEnergy, sub_sub_sub_cancel_right]</td></tr>
+<tr id="L69"><td class="ln"><a href="#L69">69</a></td><td class="code"> </td></tr>
+<tr id="L70"><td class="ln"><a href="#L70">70</a></td><td class="code"><span class="lk">lemma</span> ctxAlignmentSq_eq_one_sub {V : Type*} [Fintype V] {d : ℕ} (π : V → ℝ) (g : V → Fin d → ℝ)</td></tr>
+<tr id="L71"><td class="ln"><a href="#L71">71</a></td><td class="code">    (hπ_sum : ∑ c : V, π c = 1) (hE : 0 &lt; ctxSecondMoment π g) :</td></tr>
+<tr id="L72"><td class="ln"><a href="#L72">72</a></td><td class="code">    (∑ j : Fin d, (ctxMean π g j) ^ 2) / ctxSecondMoment π g =</td></tr>
+<tr id="L73"><td class="ln"><a href="#L73">73</a></td><td class="code">      1 - ctxVariance π g / ctxSecondMoment π g := <span class="lk">by</span></td></tr>
+<tr id="L74"><td class="ln"><a href="#L74">74</a></td><td class="code">  <span class="lk">have</span> hnum : (∑ j : Fin d, (ctxMean π g j) ^ 2) = ctxSecondMoment π g - ctxVariance π g := <span class="lk">by</span></td></tr>
+<tr id="L75"><td class="ln"><a href="#L75">75</a></td><td class="code">    <span class="lk">linarith</span> [ctx_pythagorean_variance_identity π hπ_sum g]</td></tr>
+<tr id="L76"><td class="ln"><a href="#L76">76</a></td><td class="code">  <span class="lk">rw</span> [hnum, sub_div, div_self (ne_of_gt hE)]</td></tr>
+<tr id="L77"><td class="ln"><a href="#L77">77</a></td><td class="code"> </td></tr>
+<tr id="L78"><td class="ln"><a href="#L78">78</a></td><td class="code"><span class="lc">/-- **Theorem E1 (Exact Two-Sided Data-Laplacian Spectral Bracket for Context Cancellation)**. -/</span></td></tr>
+<tr id="L79"><td class="ln"><a href="#L79">79</a></td><td class="code"><span class="lk">theorem</span> two_sided_laplacian_cancellation_bracket {V : Type*} [Fintype V] {d : ℕ}</td></tr>
+<tr id="L80"><td class="ln"><a href="#L80">80</a></td><td class="code">    (π : V → ℝ) (W : V → V → ℝ) (g : V → Fin d → ℝ) (lam1 lamMax : ℝ)</td></tr>
+<tr id="L81"><td class="ln"><a href="#L81">81</a></td><td class="code">    (hπ_sum : ∑ c : V, π c = 1) (hE : 0 &lt; ctxSecondMoment π g)</td></tr>
+<tr id="L82"><td class="ln"><a href="#L82">82</a></td><td class="code">    (hlam1 : 0 &lt; lam1) (hlam_le : lam1 ≤ lamMax)</td></tr>
+<tr id="L83"><td class="ln"><a href="#L83">83</a></td><td class="code">    (hRayleigh : lam1 * ctxVariance π g ≤ dirichletEnergy W g ∧</td></tr>
+<tr id="L84"><td class="ln"><a href="#L84">84</a></td><td class="code">      dirichletEnergy W g ≤ lamMax * ctxVariance π g) :</td></tr>
+<tr id="L85"><td class="ln"><a href="#L85">85</a></td><td class="code">    1 - dirichletEnergy W g / (lam1 * ctxSecondMoment π g) ≤</td></tr>
+<tr id="L86"><td class="ln"><a href="#L86">86</a></td><td class="code">        (∑ j : Fin d, (ctxMean π g j) ^ 2) / ctxSecondMoment π g ∧</td></tr>
+<tr id="L87"><td class="ln"><a href="#L87">87</a></td><td class="code">      (∑ j : Fin d, (ctxMean π g j) ^ 2) / ctxSecondMoment π g ≤</td></tr>
+<tr id="L88"><td class="ln"><a href="#L88">88</a></td><td class="code">        1 - dirichletEnergy W g / (lamMax * ctxSecondMoment π g) := <span class="lk">by</span></td></tr>
+<tr id="L89"><td class="ln"><a href="#L89">89</a></td><td class="code">  <span class="lk">have</span> hlamMax : 0 &lt; lamMax := lt_of_lt_of_le hlam1 hlam_le</td></tr>
+<tr id="L90"><td class="ln"><a href="#L90">90</a></td><td class="code">  <span class="lk">rw</span> [ctxAlignmentSq_eq_one_sub π g hπ_sum hE]</td></tr>
+<tr id="L91"><td class="ln"><a href="#L91">91</a></td><td class="code">  <span class="lk">constructor</span></td></tr>
+<tr id="L92"><td class="ln"><a href="#L92">92</a></td><td class="code">  · <span class="lk">have</span> hdiv := div_le_div_of_nonneg_right hRayleigh.1 (le_of_lt (mul_pos hlam1 hE))</td></tr>
+<tr id="L93"><td class="ln"><a href="#L93">93</a></td><td class="code">    <span class="lk">rw</span> [mul_div_mul_left _ _ (ne_of_gt hlam1)] at hdiv</td></tr>
+<tr id="L94"><td class="ln"><a href="#L94">94</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L95"><td class="ln"><a href="#L95">95</a></td><td class="code">  · <span class="lk">have</span> hdiv := div_le_div_of_nonneg_right hRayleigh.2 (le_of_lt (mul_pos hlamMax hE))</td></tr>
+<tr id="L96"><td class="ln"><a href="#L96">96</a></td><td class="code">    <span class="lk">rw</span> [mul_div_mul_left _ _ (ne_of_gt hlamMax)] at hdiv</td></tr>
+<tr id="L97"><td class="ln"><a href="#L97">97</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L98"><td class="ln"><a href="#L98">98</a></td><td class="code"> </td></tr>
+<tr id="L99"><td class="ln"><a href="#L99">99</a></td><td class="code"><span class="lk">lemma</span> dirichletEnergy_le_of_edge_lipschitz {V : Type*} [Fintype V] {d k : ℕ}</td></tr>
+<tr id="L100"><td class="ln"><a href="#L100">100</a></td><td class="code">    (W : V → V → ℝ) (g : V → Fin d → ℝ) (coord : V → Fin k → ℝ) (M : ℝ)</td></tr>
+<tr id="L101"><td class="ln"><a href="#L101">101</a></td><td class="code">    (hW : ∀ c c&#x27; : V, 0 ≤ W c c&#x27;)</td></tr>
+<tr id="L102"><td class="ln"><a href="#L102">102</a></td><td class="code">    (hLip : ∀ c c&#x27; : V, 0 &lt; W c c&#x27; →</td></tr>
+<tr id="L103"><td class="ln"><a href="#L103">103</a></td><td class="code">      (∑ j : Fin d, (g c j - g c&#x27; j) ^ 2) ≤ M ^ 2 * ∑ a : Fin k, (coord c a - coord c&#x27; a) ^ 2) :</td></tr>
+<tr id="L104"><td class="ln"><a href="#L104">104</a></td><td class="code">    dirichletEnergy W g ≤ M ^ 2 * dirichletEnergy W coord := <span class="lk">by</span></td></tr>
+<tr id="L105"><td class="ln"><a href="#L105">105</a></td><td class="code">  unfold dirichletEnergy</td></tr>
+<tr id="L106"><td class="ln"><a href="#L106">106</a></td><td class="code">  <span class="lk">have</span> hsum : ∑ c : V, ∑ c&#x27; : V, W c c&#x27; * ∑ j : Fin d, (g c j - g c&#x27; j) ^ 2 ≤</td></tr>
+<tr id="L107"><td class="ln"><a href="#L107">107</a></td><td class="code">      M ^ 2 * ∑ c : V, ∑ c&#x27; : V, W c c&#x27; * ∑ a : Fin k, (coord c a - coord c&#x27; a) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L108"><td class="ln"><a href="#L108">108</a></td><td class="code">    <span class="lk">rw</span> [Finset.mul_sum]</td></tr>
+<tr id="L109"><td class="ln"><a href="#L109">109</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_le_sum <span class="lk">fun</span> c _ =&gt; ?_</td></tr>
+<tr id="L110"><td class="ln"><a href="#L110">110</a></td><td class="code">    <span class="lk">rw</span> [Finset.mul_sum]</td></tr>
+<tr id="L111"><td class="ln"><a href="#L111">111</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_le_sum <span class="lk">fun</span> c&#x27; _ =&gt; ?_</td></tr>
+<tr id="L112"><td class="ln"><a href="#L112">112</a></td><td class="code">    <span class="lk">rcases</span> eq_or_lt_of_le (hW c c&#x27;) <span class="lk">with</span> hzero | hpos</td></tr>
+<tr id="L113"><td class="ln"><a href="#L113">113</a></td><td class="code">    · <span class="lk">simp</span> [← hzero]</td></tr>
+<tr id="L114"><td class="ln"><a href="#L114">114</a></td><td class="code">    · <span class="lk">linarith</span> [mul_le_mul_of_nonneg_left (hLip c c&#x27; hpos) (le_of_lt hpos)]</td></tr>
+<tr id="L115"><td class="ln"><a href="#L115">115</a></td><td class="code">  <span class="lk">linarith</span></td></tr>
+<tr id="L116"><td class="ln"><a href="#L116">116</a></td><td class="code"> </td></tr>
+<tr id="L117"><td class="ln"><a href="#L117">117</a></td><td class="code"><span class="lc">/-- **Corollary E1(a) (Monosemous Poincaré–Cross-Hessian Coherence)**: narrow valley `⟹ ρ² ≈ 1`. -/</span></td></tr>
+<tr id="L118"><td class="ln"><a href="#L118">118</a></td><td class="code"><span class="lk">theorem</span> monosemous_poincare_coherence {V : Type*} [Fintype V] {d k : ℕ}</td></tr>
+<tr id="L119"><td class="ln"><a href="#L119">119</a></td><td class="code">    (π : V → ℝ) (W : V → V → ℝ) (g : V → Fin d → ℝ) (coord : V → Fin k → ℝ) (lam1 M : ℝ)</td></tr>
+<tr id="L120"><td class="ln"><a href="#L120">120</a></td><td class="code">    (hπ_sum : ∑ c : V, π c = 1) (hW : ∀ c c&#x27; : V, 0 ≤ W c c&#x27;)</td></tr>
+<tr id="L121"><td class="ln"><a href="#L121">121</a></td><td class="code">    (hE : 0 &lt; ctxSecondMoment π g) (hlam1 : 0 &lt; lam1)</td></tr>
+<tr id="L122"><td class="ln"><a href="#L122">122</a></td><td class="code">    (hPoincare : lam1 * ctxVariance π g ≤ dirichletEnergy W g)</td></tr>
+<tr id="L123"><td class="ln"><a href="#L123">123</a></td><td class="code">    (hLip : ∀ c c&#x27; : V, 0 &lt; W c c&#x27; →</td></tr>
+<tr id="L124"><td class="ln"><a href="#L124">124</a></td><td class="code">      (∑ j : Fin d, (g c j - g c&#x27; j) ^ 2) ≤ M ^ 2 * ∑ a : Fin k, (coord c a - coord c&#x27; a) ^ 2) :</td></tr>
+<tr id="L125"><td class="ln"><a href="#L125">125</a></td><td class="code">    1 - (M ^ 2 * dirichletEnergy W coord) / (lam1 * ctxSecondMoment π g) ≤</td></tr>
+<tr id="L126"><td class="ln"><a href="#L126">126</a></td><td class="code">      (∑ j : Fin d, (ctxMean π g j) ^ 2) / ctxSecondMoment π g := <span class="lk">by</span></td></tr>
+<tr id="L127"><td class="ln"><a href="#L127">127</a></td><td class="code">  <span class="lk">have</span> hChain := le_trans hPoincare (dirichletEnergy_le_of_edge_lipschitz W g coord M hW hLip)</td></tr>
+<tr id="L128"><td class="ln"><a href="#L128">128</a></td><td class="code">  <span class="lk">have</span> hdiv := div_le_div_of_nonneg_right hChain (le_of_lt (mul_pos hlam1 hE))</td></tr>
+<tr id="L129"><td class="ln"><a href="#L129">129</a></td><td class="code">  <span class="lk">rw</span> [mul_div_mul_left _ _ (ne_of_gt hlam1), ctxAlignmentSq_eq_one_sub π g hπ_sum hE] at *</td></tr>
+<tr id="L130"><td class="ln"><a href="#L130">130</a></td><td class="code">  <span class="lk">linarith</span></td></tr>
+<tr id="L131"><td class="ln"><a href="#L131">131</a></td><td class="code"> </td></tr>
+<tr id="L132"><td class="ln"><a href="#L132">132</a></td><td class="code"><span class="lc">/-- **Corollary E1(b) (Polysemous Reverse-Poincaré Cancellation)**: conflicting contexts `⟹ ρ² ≤ ε`. -/</span></td></tr>
+<tr id="L133"><td class="ln"><a href="#L133">133</a></td><td class="code"><span class="lk">theorem</span> polysemous_reverse_poincare_cancellation {V : Type*} [Fintype V] {d : ℕ}</td></tr>
+<tr id="L134"><td class="ln"><a href="#L134">134</a></td><td class="code">    (π : V → ℝ) (W : V → V → ℝ) (g : V → Fin d → ℝ) (lamMax ε : ℝ)</td></tr>
+<tr id="L135"><td class="ln"><a href="#L135">135</a></td><td class="code">    (hπ_sum : ∑ c : V, π c = 1) (hE : 0 &lt; ctxSecondMoment π g) (hlamMax : 0 &lt; lamMax)</td></tr>
+<tr id="L136"><td class="ln"><a href="#L136">136</a></td><td class="code">    (hUpper : dirichletEnergy W g ≤ lamMax * ctxVariance π g)</td></tr>
+<tr id="L137"><td class="ln"><a href="#L137">137</a></td><td class="code">    (hConflict : (1 - ε) * lamMax * ctxSecondMoment π g ≤ dirichletEnergy W g) :</td></tr>
+<tr id="L138"><td class="ln"><a href="#L138">138</a></td><td class="code">    (∑ j : Fin d, (ctxMean π g j) ^ 2) / ctxSecondMoment π g ≤ ε := <span class="lk">by</span></td></tr>
+<tr id="L139"><td class="ln"><a href="#L139">139</a></td><td class="code">  <span class="lk">have</span> hChain : (1 - ε) * (lamMax * ctxSecondMoment π g) ≤ lamMax * ctxVariance π g := <span class="lk">by</span> <span class="lk">linarith</span></td></tr>
+<tr id="L140"><td class="ln"><a href="#L140">140</a></td><td class="code">  <span class="lk">have</span> hDenom : 0 &lt; lamMax * ctxSecondMoment π g := mul_pos hlamMax hE</td></tr>
+<tr id="L141"><td class="ln"><a href="#L141">141</a></td><td class="code">  <span class="lk">have</span> hdiv := div_le_div_of_nonneg_right hChain (le_of_lt hDenom)</td></tr>
+<tr id="L142"><td class="ln"><a href="#L142">142</a></td><td class="code">  <span class="lk">rw</span> [mul_div_cancel_right₀ _ (ne_of_gt hDenom), mul_div_mul_left _ _ (ne_of_gt hlamMax)] at hdiv</td></tr>
+<tr id="L143"><td class="ln"><a href="#L143">143</a></td><td class="code">  <span class="lk">rw</span> [ctxAlignmentSq_eq_one_sub π g hπ_sum hE]</td></tr>
+<tr id="L144"><td class="ln"><a href="#L144">144</a></td><td class="code">  <span class="lk">linarith</span></td></tr>
+<tr id="L145"><td class="ln"><a href="#L145">145</a></td><td class="code"> </td></tr>
+<tr id="L146"><td class="ln"><a href="#L146">146</a></td><td class="code"><span class="lc">/-! ### Section 2: Polysemous Softmax Cross-Entropy Finite Log-Odds Equilibrium (`λ_w = 0`) -/</span></td></tr>
+<tr id="L147"><td class="ln"><a href="#L147">147</a></td><td class="code"> </td></tr>
+<tr id="L148"><td class="ln"><a href="#L148">148</a></td><td class="code"><span class="lc">/-- Centered log-odds equilibrium `z*_y = log q_y - (1 / C) ∑_c log q_c` on `1^⊥`. -/</span></td></tr>
+<tr id="L149"><td class="ln"><a href="#L149">149</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">def</span> polysemousEqLogit {C : ℕ} (q : Fin C → ℝ) (y : Fin C) : ℝ :=</td></tr>
+<tr id="L150"><td class="ln"><a href="#L150">150</a></td><td class="code">  Real.log (q y) - (∑ c : Fin C, Real.log (q c)) / (C : ℝ)</td></tr>
+<tr id="L151"><td class="ln"><a href="#L151">151</a></td><td class="code"> </td></tr>
+<tr id="L152"><td class="ln"><a href="#L152">152</a></td><td class="code"><span class="lc">/-- Softmax predictive distribution `softmax(z)_y = exp(z_y) / ∑_c exp(z_c)`. -/</span></td></tr>
+<tr id="L153"><td class="ln"><a href="#L153">153</a></td><td class="code"><span class="lk">noncomputable</span> <span class="lk">def</span> softmax {C : ℕ} (z : Fin C → ℝ) (y : Fin C) : ℝ :=</td></tr>
+<tr id="L154"><td class="ln"><a href="#L154">154</a></td><td class="code">  Real.exp (z y) / ∑ c : Fin C, Real.exp (z c)</td></tr>
+<tr id="L155"><td class="ln"><a href="#L155">155</a></td><td class="code"> </td></tr>
+<tr id="L156"><td class="ln"><a href="#L156">156</a></td><td class="code"><span class="lc">/-- **Theorem E2A(a)**: `polysemousEqLogit q` lies in the zero-sum subspace `1^⊥`. -/</span></td></tr>
+<tr id="L157"><td class="ln"><a href="#L157">157</a></td><td class="code"><span class="lk">theorem</span> polysemousEqLogit_sum_zero {C : ℕ} (hC : 0 &lt; C) (q : Fin C → ℝ) :</td></tr>
+<tr id="L158"><td class="ln"><a href="#L158">158</a></td><td class="code">    ∑ y : Fin C, polysemousEqLogit q y = 0 := <span class="lk">by</span></td></tr>
+<tr id="L159"><td class="ln"><a href="#L159">159</a></td><td class="code">  unfold polysemousEqLogit</td></tr>
+<tr id="L160"><td class="ln"><a href="#L160">160</a></td><td class="code">  <span class="lk">rw</span> [Finset.sum_sub_distrib, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L161"><td class="ln"><a href="#L161">161</a></td><td class="code">  <span class="lk">have</span> hC_ne : (C : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr (ne_of_gt hC)</td></tr>
+<tr id="L162"><td class="ln"><a href="#L162">162</a></td><td class="code">  field_simp [hC_ne]</td></tr>
+<tr id="L163"><td class="ln"><a href="#L163">163</a></td><td class="code">  <span class="lk">ring</span></td></tr>
+<tr id="L164"><td class="ln"><a href="#L164">164</a></td><td class="code"> </td></tr>
+<tr id="L165"><td class="ln"><a href="#L165">165</a></td><td class="code"><span class="lc">/-- **Theorem E2A(b)**: `softmax (polysemousEqLogit q) = q` identically at finite norm. -/</span></td></tr>
+<tr id="L166"><td class="ln"><a href="#L166">166</a></td><td class="code"><span class="lk">theorem</span> softmax_polysemousEqLogit_eq {C : ℕ} (q : Fin C → ℝ)</td></tr>
+<tr id="L167"><td class="ln"><a href="#L167">167</a></td><td class="code">    (hq_pos : ∀ y : Fin C, 0 &lt; q y) (hq_sum : ∑ y : Fin C, q y = 1) (y : Fin C) :</td></tr>
+<tr id="L168"><td class="ln"><a href="#L168">168</a></td><td class="code">    softmax (polysemousEqLogit q) y = q y := <span class="lk">by</span></td></tr>
+<tr id="L169"><td class="ln"><a href="#L169">169</a></td><td class="code">  unfold softmax polysemousEqLogit</td></tr>
+<tr id="L170"><td class="ln"><a href="#L170">170</a></td><td class="code">  set μ : ℝ := (∑ c : Fin C, Real.log (q c)) / (C : ℝ)</td></tr>
+<tr id="L171"><td class="ln"><a href="#L171">171</a></td><td class="code">  <span class="lk">have</span> hexp : ∀ c : Fin C, Real.exp (Real.log (q c) - μ) = q c / Real.exp μ := <span class="lk">fun</span> c =&gt; <span class="lk">by</span></td></tr>
+<tr id="L172"><td class="ln"><a href="#L172">172</a></td><td class="code">    <span class="lk">rw</span> [Real.exp_sub, Real.exp_log (hq_pos c)]</td></tr>
+<tr id="L173"><td class="ln"><a href="#L173">173</a></td><td class="code">  simp_rw [hexp, ← Finset.sum_div, hq_sum]</td></tr>
+<tr id="L174"><td class="ln"><a href="#L174">174</a></td><td class="code">  <span class="lk">have</span> hμ_ne : Real.exp μ ≠ 0 := Real.exp_ne_zero μ</td></tr>
+<tr id="L175"><td class="ln"><a href="#L175">175</a></td><td class="code">  field_simp [hμ_ne]</td></tr>
+<tr id="L176"><td class="ln"><a href="#L176">176</a></td><td class="code"> </td></tr>
+<tr id="L177"><td class="ln"><a href="#L177">177</a></td><td class="code"><span class="lc">/-- **Theorem E2A(c)**: Pure algebraic Gibbs/KL global optimality of `q` for polysemous softmax CE. -/</span></td></tr>
+<tr id="L178"><td class="ln"><a href="#L178">178</a></td><td class="code"><span class="lk">theorem</span> polysemous_ce_global_minimizer {C : ℕ} (q : Fin C → ℝ)</td></tr>
+<tr id="L179"><td class="ln"><a href="#L179">179</a></td><td class="code">    (hq_pos : ∀ y : Fin C, 0 &lt; q y) (hq_sum : ∑ y : Fin C, q y = 1) (z : Fin C → ℝ) :</td></tr>
+<tr id="L180"><td class="ln"><a href="#L180">180</a></td><td class="code">    -(∑ y : Fin C, q y * Real.log (q y)) ≤ -(∑ y : Fin C, q y * Real.log (softmax z y)) := <span class="lk">by</span></td></tr>
+<tr id="L181"><td class="ln"><a href="#L181">181</a></td><td class="code">  <span class="lk">have</span> hUniv : (Finset.univ : Finset (Fin C)).Nonempty := <span class="lk">by</span></td></tr>
+<tr id="L182"><td class="ln"><a href="#L182">182</a></td><td class="code">    by_contra hEmpty</td></tr>
+<tr id="L183"><td class="ln"><a href="#L183">183</a></td><td class="code">    <span class="lk">rw</span> [Finset.not_nonempty_iff_eq_empty] at hEmpty</td></tr>
+<tr id="L184"><td class="ln"><a href="#L184">184</a></td><td class="code">    <span class="lk">have</span> hzero : ∑ y : Fin C, q y = 0 := <span class="lk">by</span> <span class="lk">simp</span> [hEmpty]</td></tr>
+<tr id="L185"><td class="ln"><a href="#L185">185</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L186"><td class="ln"><a href="#L186">186</a></td><td class="code">  <span class="lk">have</span> hZ_pos : 0 &lt; ∑ c : Fin C, Real.exp (z c) :=</td></tr>
+<tr id="L187"><td class="ln"><a href="#L187">187</a></td><td class="code">    Finset.sum_pos (<span class="lk">fun</span> c _ =&gt; Real.exp_pos (z c)) hUniv</td></tr>
+<tr id="L188"><td class="ln"><a href="#L188">188</a></td><td class="code">  <span class="lk">have</span> hsoft_pos : ∀ y : Fin C, 0 &lt; softmax z y := <span class="lk">fun</span> y =&gt; div_pos (Real.exp_pos (z y)) hZ_pos</td></tr>
+<tr id="L189"><td class="ln"><a href="#L189">189</a></td><td class="code">  <span class="lk">have</span> hsoft_sum : ∑ y : Fin C, softmax z y = 1 := <span class="lk">by</span></td></tr>
+<tr id="L190"><td class="ln"><a href="#L190">190</a></td><td class="code">    unfold softmax</td></tr>
+<tr id="L191"><td class="ln"><a href="#L191">191</a></td><td class="code">    <span class="lk">rw</span> [← Finset.sum_div, div_self (ne_of_gt hZ_pos)]</td></tr>
+<tr id="L192"><td class="ln"><a href="#L192">192</a></td><td class="code">  <span class="lk">have</span> hpt : ∀ y : Fin C,</td></tr>
+<tr id="L193"><td class="ln"><a href="#L193">193</a></td><td class="code">      q y * Real.log (softmax z y) - q y * Real.log (q y) ≤ softmax z y - q y := <span class="lk">by</span></td></tr>
+<tr id="L194"><td class="ln"><a href="#L194">194</a></td><td class="code">    <span class="lk">intro</span> y</td></tr>
+<tr id="L195"><td class="ln"><a href="#L195">195</a></td><td class="code">    <span class="lk">have</span> hq_ne : q y ≠ 0 := ne_of_gt (hq_pos y)</td></tr>
+<tr id="L196"><td class="ln"><a href="#L196">196</a></td><td class="code">    <span class="lk">have</span> hexp := Real.add_one_le_exp (Real.log (softmax z y / q y))</td></tr>
+<tr id="L197"><td class="ln"><a href="#L197">197</a></td><td class="code">    <span class="lk">rw</span> [Real.exp_log (div_pos (hsoft_pos y) (hq_pos y))] at hexp</td></tr>
+<tr id="L198"><td class="ln"><a href="#L198">198</a></td><td class="code">    <span class="lk">have</span> hlog_le : Real.log (softmax z y / q y) ≤ softmax z y / q y - 1 := <span class="lk">by</span> <span class="lk">linarith</span></td></tr>
+<tr id="L199"><td class="ln"><a href="#L199">199</a></td><td class="code">    <span class="lk">have</span> hdiff : q y * Real.log (softmax z y) - q y * Real.log (q y) =</td></tr>
+<tr id="L200"><td class="ln"><a href="#L200">200</a></td><td class="code">        q y * Real.log (softmax z y / q y) := <span class="lk">by</span></td></tr>
+<tr id="L201"><td class="ln"><a href="#L201">201</a></td><td class="code">      <span class="lk">rw</span> [Real.log_div (ne_of_gt (hsoft_pos y)) hq_ne]</td></tr>
+<tr id="L202"><td class="ln"><a href="#L202">202</a></td><td class="code">      <span class="lk">ring</span></td></tr>
+<tr id="L203"><td class="ln"><a href="#L203">203</a></td><td class="code">    <span class="lk">rw</span> [hdiff]</td></tr>
+<tr id="L204"><td class="ln"><a href="#L204">204</a></td><td class="code">    <span class="lk">have</span> hmul := mul_le_mul_of_nonneg_left hlog_le (le_of_lt (hq_pos y))</td></tr>
+<tr id="L205"><td class="ln"><a href="#L205">205</a></td><td class="code">    <span class="lk">have</span> hcancel : q y * (softmax z y / q y - 1) = softmax z y - q y := <span class="lk">by</span> field_simp [hq_ne]</td></tr>
+<tr id="L206"><td class="ln"><a href="#L206">206</a></td><td class="code">    <span class="lk">linarith</span></td></tr>
+<tr id="L207"><td class="ln"><a href="#L207">207</a></td><td class="code">  <span class="lk">have</span> hsum := Finset.sum_le_sum <span class="lk">fun</span> y (_ : y ∈ Finset.univ) =&gt; hpt y</td></tr>
+<tr id="L208"><td class="ln"><a href="#L208">208</a></td><td class="code">  simp_rw [Finset.sum_sub_distrib] at hsum</td></tr>
+<tr id="L209"><td class="ln"><a href="#L209">209</a></td><td class="code">  <span class="lk">linarith</span> [hsum, hsoft_sum, hq_sum]</td></tr>
+<tr id="L210"><td class="ln"><a href="#L210">210</a></td><td class="code"> </td></tr>
+<tr id="L211"><td class="ln"><a href="#L211">211</a></td><td class="code"><span class="lc">/-- **Theorem E2A(d)**: Finite norm bound `∑_y (polysemousEqLogit q y)² ≤ C (log(q_max / q_min))²`. -/</span></td></tr>
+<tr id="L212"><td class="ln"><a href="#L212">212</a></td><td class="code"><span class="lk">theorem</span> polysemousEqLogit_norm_sq_le {C : ℕ} (q : Fin C → ℝ) (qMin qMax : ℝ)</td></tr>
+<tr id="L213"><td class="ln"><a href="#L213">213</a></td><td class="code">    (hqMin_pos : 0 &lt; qMin) (hq_ge : ∀ y : Fin C, qMin ≤ q y) (hq_le : ∀ y : Fin C, q y ≤ qMax) :</td></tr>
+<tr id="L214"><td class="ln"><a href="#L214">214</a></td><td class="code">    ∑ y : Fin C, (polysemousEqLogit q y) ^ 2 ≤ (C : ℝ) * (Real.log (qMax / qMin)) ^ 2 := <span class="lk">by</span></td></tr>
+<tr id="L215"><td class="ln"><a href="#L215">215</a></td><td class="code">  <span class="lk">rcases</span> Nat.eq_zero_or_pos C <span class="lk">with</span> rfl | hC</td></tr>
+<tr id="L216"><td class="ln"><a href="#L216">216</a></td><td class="code">  · <span class="lk">simp</span></td></tr>
+<tr id="L217"><td class="ln"><a href="#L217">217</a></td><td class="code">  · <span class="lk">have</span> hC_pos : (0 : ℝ) &lt; (C : ℝ) := Nat.cast_pos.mpr hC</td></tr>
+<tr id="L218"><td class="ln"><a href="#L218">218</a></td><td class="code">    <span class="lk">have</span> hqMax_pos : 0 &lt; qMax := lt_of_lt_of_le hqMin_pos (le_trans (hq_ge ⟨0, hC⟩) (hq_le ⟨0, hC⟩))</td></tr>
+<tr id="L219"><td class="ln"><a href="#L219">219</a></td><td class="code">    <span class="lk">have</span> hlog_lo : ∀ c : Fin C, Real.log qMin ≤ Real.log (q c) := <span class="lk">fun</span> c =&gt;</td></tr>
+<tr id="L220"><td class="ln"><a href="#L220">220</a></td><td class="code">      Real.log_le_log hqMin_pos (hq_ge c)</td></tr>
+<tr id="L221"><td class="ln"><a href="#L221">221</a></td><td class="code">    <span class="lk">have</span> hlog_hi : ∀ c : Fin C, Real.log (q c) ≤ Real.log qMax := <span class="lk">fun</span> c =&gt;</td></tr>
+<tr id="L222"><td class="ln"><a href="#L222">222</a></td><td class="code">      Real.log_le_log (lt_of_lt_of_le hqMin_pos (hq_ge c)) (hq_le c)</td></tr>
+<tr id="L223"><td class="ln"><a href="#L223">223</a></td><td class="code">    <span class="lk">have</span> hconst : ∀ r : ℝ, (∑ _c : Fin C, r) = (C : ℝ) * r := <span class="lk">fun</span> r =&gt; <span class="lk">by</span></td></tr>
+<tr id="L224"><td class="ln"><a href="#L224">224</a></td><td class="code">      <span class="lk">rw</span> [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]</td></tr>
+<tr id="L225"><td class="ln"><a href="#L225">225</a></td><td class="code">    <span class="lk">have</span> hmean_lo : Real.log qMin ≤ (∑ c : Fin C, Real.log (q c)) / (C : ℝ) := <span class="lk">by</span></td></tr>
+<tr id="L226"><td class="ln"><a href="#L226">226</a></td><td class="code">      <span class="lk">rw</span> [le_div_iff₀ hC_pos, mul_comm, ← hconst]</td></tr>
+<tr id="L227"><td class="ln"><a href="#L227">227</a></td><td class="code">      <span class="lk">exact</span> Finset.sum_le_sum <span class="lk">fun</span> c _ =&gt; hlog_lo c</td></tr>
+<tr id="L228"><td class="ln"><a href="#L228">228</a></td><td class="code">    <span class="lk">have</span> hmean_hi : (∑ c : Fin C, Real.log (q c)) / (C : ℝ) ≤ Real.log qMax := <span class="lk">by</span></td></tr>
+<tr id="L229"><td class="ln"><a href="#L229">229</a></td><td class="code">      <span class="lk">rw</span> [div_le_iff₀ hC_pos, mul_comm, ← hconst]</td></tr>
+<tr id="L230"><td class="ln"><a href="#L230">230</a></td><td class="code">      <span class="lk">exact</span> Finset.sum_le_sum <span class="lk">fun</span> c _ =&gt; hlog_hi c</td></tr>
+<tr id="L231"><td class="ln"><a href="#L231">231</a></td><td class="code">    <span class="lk">rw</span> [← hconst]</td></tr>
+<tr id="L232"><td class="ln"><a href="#L232">232</a></td><td class="code">    <span class="lk">refine</span> Finset.sum_le_sum <span class="lk">fun</span> y _ =&gt; sq_le_sq.mpr (le_trans ?_ (le_abs_self _))</td></tr>
+<tr id="L233"><td class="ln"><a href="#L233">233</a></td><td class="code">    <span class="lk">rw</span> [abs_le, Real.log_div (ne_of_gt hqMax_pos) (ne_of_gt hqMin_pos)]</td></tr>
+<tr id="L234"><td class="ln"><a href="#L234">234</a></td><td class="code">    unfold polysemousEqLogit</td></tr>
+<tr id="L235"><td class="ln"><a href="#L235">235</a></td><td class="code">    <span class="lk">exact</span> ⟨<span class="lk">by</span> <span class="lk">linarith</span> [hlog_lo y, hmean_hi], <span class="lk">by</span> <span class="lk">linarith</span> [hlog_hi y, hmean_lo]⟩</td></tr>
+<tr id="L236"><td class="ln"><a href="#L236">236</a></td><td class="code"> </td></tr>
+<tr id="L237"><td class="ln"><a href="#L237">237</a></td><td class="code"><span class="lc">/-- Uniform conflicting contexts (`q_max = q_min`) collapse `polysemousEqLogit q` to `0`. -/</span></td></tr>
+<tr id="L238"><td class="ln"><a href="#L238">238</a></td><td class="code"><span class="lk">theorem</span> polysemousEqLogit_eq_zero_of_uniform {C : ℕ} (q : Fin C → ℝ) (qMin qMax : ℝ)</td></tr>
+<tr id="L239"><td class="ln"><a href="#L239">239</a></td><td class="code">    (hqMin_pos : 0 &lt; qMin) (hq_ge : ∀ y : Fin C, qMin ≤ q y) (hq_le : ∀ y : Fin C, q y ≤ qMax)</td></tr>
+<tr id="L240"><td class="ln"><a href="#L240">240</a></td><td class="code">    (hUnif : qMax = qMin) (y : Fin C) :</td></tr>
+<tr id="L241"><td class="ln"><a href="#L241">241</a></td><td class="code">    polysemousEqLogit q y = 0 := <span class="lk">by</span></td></tr>
+<tr id="L242"><td class="ln"><a href="#L242">242</a></td><td class="code">  <span class="lk">have</span> hsum := polysemousEqLogit_norm_sq_le q qMin qMax hqMin_pos hq_ge hq_le</td></tr>
+<tr id="L243"><td class="ln"><a href="#L243">243</a></td><td class="code">  <span class="lk">rw</span> [hUnif, div_self (ne_of_gt hqMin_pos), Real.log_one] at hsum</td></tr>
+<tr id="L244"><td class="ln"><a href="#L244">244</a></td><td class="code">  <span class="lk">have</span> hle : (polysemousEqLogit q y) ^ 2 ≤ ∑ c : Fin C, (polysemousEqLogit q c) ^ 2 :=</td></tr>
+<tr id="L245"><td class="ln"><a href="#L245">245</a></td><td class="code">    Finset.single_le_sum (<span class="lk">fun</span> c _ =&gt; sq_nonneg _) (Finset.mem_univ y)</td></tr>
+<tr id="L246"><td class="ln"><a href="#L246">246</a></td><td class="code">  <span class="lk">have</span> hrhs : (C : ℝ) * (0 : ℝ) ^ 2 = 0 := <span class="lk">by</span> <span class="lk">ring</span></td></tr>
+<tr id="L247"><td class="ln"><a href="#L247">247</a></td><td class="code">  <span class="lk">exact</span> sq_eq_zero_iff.mp (le_antisymm (<span class="lk">by</span> <span class="lk">linarith</span>) (sq_nonneg _))</td></tr>
+<tr id="L248"><td class="ln"><a href="#L248">248</a></td><td class="code"> </td></tr>
+<tr id="L249"><td class="ln"><a href="#L249">249</a></td><td class="code"><span class="lc">/-! ### Section 3: Finite-Horizon Frequency Cancellation &amp; Inverted-U Self-Regulation -/</span></td></tr>
+<tr id="L250"><td class="ln"><a href="#L250">250</a></td><td class="code"> </td></tr>
+<tr id="L251"><td class="ln"><a href="#L251">251</a></td><td class="code"><span class="lc">/-- Exact geometric-series envelope for mini-batch CE-SGD restoring directions (`λ_w = 0`). -/</span></td></tr>
+<tr id="L252"><td class="ln"><a href="#L252">252</a></td><td class="code"><span class="lk">theorem</span> minibatch_frequency_cancelled_exact_envelope</td></tr>
+<tr id="L253"><td class="ln"><a href="#L253">253</a></td><td class="code">    (eSq : ℕ → ℝ) (η p μ B σSq : ℝ) (hμ : 0 &lt; μ) (hB : 0 &lt; B) (hstep : η * p * μ ≤ 1)</td></tr>
+<tr id="L254"><td class="ln"><a href="#L254">254</a></td><td class="code">    (hrec : ∀ t : ℕ, eSq (t + 1) ≤ (1 - η * p * μ) ^ 2 * eSq t + (η ^ 2 * p / B) * σSq)</td></tr>
+<tr id="L255"><td class="ln"><a href="#L255">255</a></td><td class="code">    (T : ℕ) :</td></tr>
+<tr id="L256"><td class="ln"><a href="#L256">256</a></td><td class="code">    eSq T ≤ (1 - η * p * μ) ^ (2 * T) * eSq 0 +</td></tr>
+<tr id="L257"><td class="ln"><a href="#L257">257</a></td><td class="code">      (η * σSq) / (B * μ * (2 - η * p * μ)) * (1 - (1 - η * p * μ) ^ (2 * T)) := <span class="lk">by</span></td></tr>
+<tr id="L258"><td class="ln"><a href="#L258">258</a></td><td class="code">  set a : ℝ := η * p * μ</td></tr>
+<tr id="L259"><td class="ln"><a href="#L259">259</a></td><td class="code">  set C : ℝ := (η * σSq) / (B * μ * (2 - a))</td></tr>
+<tr id="L260"><td class="ln"><a href="#L260">260</a></td><td class="code">  <span class="lk">have</span> h2a_ne : 2 - η * p * μ ≠ 0 := ne_of_gt (<span class="lk">by</span> <span class="lk">linarith</span>)</td></tr>
+<tr id="L261"><td class="ln"><a href="#L261">261</a></td><td class="code">  <span class="lk">have</span> hCancel : (η ^ 2 * p / B) * σSq = (1 - (1 - a) ^ 2) * C := <span class="lk">by</span></td></tr>
+<tr id="L262"><td class="ln"><a href="#L262">262</a></td><td class="code">    dsimp [C, a]</td></tr>
+<tr id="L263"><td class="ln"><a href="#L263">263</a></td><td class="code">    field_simp [ne_of_gt hB, ne_of_gt hμ, h2a_ne]</td></tr>
+<tr id="L264"><td class="ln"><a href="#L264">264</a></td><td class="code">    <span class="lk">ring</span></td></tr>
+<tr id="L265"><td class="ln"><a href="#L265">265</a></td><td class="code">  induction T <span class="lk">with</span></td></tr>
+<tr id="L266"><td class="ln"><a href="#L266">266</a></td><td class="code">  | zero =&gt; <span class="lk">simp</span></td></tr>
+<tr id="L267"><td class="ln"><a href="#L267">267</a></td><td class="code">  | succ t ih =&gt;</td></tr>
+<tr id="L268"><td class="ln"><a href="#L268">268</a></td><td class="code">    <span class="lk">calc</span></td></tr>
+<tr id="L269"><td class="ln"><a href="#L269">269</a></td><td class="code">      eSq (t + 1) ≤ (1 - a) ^ 2 * eSq t + (η ^ 2 * p / B) * σSq := hrec t</td></tr>
+<tr id="L270"><td class="ln"><a href="#L270">270</a></td><td class="code">      _ ≤ (1 - a) ^ 2 * ((1 - a) ^ (2 * t) * eSq 0 + C * (1 - (1 - a) ^ (2 * t))) +</td></tr>
+<tr id="L271"><td class="ln"><a href="#L271">271</a></td><td class="code">            (1 - (1 - a) ^ 2) * C := <span class="lk">by</span></td></tr>
+<tr id="L272"><td class="ln"><a href="#L272">272</a></td><td class="code">        <span class="lk">rw</span> [hCancel]</td></tr>
+<tr id="L273"><td class="ln"><a href="#L273">273</a></td><td class="code">        <span class="lk">linarith</span> [mul_le_mul_of_nonneg_left ih (sq_nonneg (1 - a))]</td></tr>
+<tr id="L274"><td class="ln"><a href="#L274">274</a></td><td class="code">      _ = (1 - a) ^ (2 * (t + 1)) * eSq 0 + C * (1 - (1 - a) ^ (2 * (t + 1))) := <span class="lk">by</span></td></tr>
+<tr id="L275"><td class="ln"><a href="#L275">275</a></td><td class="code">        <span class="lk">rw</span> [Nat.mul_succ, pow_add]</td></tr>
+<tr id="L276"><td class="ln"><a href="#L276">276</a></td><td class="code">        <span class="lk">ring</span></td></tr>
+<tr id="L277"><td class="ln"><a href="#L277">277</a></td><td class="code"> </td></tr>
+<tr id="L278"><td class="ln"><a href="#L278">278</a></td><td class="code"><span class="lk">end</span> Paper.Library.UnifiedClosure.FrequencyLaplacianSelfRegulation</td></tr>
+<tr id="L279"><td class="ln"><a href="#L279">279</a></td><td class="code"> </td></tr>
+<tr id="L280"><td class="ln"><a href="#L280">280</a></td><td class="code"><span class="lk">end</span></td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <footer>&copy; 2026 Takuo Hamaguchi</footer>
+  </div>
+</body>
+</html>
